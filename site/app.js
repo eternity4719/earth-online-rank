@@ -639,7 +639,7 @@ function renderRich() {
   $('#rich-sub').innerHTML = '胡润 2026 年榜单，财富按人民币计。国服只算住在大陆的人，所以第一名和胡润百富榜原榜不一样。';
 }
 function renderProvRich(p) {
-  $('#rich-prov-title').innerHTML = `<span>REGION</span>区服 · ${esc(p.short)}榜首`;
+  $('#rich-prov-title').innerHTML = `<span>REGION</span>区服 · 住在${esc(p.short)}的前 5`;
   $('#rich-prov').innerHTML = p.richest.length ? p.richest.map(richLi).join('') : '<li><span class="no">--</span><span class="who"><b>没有人上榜</b><small>胡润 2026 年榜单里没有住在这里的人</small></span></li>';
 }
 
@@ -670,7 +670,8 @@ function selectProv(code) {
   if (p.incomeMean) rows.push(['人均可支配收入', `${p.incomeMean} 元（2025 年，全国的 ${p.incomeRatio.toFixed(2)} 倍）`]);
   if (p.pop) rows.push(['常住人口', `${fmtCount(p.pop)}（2025 年末）`]);
   if (p.lifeExp2020) rows.push(['出生时预期寿命', `${p.lifeExp2020} 岁（2020 年）`]);
-  rows.push(['区服榜首', p.richest.length ? p.richest.map((r) => `${esc(r.name)}，${fmtMoney(r.wealth)}`).join('；') : '没有人上胡润榜']);
+  const top = p.richest[0];
+  rows.push(['区服首富', top ? `${esc(top.name)}，${fmtMoney(top.wealth)}${p.richest.length > 1 ? `（上榜前 5 见富豪榜）` : ''}` : '没有人上胡润榜']);
   let extra = '';
   const res = state.result;
   if (res?.income != null && p.incomeRatio) {

@@ -296,631 +296,1674 @@
       ]
     },
     "hurun_china_2026_province_top": {
-      "title": "胡润百富榜 2026：按居住地归省的各省榜首",
-      "note": "居住地取胡润人物资料（与榜单年份无关、是人物当前资料），按「中国-省-市」归省；个别写法不规范的按城市归省（对照表见 README）。同名次并列全列。",
+      "title": "胡润百富榜 2026：按居住地归省的各省前 5 名",
+      "note": "居住地取胡润人物资料（是人物当前资料，不一定是发榜时的居住地），按「中国-省-市」归省；只写了城市的按城市归省。家族上榜的，任何一位成员住在哪个省就算哪个省。第 5 名有并列的一起收。",
       "entries": [
         {
           "rank": 10,
           "name_zh": "陈天石",
-          "name_en": "Chen Tianshi",
           "wealth_cny_100m": 2050,
-          "wealth_usd_million": 30500,
           "company_zh": "寒武纪",
-          "company_hq_zh": "北京",
           "residence_zh_raw": [
             "中国-北京"
           ],
-          "residence_province": [
-            "北京"
-          ],
+          "province": "北京",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "北京"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 17,
+          "name_zh": "雷军",
+          "wealth_cny_100m": 1690,
+          "company_zh": "小米",
+          "residence_zh_raw": [
+            "中国-北京"
+          ],
+          "province": "北京",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 39,
+          "name_zh": "朱一明",
+          "wealth_cny_100m": 1090,
+          "company_zh": "兆易创新、长鑫科技",
+          "residence_zh_raw": [
+            "中国-北京"
+          ],
+          "province": "北京",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 47,
+          "name_zh": "李家杰",
+          "wealth_cny_100m": 950,
+          "company_zh": "恒基兆业",
+          "residence_zh_raw": [
+            "北京-北京"
+          ],
+          "province": "北京",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 57,
+          "name_zh": "王宁",
+          "wealth_cny_100m": 875,
+          "company_zh": "泡泡玛特",
+          "residence_zh_raw": [
+            "中国-北京"
+          ],
+          "province": "北京",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 257,
           "name_zh": "林来嵘",
-          "name_en": "Lin Lairong",
           "wealth_cny_100m": 270,
-          "wealth_usd_million": 4020,
           "company_zh": "众兴",
-          "company_hq_zh": "天津",
           "residence_zh_raw": [
             "中国-天津"
           ],
-          "residence_province": [
-            "天津"
-          ],
+          "province": "天津",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "天津"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 381,
+          "name_zh": "洪浩",
+          "wealth_cny_100m": 185,
+          "company_zh": "凯莱英",
+          "residence_zh_raw": [
+            "中国-天津"
+          ],
+          "province": "天津",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 445,
+          "name_zh": "张剑、张格格",
+          "wealth_cny_100m": 165,
+          "company_zh": "爱玛",
+          "residence_zh_raw": [
+            "中国-天津",
+            "中国-天津"
+          ],
+          "province": "天津",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 560,
+          "name_zh": "张荣华",
+          "wealth_cny_100m": 135,
+          "company_zh": "荣程",
+          "residence_zh_raw": [
+            "中国-天津"
+          ],
+          "province": "天津",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 583,
+          "name_zh": "闫希军",
+          "wealth_cny_100m": 130,
+          "company_zh": "天士力",
+          "residence_zh_raw": [
+            "中国-天津"
+          ],
+          "province": "天津",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 71,
           "name_zh": "魏建军、韩雪娟",
-          "name_en": "Wei Jianjun、Han Xuejuan",
           "wealth_cny_100m": 735,
-          "wealth_usd_million": 10900,
           "company_zh": "长城",
-          "company_hq_zh": "河北保定",
           "residence_zh_raw": [
             "中国-河北-保定",
             "中国-河北-保定"
           ],
-          "residence_province": [
-            "河北"
-          ],
+          "province": "河北",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "河北"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 81,
+          "name_zh": "王玉锁、赵宝菊",
+          "wealth_cny_100m": 680,
+          "company_zh": "新奥",
+          "residence_zh_raw": [
+            "中国-河北-廊坊",
+            "中国-河北-廊坊"
+          ],
+          "province": "河北",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 95,
+          "name_zh": "周超男",
+          "wealth_cny_100m": 620,
+          "company_zh": "润泽科技",
+          "residence_zh_raw": [
+            "中国-河北-廊坊"
+          ],
+          "province": "河北",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 247,
+          "name_zh": "蔡东晨",
+          "wealth_cny_100m": 280,
+          "company_zh": "石药",
+          "residence_zh_raw": [
+            "中国-河北-石家庄"
+          ],
+          "province": "河北",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 341,
+          "name_zh": "姚奎章",
+          "wealth_cny_100m": 205,
+          "company_zh": "养元饮品",
+          "residence_zh_raw": [
+            "中国-河北-衡水"
+          ],
+          "province": "河北",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 820,
           "name_zh": "杨霞",
-          "name_en": "Yang Xia",
           "wealth_cny_100m": 95,
-          "wealth_usd_million": 1410,
           "company_zh": "锦波生物",
-          "company_hq_zh": "山西太原",
           "residence_zh_raw": [
             "中国-山西-太原"
           ],
-          "residence_province": [
-            "山西"
-          ],
+          "province": "山西",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "山西"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1097,
+          "name_zh": "姚俊良",
+          "wealth_cny_100m": 70,
+          "company_zh": "美锦能源",
+          "residence_zh_raw": [
+            "中国-山西-太原"
+          ],
+          "province": "山西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1448,
+          "name_zh": "王春翔",
+          "wealth_cny_100m": 50,
+          "company_zh": "华翔股份",
+          "residence_zh_raw": [
+            "中国-山西-临汾"
+          ],
+          "province": "山西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 109,
           "name_zh": "郭金树",
-          "name_en": "Guo Jinshu",
           "wealth_cny_100m": 565,
-          "wealth_usd_million": 8410,
           "company_zh": "汇能",
-          "company_hq_zh": "内蒙古鄂尔多斯",
           "residence_zh_raw": [
             "中国-内蒙古-鄂尔多斯"
           ],
-          "residence_province": [
-            "内蒙古"
-          ],
+          "province": "内蒙古",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "内蒙古"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 195,
+          "name_zh": "李金阳",
+          "wealth_cny_100m": 335,
+          "company_zh": "赤峰黄金",
+          "residence_zh_raw": [
+            "中国-内蒙古-赤峰"
+          ],
+          "province": "内蒙古",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 223,
+          "name_zh": "杜江涛、郝虹",
+          "wealth_cny_100m": 305,
+          "company_zh": "君正",
+          "residence_zh_raw": [
+            "中国-内蒙古乌海",
+            "中国-内蒙古乌海"
+          ],
+          "province": "内蒙古",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 229,
+          "name_zh": "王俊峰",
+          "wealth_cny_100m": 300,
+          "company_zh": "鼎泰高科",
+          "residence_zh_raw": [
+            "中国-内蒙古-鄂尔多斯"
+          ],
+          "province": "内蒙古",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 316,
+          "name_zh": "张双旺、张东海",
+          "wealth_cny_100m": 220,
+          "company_zh": "伊泰",
+          "residence_zh_raw": [
+            "中国-内蒙古-鄂尔多斯",
+            "中国-内蒙古-鄂尔多斯"
+          ],
+          "province": "内蒙古",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 344,
           "name_zh": "范秀莲、杨飞",
-          "name_en": "Fan Xiulian、Yang Fei",
           "wealth_cny_100m": 200,
-          "wealth_usd_million": 2980,
           "company_zh": "海思科",
-          "company_hq_zh": "西藏山南",
           "residence_zh_raw": [
             "中国-辽宁-沈阳",
             "中国-辽宁-沈阳"
           ],
-          "residence_province": [
-            "辽宁"
-          ],
+          "province": "辽宁",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "辽宁"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 537,
+          "name_zh": "郑广文",
+          "wealth_cny_100m": 140,
+          "company_zh": "富创精密",
+          "residence_zh_raw": [
+            "中国-辽宁-沈阳"
+          ],
+          "province": "辽宁",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 696,
+          "name_zh": "何著胜",
+          "wealth_cny_100m": 110,
+          "company_zh": "后英",
+          "residence_zh_raw": [
+            "中国-辽宁-鞍山"
+          ],
+          "province": "辽宁",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 771,
+          "name_zh": "金鑫",
+          "wealth_cny_100m": 100,
+          "company_zh": "大金重工",
+          "residence_zh_raw": [
+            "中国-辽宁-阜新"
+          ],
+          "province": "辽宁",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 820,
+          "name_zh": "娄竞",
+          "wealth_cny_100m": 95,
+          "company_zh": "三生制药",
+          "residence_zh_raw": [
+            "中国-辽宁-沈阳"
+          ],
+          "province": "辽宁",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 163,
           "name_zh": "修涞贵、李艳华",
-          "name_en": "Xiu Laigui、Li Yanhua",
           "wealth_cny_100m": 400,
-          "wealth_usd_million": 5950,
           "company_zh": "修正药业",
-          "company_hq_zh": "吉林长春",
           "residence_zh_raw": [
             "中国-吉林-长春",
             "中国-吉林-长春"
           ],
-          "residence_province": [
-            "吉林"
-          ],
+          "province": "吉林",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "吉林"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1029,
+          "name_zh": "金磊、李凤玲",
+          "wealth_cny_100m": 75,
+          "company_zh": "佰仁医疗",
+          "residence_zh_raw": [
+            "中国-吉林-长春",
+            "中国-北京"
+          ],
+          "province": "吉林",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1264,
+          "name_zh": "金磊",
+          "wealth_cny_100m": 60,
+          "company_zh": "长春高新",
+          "residence_zh_raw": [
+            "中国-吉林-长春"
+          ],
+          "province": "吉林",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1448,
+          "name_zh": "张远",
+          "wealth_cny_100m": 50,
+          "company_zh": "致远新能",
+          "residence_zh_raw": [
+            "中国-吉林-长春"
+          ],
+          "province": "吉林",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 674,
           "name_zh": "张立国",
-          "name_en": "Zhang Liguo",
           "wealth_cny_100m": 115,
-          "wealth_usd_million": 1710,
           "company_zh": "敷尔佳",
-          "company_hq_zh": "黑龙江哈尔滨",
           "residence_zh_raw": [
             "中国-黑龙江-哈尔滨"
           ],
-          "residence_province": [
-            "黑龙江"
-          ],
+          "province": "黑龙江",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "黑龙江"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1264,
+          "name_zh": "王文博、吕冬芳",
+          "wealth_cny_100m": 60,
+          "company_zh": "天有为",
+          "residence_zh_raw": [
+            "中国-黑龙江-哈尔滨",
+            "中国-黑龙江-哈尔滨"
+          ],
+          "province": "黑龙江",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 11,
           "name_zh": "黄峥",
-          "name_en": "Huang Zheng",
           "wealth_cny_100m": 2020,
-          "wealth_usd_million": 30100,
           "company_zh": "拼多多",
-          "company_hq_zh": "上海长宁",
           "residence_zh_raw": [
             "中国-上海"
           ],
-          "residence_province": [
-            "上海"
-          ],
+          "province": "上海",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "上海"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 27,
+          "name_zh": "刘永行、刘相宇",
+          "wealth_cny_100m": 1370,
+          "company_zh": "东方希望",
+          "residence_zh_raw": [
+            "中国-上海",
+            "中国-上海"
+          ],
+          "province": "上海",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 28,
+          "name_zh": "于泳",
+          "wealth_cny_100m": 1360,
+          "company_zh": "鸿商产业",
+          "residence_zh_raw": [
+            "中国-上海"
+          ],
+          "province": "上海",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 33,
+          "name_zh": "蔡浩宇",
+          "wealth_cny_100m": 1280,
+          "company_zh": "米哈游",
+          "residence_zh_raw": [
+            "中国-上海"
+          ],
+          "province": "上海",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 35,
+          "name_zh": "钟慧娟",
+          "wealth_cny_100m": 1240,
+          "company_zh": "翰森",
+          "residence_zh_raw": [
+            "中国-上海"
+          ],
+          "province": "上海",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 6,
           "name_zh": "陈建华、范红卫",
-          "name_en": "Chen Jianhua、Fan Hongwei",
           "wealth_cny_100m": 3020,
-          "wealth_usd_million": 44900,
           "company_zh": "恒力",
-          "company_hq_zh": "江苏苏州",
           "residence_zh_raw": [
             "中国-江苏-苏州",
             "中国-江苏-苏州"
           ],
-          "residence_province": [
-            "江苏"
-          ],
+          "province": "江苏",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "江苏"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 25,
+          "name_zh": "严昊",
+          "wealth_cny_100m": 1450,
+          "company_zh": "太平洋建设",
+          "residence_zh_raw": [
+            "中国-江苏-南京"
+          ],
+          "province": "江苏",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 37,
+          "name_zh": "袁富根",
+          "wealth_cny_100m": 1170,
+          "company_zh": "东山精密",
+          "residence_zh_raw": [
+            "中国-江苏-苏州"
+          ],
+          "province": "江苏",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 42,
+          "name_zh": "邹支农",
+          "wealth_cny_100m": 1050,
+          "company_zh": "天孚通信",
+          "residence_zh_raw": [
+            "中国-江苏-苏州"
+          ],
+          "province": "江苏",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 44,
+          "name_zh": "裴振华、容建芬",
+          "wealth_cny_100m": 980,
+          "company_zh": "天华超净",
+          "residence_zh_raw": [
+            "中国-江苏-苏州",
+            "中国-江苏-苏州"
+          ],
+          "province": "江苏",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 2,
           "name_zh": "钟睒睒",
-          "name_en": "Zhong Shanshan",
           "wealth_cny_100m": 4100,
-          "wealth_usd_million": 61000,
           "company_zh": "养生堂",
-          "company_hq_zh": "浙江杭州",
           "residence_zh_raw": [
             "中国-浙江-杭州"
           ],
-          "residence_province": [
-            "浙江"
-          ],
+          "province": "浙江",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "浙江"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 7,
+          "name_zh": "梁文锋",
+          "wealth_cny_100m": 2800,
+          "company_zh": "深度求索",
+          "residence_zh_raw": [
+            "中国-浙江-杭州"
+          ],
+          "province": "浙江",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 8,
+          "name_zh": "丁磊",
+          "wealth_cny_100m": 2750,
+          "company_zh": "网易",
+          "residence_zh_raw": [
+            "中国-浙江-杭州"
+          ],
+          "province": "浙江",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 13,
+          "name_zh": "马云",
+          "wealth_cny_100m": 1850,
+          "company_zh": "阿里系",
+          "residence_zh_raw": [
+            "中国-浙江-杭州"
+          ],
+          "province": "浙江",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 14,
+          "name_zh": "李书福",
+          "wealth_cny_100m": 1800,
+          "company_zh": "吉利",
+          "residence_zh_raw": [
+            "中国-浙江-杭州"
+          ],
+          "province": "浙江",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 96,
           "name_zh": "曹仁贤、苏蕾",
-          "name_en": "Cao Renxian、Su Lei",
           "wealth_cny_100m": 615,
-          "wealth_usd_million": 9150,
           "company_zh": "阳光电源",
-          "company_hq_zh": "安徽合肥",
           "residence_zh_raw": [
             "中国-安徽-合肥",
             "中国-安徽-合肥"
           ],
-          "residence_province": [
-            "安徽"
-          ],
+          "province": "安徽",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "安徽"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 326,
+          "name_zh": "余竹云",
+          "wealth_cny_100m": 215,
+          "company_zh": "中环新能源",
+          "residence_zh_raw": [
+            "中国-安徽-合肥"
+          ],
+          "province": "安徽",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 483,
+          "name_zh": "程卓",
+          "wealth_cny_100m": 155,
+          "company_zh": "芯碁微装",
+          "residence_zh_raw": [
+            "中国-安徽-合肥"
+          ],
+          "province": "安徽",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 559,
+          "name_zh": "吴绪顺",
+          "wealth_cny_100m": 136,
+          "company_zh": "三七互娱",
+          "residence_zh_raw": [
+            "中国-安徽-芜湖"
+          ],
+          "province": "安徽",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 582,
+          "name_zh": "倪永培",
+          "wealth_cny_100m": 133,
+          "company_zh": "迎驾",
+          "residence_zh_raw": [
+            "中国-安徽-六安"
+          ],
+          "province": "安徽",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 3,
           "name_zh": "曾毓群",
-          "name_en": "Zeng Yuqun",
           "wealth_cny_100m": 3850,
-          "wealth_usd_million": 57300,
           "company_zh": "宁德时代",
-          "company_hq_zh": "福建宁德",
           "residence_zh_raw": [
             "中国-福建-宁德"
           ],
-          "residence_province": [
-            "福建"
-          ],
+          "province": "福建",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "福建"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 15,
+          "name_zh": "黄世霖",
+          "wealth_cny_100m": 1750,
+          "company_zh": "宁德时代",
+          "residence_zh_raw": [
+            "中国-福建-宁德"
+          ],
+          "province": "福建",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 68,
+          "name_zh": "李平",
+          "wealth_cny_100m": 740,
+          "company_zh": "宁德时代",
+          "residence_zh_raw": [
+            "中国-福建-宁德"
+          ],
+          "province": "福建",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 114,
+          "name_zh": "许世辉",
+          "wealth_cny_100m": 550,
+          "company_zh": "达利食品",
+          "residence_zh_raw": [
+            "中国-福建-泉州"
+          ],
+          "province": "福建",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 161,
+          "name_zh": "丁世忠",
+          "wealth_cny_100m": 405,
+          "company_zh": "安踏",
+          "residence_zh_raw": [
+            "中国-福建-泉州"
+          ],
+          "province": "福建",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 106,
           "name_zh": "叶森然",
-          "name_en": "Ye Senran",
           "wealth_cny_100m": 570,
-          "wealth_usd_million": 8480,
           "company_zh": "红板科技",
-          "company_hq_zh": "江西吉安",
           "residence_zh_raw": [
             "中国-江西-吉安"
           ],
-          "residence_province": [
-            "江西"
-          ],
+          "province": "江西",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "江西"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 307,
+          "name_zh": "李良彬",
+          "wealth_cny_100m": 225,
+          "company_zh": "赣锋锂业",
+          "residence_zh_raw": [
+            "中国-江西-新余"
+          ],
+          "province": "江西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 344,
+          "name_zh": "黄泽兰、赖香英",
+          "wealth_cny_100m": 200,
+          "company_zh": "章源钨业",
+          "residence_zh_raw": [
+            "中国-江西-赣州",
+            "中国-江西-赣州"
+          ],
+          "province": "江西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 362,
+          "name_zh": "马科",
+          "wealth_cny_100m": 190,
+          "company_zh": "德福科技",
+          "residence_zh_raw": [
+            "中国-江西-九江"
+          ],
+          "province": "江西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 463,
+          "name_zh": "高明清",
+          "wealth_cny_100m": 160,
+          "company_zh": "万国黄金集团",
+          "residence_zh_raw": [
+            "中国-江西-宜春"
+          ],
+          "province": "江西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 19,
           "name_zh": "张刚",
-          "name_en": "Zhang Gang",
           "wealth_cny_100m": 1550,
-          "wealth_usd_million": 23100,
           "company_zh": "信发铝电",
-          "company_hq_zh": "山东聊城",
           "residence_zh_raw": [
             "中国-山东-聊城"
           ],
-          "residence_province": [
-            "山东"
-          ],
+          "province": "山东",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "山东"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 21,
+          "name_zh": "王伟修、王晓东",
+          "wealth_cny_100m": 1500,
+          "company_zh": "中际旭创",
+          "residence_zh_raw": [
+            "中国-山东-烟台",
+            "中国-山东-烟台"
+          ],
+          "province": "山东",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 76,
+          "name_zh": "张波",
+          "wealth_cny_100m": 705,
+          "company_zh": "魏桥创业",
+          "residence_zh_raw": [
+            "中国-山东-滨州"
+          ],
+          "province": "山东",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 116,
+          "name_zh": "杜双华",
+          "wealth_cny_100m": 545,
+          "company_zh": "日照钢铁",
+          "residence_zh_raw": [
+            "中国-山东-日照"
+          ],
+          "province": "山东",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 117,
+          "name_zh": "张红霞",
+          "wealth_cny_100m": 540,
+          "company_zh": "魏桥创业",
+          "residence_zh_raw": [
+            "中国-山东-滨州"
+          ],
+          "province": "山东",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 19,
           "name_zh": "秦英林、钱瑛",
-          "name_en": "Qin Yinglin、Qian Ying",
           "wealth_cny_100m": 1550,
-          "wealth_usd_million": 23100,
           "company_zh": "牧原",
-          "company_hq_zh": "河南南阳",
           "residence_zh_raw": [
             "中国-河南-南阳",
             "中国-河南-南阳"
           ],
-          "residence_province": [
-            "河南"
-          ],
+          "province": "河南",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "河南"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 236,
+          "name_zh": "张红甫",
+          "wealth_cny_100m": 290,
+          "company_zh": "蜜雪",
+          "residence_zh_raw": [
+            "中国-河南-郑州"
+          ],
+          "province": "河南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 236,
+          "name_zh": "张红超",
+          "wealth_cny_100m": 290,
+          "company_zh": "蜜雪",
+          "residence_zh_raw": [
+            "中国-河南-郑州"
+          ],
+          "province": "河南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 463,
+          "name_zh": "安康",
+          "wealth_cny_100m": 160,
+          "company_zh": "华兰生物",
+          "residence_zh_raw": [
+            "中国-河南-新乡"
+          ],
+          "province": "河南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 498,
+          "name_zh": "刘卫平",
+          "wealth_cny_100m": 150,
+          "company_zh": "卫龙",
+          "residence_zh_raw": [
+            "中国-河南-漯河"
+          ],
+          "province": "河南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 179,
           "name_zh": "黄立、黄晟",
-          "name_en": "Huang Li、Huang Sheng",
           "wealth_cny_100m": 360,
-          "wealth_usd_million": 5360,
           "company_zh": "高德电气",
-          "company_hq_zh": "湖北武汉",
           "residence_zh_raw": [
             "中国-湖北-武汉",
             "中国-湖北-武汉"
           ],
-          "residence_province": [
-            "湖北"
-          ],
+          "province": "湖北",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "湖北"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 426,
+          "name_zh": "吴少勋",
+          "wealth_cny_100m": 170,
+          "company_zh": "劲牌",
+          "residence_zh_raw": [
+            "中国-湖北-黄石"
+          ],
+          "province": "湖北",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 583,
+          "name_zh": "彭骞",
+          "wealth_cny_100m": 130,
+          "company_zh": "精测电子",
+          "residence_zh_raw": [
+            "中国-湖北-武汉"
+          ],
+          "province": "湖北",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 645,
+          "name_zh": "潘协保",
+          "wealth_cny_100m": 120,
+          "company_zh": "平安电工",
+          "residence_zh_raw": [
+            "中国-湖北-咸宁"
+          ],
+          "province": "湖北",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 645,
+          "name_zh": "李志刚",
+          "wealth_cny_100m": 120,
+          "company_zh": "帝尔激光",
+          "residence_zh_raw": [
+            "中国-湖北-武汉"
+          ],
+          "province": "湖北",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 33,
           "name_zh": "周群飞、郑俊龙",
-          "name_en": "Zhou Qunfei、Zheng Junlong",
           "wealth_cny_100m": 1280,
-          "wealth_usd_million": 19000,
           "company_zh": "蓝思科技",
-          "company_hq_zh": "湖南长沙",
           "residence_zh_raw": [
             "中国-湖南-长沙",
             "中国-湖南-长沙"
           ],
-          "residence_province": [
-            "湖南"
-          ],
+          "province": "湖南",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "湖南"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 75,
+          "name_zh": "梁稳根、梁在中",
+          "wealth_cny_100m": 715,
+          "company_zh": "三一",
+          "residence_zh_raw": [
+            "中国-湖南-长沙",
+            "中国-湖南-长沙"
+          ],
+          "province": "湖南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 156,
+          "name_zh": "陈邦",
+          "wealth_cny_100m": 420,
+          "company_zh": "爱尔眼科",
+          "residence_zh_raw": [
+            "中国-湖南-长沙"
+          ],
+          "province": "湖南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 186,
+          "name_zh": "阳萌、贺丽",
+          "wealth_cny_100m": 345,
+          "company_zh": "安克",
+          "residence_zh_raw": [
+            "中国-湖南-长沙",
+            "中国-湖南-长沙"
+          ],
+          "province": "湖南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 195,
+          "name_zh": "曾小山",
+          "wealth_cny_100m": 335,
+          "company_zh": "曾氏企业",
+          "residence_zh_raw": [
+            "中国-湖南-长沙"
+          ],
+          "province": "湖南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 4,
           "name_zh": "马化腾",
-          "name_en": "Ma Huateng",
           "wealth_cny_100m": 3460,
-          "wealth_usd_million": 51500,
           "company_zh": "腾讯",
-          "company_hq_zh": "广东深圳",
           "residence_zh_raw": [
             "中国-广东-深圳"
           ],
-          "residence_province": [
-            "广东"
-          ],
+          "province": "广东",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "广东"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 5,
+          "name_zh": "何享健",
+          "wealth_cny_100m": 3100,
+          "company_zh": "美的",
+          "residence_zh_raw": [
+            "中国-广东-佛山"
+          ],
+          "province": "广东",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 16,
+          "name_zh": "吕向阳、张长虹",
+          "wealth_cny_100m": 1700,
+          "company_zh": "融捷",
+          "residence_zh_raw": [
+            "中国-广东-广州",
+            "中国-广东-广州"
+          ],
+          "province": "广东",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 21,
+          "name_zh": "王传福",
+          "wealth_cny_100m": 1500,
+          "company_zh": "比亚迪",
+          "residence_zh_raw": [
+            "中国-广东-深圳"
+          ],
+          "province": "广东",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 26,
+          "name_zh": "张志东",
+          "wealth_cny_100m": 1400,
+          "company_zh": "腾讯",
+          "residence_zh_raw": [
+            "中国-广东-深圳"
+          ],
+          "province": "广东",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 860,
           "name_zh": "史英文、董晓丽",
-          "name_en": "Shi Yingwen、Dong Xiaoli",
           "wealth_cny_100m": 90,
-          "wealth_usd_million": 1340,
           "company_zh": "荣和",
-          "company_hq_zh": "广西南宁",
           "residence_zh_raw": [
             "中国-广西-南宁",
             "中国-广西南宁"
           ],
-          "residence_province": [
-            "广西"
-          ],
+          "province": "广西",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "广西"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1029,
+          "name_zh": "黎福超",
+          "wealth_cny_100m": 75,
+          "company_zh": "福达股份",
+          "residence_zh_raw": [
+            "中国-广西-桂林"
+          ],
+          "province": "广西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1097,
+          "name_zh": "李建国、蒋鹂北",
+          "wealth_cny_100m": 70,
+          "company_zh": "润建股份",
+          "residence_zh_raw": [
+            "中国-广西-南宁",
+            "中国-广东-广州"
+          ],
+          "province": "广西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1448,
+          "name_zh": "冯小华",
+          "wealth_cny_100m": 50,
+          "company_zh": "洋浦南华糖业",
+          "residence_zh_raw": [
+            "中国-广西-南宁"
+          ],
+          "province": "广西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 537,
           "name_zh": "李志远、靖宇清",
-          "name_en": "Li Zhiyuan、Jing Yuqing",
           "wealth_cny_100m": 140,
-          "wealth_usd_million": 2080,
           "company_zh": "金盘科技",
-          "company_hq_zh": "海南海口",
           "residence_zh_raw": [
             "中国-海南-海口",
             "中国-海南-海口"
           ],
-          "residence_province": [
-            "海南"
-          ],
+          "province": "海南",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "海南"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1097,
+          "name_zh": "李红京",
+          "wealth_cny_100m": 70,
+          "company_zh": "道通科技",
+          "residence_zh_raw": [
+            "中国-海口"
+          ],
+          "province": "海南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 242,
           "name_zh": "蒋仁生",
-          "name_en": "Jiang Rensheng",
           "wealth_cny_100m": 285,
-          "wealth_usd_million": 4240,
           "company_zh": "智飞生物",
-          "company_hq_zh": "重庆",
           "residence_zh_raw": [
             "中国-重庆"
           ],
-          "residence_province": [
-            "重庆"
-          ],
+          "province": "重庆",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "重庆"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 396,
+          "name_zh": "王兵、夏冰",
+          "wealth_cny_100m": 180,
+          "company_zh": "臻宝科技",
+          "residence_zh_raw": [
+            "中国-山东-东营",
+            "中国-重庆"
+          ],
+          "province": "重庆",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 407,
+          "name_zh": "袁志伦",
+          "wealth_cny_100m": 175,
+          "company_zh": "博赛矿业",
+          "residence_zh_raw": [
+            "中国-重庆"
+          ],
+          "province": "重庆",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 516,
+          "name_zh": "吴冠江、刘铁鹰",
+          "wealth_cny_100m": 145,
+          "company_zh": "智飞生物",
+          "residence_zh_raw": [
+            "中国-重庆",
+            "中国-重庆"
+          ],
+          "province": "重庆",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 537,
+          "name_zh": "张兴海、颜敏",
+          "wealth_cny_100m": 140,
+          "company_zh": "小康控股",
+          "residence_zh_raw": [
+            "中国-重庆",
+            "中国-重庆"
+          ],
+          "province": "重庆",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 64,
           "name_zh": "朱义",
-          "name_en": "Zhu Yi",
           "wealth_cny_100m": 790,
-          "wealth_usd_million": 11800,
           "company_zh": "百利天恒",
-          "company_hq_zh": "四川成都",
           "residence_zh_raw": [
             "中国-成都"
           ],
-          "residence_province": [
-            "四川"
-          ],
+          "province": "四川",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "四川"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 87,
+          "name_zh": "刘永好",
+          "wealth_cny_100m": 650,
+          "company_zh": "新希望",
+          "residence_zh_raw": [
+            "中国-四川-成都"
+          ],
+          "province": "四川",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 106,
+          "name_zh": "刘汉元、管亚梅",
+          "wealth_cny_100m": 570,
+          "company_zh": "通威",
+          "residence_zh_raw": [
+            "中国-四川-成都",
+            "中国-四川-成都"
+          ],
+          "province": "四川",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 129,
+          "name_zh": "汪俊林",
+          "wealth_cny_100m": 485,
+          "company_zh": "郎酒",
+          "residence_zh_raw": [
+            "中国-四川-成都"
+          ],
+          "province": "四川",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 163,
+          "name_zh": "黄晓雷",
+          "wealth_cny_100m": 400,
+          "company_zh": "新易盛",
+          "residence_zh_raw": [
+            "中国-四川-成都"
+          ],
+          "province": "四川",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 696,
           "name_zh": "李妙行",
-          "name_en": "Li Miaohang",
           "wealth_cny_100m": 110,
-          "wealth_usd_million": 1640,
           "company_zh": "老干妈",
-          "company_hq_zh": "贵州贵阳",
           "residence_zh_raw": [
             "中国-贵州-贵阳"
           ],
-          "residence_province": [
-            "贵州"
-          ],
+          "province": "贵州",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "贵州"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 735,
+          "name_zh": "李贵山",
+          "wealth_cny_100m": 105,
+          "company_zh": "老干妈",
+          "residence_zh_raw": [
+            "中国-贵州-贵阳"
+          ],
+          "province": "贵州",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 483,
           "name_zh": "李晓明",
-          "name_en": "Li Xiaoming",
           "wealth_cny_100m": 155,
-          "wealth_usd_million": 2310,
           "company_zh": "恩捷股份",
-          "company_hq_zh": "云南玉溪",
           "residence_zh_raw": [
             "中国-云南-玉溪"
           ],
-          "residence_province": [
-            "云南"
-          ],
+          "province": "云南",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "云南"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 611,
+          "name_zh": "李晓华",
+          "wealth_cny_100m": 125,
+          "company_zh": "恩捷股份",
+          "residence_zh_raw": [
+            "中国-云南-玉溪"
+          ],
+          "province": "云南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 674,
+          "name_zh": "李晓明",
+          "wealth_cny_100m": 115,
+          "company_zh": "汇绿生态",
+          "residence_zh_raw": [
+            "中国-云南-玉溪"
+          ],
+          "province": "云南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 965,
+          "name_zh": "何祖训",
+          "wealth_cny_100m": 80,
+          "company_zh": "神农集团",
+          "residence_zh_raw": [
+            "中国-云南-昆明"
+          ],
+          "province": "云南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1448,
+          "name_zh": "郭振宇",
+          "wealth_cny_100m": 50,
+          "company_zh": "贝泰妮",
+          "residence_zh_raw": [
+            "中国-云南-昆明"
+          ],
+          "province": "云南",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 583,
           "name_zh": "雷菊芳、程若琼",
-          "name_en": "Lei Jufang、Cheng Ruoqiong",
           "wealth_cny_100m": 130,
-          "wealth_usd_million": 1930,
           "company_zh": "奇正藏药",
-          "company_hq_zh": "西藏林芝",
           "residence_zh_raw": [
             "中国-西藏-林芝",
             "中国-西藏-林芝"
           ],
-          "residence_province": [
-            "西藏"
-          ],
+          "province": "西藏",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "西藏"
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 264,
           "name_zh": "李春安",
-          "name_en": "Li Chunan",
           "wealth_cny_100m": 260,
-          "wealth_usd_million": 3870,
           "company_zh": "隆基",
-          "company_hq_zh": "陕西西安",
           "residence_zh_raw": [
             "中国-陕西-西安"
           ],
-          "residence_province": [
-            "陕西"
-          ],
+          "province": "陕西",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "陕西"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 289,
+          "name_zh": "李振国、李喜燕",
+          "wealth_cny_100m": 240,
+          "company_zh": "隆基",
+          "residence_zh_raw": [
+            "中国-陕西-西安",
+            "中国-陕西-西安"
+          ],
+          "province": "陕西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 299,
+          "name_zh": "张欣刚",
+          "wealth_cny_100m": 230,
+          "company_zh": "源杰科技",
+          "residence_zh_raw": [
+            "中国-陕西-西安"
+          ],
+          "province": "陕西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 381,
+          "name_zh": "严建亚、范代娣",
+          "wealth_cny_100m": 185,
+          "company_zh": "巨子生物",
+          "residence_zh_raw": [
+            "中国-西安",
+            "中国-陕西-西安"
+          ],
+          "province": "陕西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 583,
+          "name_zh": "寇晓康、高月静",
+          "wealth_cny_100m": 130,
+          "company_zh": "蓝晓科技",
+          "residence_zh_raw": [
+            "中国-陕西-西安",
+            "中国-陕西-西安"
+          ],
+          "province": "陕西",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 463,
           "name_zh": "李明、杜楠",
-          "name_en": "Li Ming、Dunan",
           "wealth_cny_100m": 160,
-          "wealth_usd_million": 2380,
           "company_zh": "亚特",
-          "company_hq_zh": "甘肃陇南",
           "residence_zh_raw": [
             "中国-甘肃-陇南",
             "中国-甘肃-陇南"
           ],
-          "residence_province": [
-            "甘肃"
-          ],
+          "province": "甘肃",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "甘肃"
+          "retrieved": "2026-12-02"
         },
         {
-          "province": "青海",
-          "rank": null,
-          "name_zh": null,
-          "note": "本榜无居住地在该省的上榜者",
+          "rank": 674,
+          "name_zh": "赵满堂",
+          "wealth_cny_100m": 115,
+          "company_zh": "盛达",
+          "residence_zh_raw": [
+            "中国-甘肃-天水"
+          ],
+          "province": "甘肃",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1264,
+          "name_zh": "张国芳",
+          "wealth_cny_100m": 60,
+          "company_zh": "国芳",
+          "residence_zh_raw": [
+            "中国-甘肃-兰州"
+          ],
+          "province": "甘肃",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
         },
         {
           "rank": 21,
           "name_zh": "党彦宝",
-          "name_en": "Dang Yanbao",
           "wealth_cny_100m": 1500,
-          "wealth_usd_million": 22300,
           "company_zh": "宝丰",
-          "company_hq_zh": "宁夏银川",
           "residence_zh_raw": [
             "中国-宁夏-吴忠"
           ],
-          "residence_province": [
-            "宁夏"
-          ],
+          "province": "宁夏",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "宁夏"
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 445,
           "name_zh": "顾伟",
-          "name_en": "Gu Wei",
           "wealth_cny_100m": 165,
-          "wealth_usd_million": 2460,
           "company_zh": "兆驰股份",
-          "company_hq_zh": "广东深圳",
           "residence_zh_raw": [
             "中国-新疆-乌鲁木齐"
           ],
-          "residence_province": [
-            "新疆"
-          ],
+          "province": "新疆",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "新疆"
+          "retrieved": "2026-12-02"
         },
         {
-          "rank": 9,
-          "name_zh": "李嘉诚、李泽钜",
-          "name_en": "Li Ka-shing、Victor Li Tzar Kuoi",
-          "wealth_cny_100m": 2530,
-          "wealth_usd_million": 37600,
-          "company_zh": "长江实业",
-          "company_hq_zh": "香港",
+          "rank": 696,
+          "name_zh": "孙广信",
+          "wealth_cny_100m": 110,
+          "company_zh": "广汇",
           "residence_zh_raw": [
-            "中国-香港",
-            "中国-香港"
+            "中国-新疆-乌鲁木齐"
           ],
-          "residence_province": [
-            "香港"
-          ],
+          "province": "新疆",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "香港"
+          "retrieved": "2026-12-02"
         },
         {
-          "province": "澳门",
-          "rank": null,
-          "name_zh": null,
-          "note": "本榜无居住地在该省的上榜者",
+          "rank": 735,
+          "name_zh": "张新",
+          "wealth_cny_100m": 105,
+          "company_zh": "特变电工",
+          "residence_zh_raw": [
+            "中国-新疆-昌吉"
+          ],
+          "province": "新疆",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 1448,
+          "name_zh": "米恩华",
+          "wealth_cny_100m": 50,
+          "company_zh": "华凌工贸",
+          "residence_zh_raw": [
+            "中国-新疆-乌鲁木齐"
+          ],
+          "province": "新疆",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
         },
         {
           "rank": 29,
           "name_zh": "张虔生",
-          "name_en": "Jason Chang",
           "wealth_cny_100m": 1350,
-          "wealth_usd_million": 20100,
           "company_zh": "日月光",
-          "company_hq_zh": "台湾高雄",
           "residence_zh_raw": [
             "中国-台湾-高雄"
           ],
-          "residence_province": [
-            "台湾"
-          ],
+          "province": "台湾",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "台湾"
+          "retrieved": "2026-12-02"
         },
         {
           "rank": 29,
           "name_zh": "林聪吉",
-          "name_en": "Lin Tsung-Chi",
           "wealth_cny_100m": 1350,
-          "wealth_usd_million": 20100,
           "company_zh": "川湖科技",
-          "company_hq_zh": "台湾高雄",
           "residence_zh_raw": [
             "台湾高雄"
           ],
-          "residence_province": [
-            "台湾"
-          ],
+          "province": "台湾",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
-          "retrieved": "2026-12-02",
-          "province": "台湾"
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 36,
+          "name_zh": "郭台铭",
+          "wealth_cny_100m": 1230,
+          "company_zh": "鸿海",
+          "residence_zh_raw": [
+            "中国-台湾-台北"
+          ],
+          "province": "台湾",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 52,
+          "name_zh": "郑崇华",
+          "wealth_cny_100m": 905,
+          "company_zh": "台达电子",
+          "residence_zh_raw": [
+            "中国-台湾-台北"
+          ],
+          "province": "台湾",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 55,
+          "name_zh": "林百里",
+          "wealth_cny_100m": 895,
+          "company_zh": "广达电脑",
+          "residence_zh_raw": [
+            "中国-台湾-桃园"
+          ],
+          "province": "台湾",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 9,
+          "name_zh": "李嘉诚、李泽钜",
+          "wealth_cny_100m": 2530,
+          "company_zh": "长江实业",
+          "residence_zh_raw": [
+            "中国-香港",
+            "中国-香港"
+          ],
+          "province": "香港",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 18,
+          "name_zh": "郑家纯",
+          "wealth_cny_100m": 1650,
+          "company_zh": "周大福",
+          "residence_zh_raw": [
+            "中国-香港"
+          ],
+          "province": "香港",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 24,
+          "name_zh": "李蔡美灵",
+          "wealth_cny_100m": 1480,
+          "company_zh": "李锦记",
+          "residence_zh_raw": [
+            "中国-香港"
+          ],
+          "province": "香港",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 41,
+          "name_zh": "吴光正",
+          "wealth_cny_100m": 1070,
+          "company_zh": "会德丰",
+          "residence_zh_raw": [
+            "中国-香港"
+          ],
+          "province": "香港",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "rank": 44,
+          "name_zh": "王卫",
+          "wealth_cny_100m": 980,
+          "company_zh": "顺丰",
+          "residence_zh_raw": [
+            "中国-香港"
+          ],
+          "province": "香港",
+          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
+          "retrieved": "2026-12-02"
         }
       ]
     }

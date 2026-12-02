@@ -27,12 +27,14 @@ python -m http.server 8000 -d site
 | 各省人均可支配收入、常住人口、预期寿命 | [国家统计局](https://www.stats.gov.cn/) | 2025 年；预期寿命 2020 年 | 注明出处 |
 | 生命表、人口 | [联合国《世界人口展望 2024》](https://population.un.org/wpp/) | 1950–2026 年 | CC BY 3.0 IGO |
 | 各国人均国民收入、人口 | [世界银行](https://data.worldbank.org/) | 各国最近一年 | CC BY 4.0 |
-| 首富 | [胡润](https://www.hurun.net/) 全球富豪榜 2026、百富榜 2026 | 2026 年 | 只引姓名、财富和公司，注明出处 |
+| 富豪榜 | [胡润](https://www.hurun.net/) 全球富豪榜 2026、百富榜 2026 | 2026 年 | 全世界、全国各取前 10，各省取前 5；只引姓名、财富和公司，注明出处 |
 | 首屏地球的陆地轮廓 | [Natural Earth](https://www.naturalearthdata.com/) 1:50m land | — | 公有领域 |
 
 每个来源的取得日期、口径、抽查过的数字和已知的坑，写在 `data/raw/*/README.md` 里。口径上要注意的几件事，网页底部「数据来源和口径」一节有通俗版。
 
-几个原始下载包太大，或者使用条款不允许再分发（WHO 生命表、政府网页存档、福布斯榜单），没有放进仓库，`.gitignore` 里列着；需要的话按各 README 里写的地址重新下载。
+各省富豪榜由 `node tools/hurun-provinces.mjs` 从胡润官网接口重新生成，只把各省前 5 写进 `data/raw/map-richlist/hurun-2026.json`，完整名单不落盘。
+
+几个原始下载包太大，或者使用条款不允许再分发（WHO 生命表、政府网页存档、福布斯榜单、胡润完整名单），没有放进仓库，`.gitignore` 里列着；需要的话按各 README 里写的地址重新下载。
 
 ## 为什么用方块图不用地图
 
