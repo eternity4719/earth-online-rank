@@ -95,6 +95,26 @@
       </div>
       <div class="breakdown" id="breakdown"></div>
     </div>
+
+    <div class="ledger" id="ledger">
+      <header class="sec-head"><p class="eyebrow mono">LIFETIME LEDGER</p><h2 data-i18n="led.h2">人生账本</h2><p data-i18n="led.p"></p></header>
+      <div class="ledger-grid">
+        <form class="hud ledger-in" id="ledger-form" autocomplete="off">
+          <p class="hud-title mono"><span>INPUT</span><em data-i18n="led.inTitle">每月收支</em></p>
+          <label class="f"><span><span data-i18n="led.mi">每月收入</span> <b class="cur" data-cur></b> <em id="mi-parsed"></em></span>
+            <input id="mi" type="text" inputmode="decimal" data-i18n-ph="led.miPh"></label>
+          <label class="f"><span><span data-i18n="led.me">每月开销</span> <b class="cur" data-cur></b> <em id="me-parsed"></em></span>
+            <input id="me" type="text" inputmode="decimal" data-i18n-ph="led.mePh"></label>
+          <div class="f2">
+            <label class="f"><span data-i18n="led.retire">干到几岁</span><input id="retire" type="number" inputmode="numeric" min="18" max="100"></label>
+            <label class="f"><span><span data-i18n="led.pension">退休后月收入</span> <em id="pen-parsed"></em></span>
+              <input id="pension" type="text" inputmode="decimal" data-i18n-ph="led.penPh"></label>
+          </div>
+          <p class="hint" data-i18n="led.hint"></p>
+        </form>
+        <div class="hud ledger-out" id="ledger-out"></div>
+      </div>
+    </div>
   </section>
 
   <section id="rich" class="sec">

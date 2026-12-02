@@ -263,3 +263,32 @@ input:focus, select:focus { outline: none; border-color: var(--cyan); box-shadow
 .tiles.en .tile { font-size: 10px; font-weight: 600; line-height: 1.15; word-break: break-word; }
 
 [hidden] { display: none !important; }
+
+/* 人生账本 */
+.ledger { margin-top: 56px; }
+.ledger-grid { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 24px; align-items: start; }
+@media (max-width: 940px) { .ledger-grid { grid-template-columns: minmax(0, 1fr); } }
+.ledger-in { padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+.ledger-in .hud-title { margin-bottom: 2px; }
+.ledger-out { padding: 18px 20px; }
+.lt { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; background: rgba(2, 8, 12, .6); border: 1px solid rgba(79, 227, 255, .1); min-width: 0; }
+.lt-l { font-size: 12px; color: var(--mute); }
+.lt-v { font-family: var(--disp); font-size: 24px; font-weight: 800; color: var(--ink); line-height: 1.25; overflow-wrap: anywhere; }
+.lt-s { font-size: 11px; color: var(--mute); }
+.lt.big { border-left: 2px solid var(--amber); }
+.lt.big .lt-v { font-size: 44px; color: var(--amber); text-shadow: 0 0 18px rgba(240, 166, 60, .45); }
+.lt.good .lt-v { color: var(--r1); }
+.lt.bad .lt-v { color: #ff8b8b; }
+.lt-hero { margin-bottom: 10px; }
+.lt-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.lt-row.two { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 10px; }
+@media (max-width: 640px) { .lt-row, .lt-row.two { grid-template-columns: minmax(0, 1fr); } .lt.big .lt-v { font-size: 34px; } }
+.lt-verdict { margin: 12px 0 0; font-size: 15px; }
+.lt-verdict b { font-family: var(--mono); }
+.lt-verdict.good b { color: var(--r1); }
+.lt-verdict.bad b { color: #ff8b8b; }
+.lt-verdict span { color: var(--mute); font-size: 12px; }
+.lt-bar { height: 8px; background: rgba(79, 227, 255, .08); margin: 8px 0 4px; }
+.lt-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--cyan), var(--amber)); box-shadow: 0 0 10px rgba(79, 227, 255, .5); }
+.lt-rich { margin: 12px 0 0; font-size: 14px; color: var(--mute); }
+.lt-rich b { color: var(--amber); font-family: var(--mono); }

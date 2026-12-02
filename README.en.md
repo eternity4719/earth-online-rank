@@ -21,7 +21,8 @@ Enter your birth year, pre-tax income and net worth. The globe spins to where yo
 - **Global server**: your rank among the world's 5.5 billion adults;
 - **National server**: your rank among adults in your country (212 countries and territories, in your own currency);
 - **Region server**: for China, your rank in your province;
-- **Still online**: how many people born the same year as you are still alive, and roughly how many years of playtime you have left.
+- **Still online**: how many people born the same year as you are still alive, and roughly how many years of playtime you have left;
+- **Lifetime ledger**: add your monthly income and spending to see your lifetime earnings, what you will still spend, the age your savings run out and what an hour of your time is worth.
 
 You get a player dossier with a rarity tier (Common, Uncommon, Rare, Epic, Legendary) for each stat, and can save it as an image to share.
 

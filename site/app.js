@@ -447,6 +447,7 @@ function renderResult(animate) {
   if (r.prov) selectProv(r.prov.code);
   markMine();
   updateWorldYou();
+  renderLedger();
   if (state.selCountry) showCountry(state.selCountry);
   if (animate) countUp();
 }
@@ -566,6 +567,86 @@ function renderBreakdown(r) {
       <p>${t('bk.lifeP', { y: D.lifeYear, a: r.age, c: natName, s: t(`sexName.${r.f.sex}`), e: r.life.exNat, w: r.life.exWo })}${r.birth < 1950 ? ` ${t('bk.pre1950')}` : ''}</p></section>`);
   }
   $('#breakdown').innerHTML = parts.join('');
+}
+
+// ---------- 人生账本 ----------
+// 一律按今天的钱算：不算涨薪、通胀、投资收益。剩余寿命用所选国家、这个年龄、这个性别的平均值。
+const WORK_START = 22;
+const HOURS_PER_MONTH = 21.75 * 8;
+function defaultRetire(sex) {
+  if (C?.iso3 !== 'CHN') return 65;
+  // 中国 2025 年起渐进延迟退休，目标是男 63、女职工 55 或 58，这里取 58
+  return sex === 'female' ? 58 : sex === 'male' ? 63 : 60;
+}
+function saveLedger() {
+  const v = Object.fromEntries(['mi', 'me', 'retire', 'pension'].map((id) => [id, $(`#${id}`).value]));
+  try { localStorage.setItem('eo-ledger', JSON.stringify(v)); } catch (e) { /* 隐私模式 */ }
+}
+function restoreLedger() {
+  try {
+    const v = JSON.parse(localStorage.getItem('eo-ledger') || 'null');
+    if (v) for (const id of ['mi', 'me', 'retire', 'pension']) $(`#${id}`).value = v[id] ?? '';
+  } catch (e) { /* 隐私模式 */ }
+}
+function renderLedger() {
+  const out = $('#ledger-out');
+  const r = state.result;
+  for (const [id, pid] of [['mi', 'mi-parsed'], ['me', 'me-parsed'], ['pension', 'pen-parsed']]) {
+    const v = parseMoney($(`#${id}`).value);
+    $(`#${pid}`).textContent = v == null || Number.isNaN(v) ? '' : `= ${fmtMoney(v)}`;
+  }
+  $('#retire').placeholder = String(defaultRetire(r?.f.sex ?? $('#sex').value));
+  if (!r?.life) { out.innerHTML = `<p class="tip">${t('led.needBirth')}</p>`; return; }
+  const mi = parseMoney($('#mi').value);
+  const me = parseMoney($('#me').value);
+  const pen = parseMoney($('#pension').value) ?? 0;
+  if (!(mi >= 0) || !(me >= 0) || Number.isNaN(pen)) { out.innerHTML = `<p class="tip">${t('led.needMi')}</p>`; return; }
+
+  const age = r.age;
+  const die = age + r.life.exNat;
+  const R = Number($('#retire').value) || defaultRetire(r.f.sex);
+  const workYears = Math.max(0, R - age);
+  const penYears = Math.max(0, die - Math.max(age, R));
+  const lifetime = mi * 12 * Math.max(0, R - WORK_START);
+  const earnLeft = mi * 12 * workYears + pen * 12 * penYears;
+  const spendLeft = me * 12 * (die - age);
+  const net = earnLeft - spendLeft;
+  // 逐年滚存款，看哪一岁花完
+  const w0 = r.wealth ?? 0;
+  let w = w0;
+  let runsOut = null;
+  for (let y = age; y < die; y++) {
+    const frac = Math.min(1, die - y);
+    w += ((y < R ? mi : pen) - me) * 12 * frac;
+    if (w < 0 && runsOut == null) runsOut = y + 1;
+  }
+  const dieR = Math.round(die);
+  const top = C.rich[0] ?? D.rich.world[0];
+  const where = C.rich[0] ? nameOf(countryByIso(C.iso3)) : (en() ? 'the world' : '全服');
+  const lives = lifetime > 0 ? (top.usd * C.mer) / lifetime : null;
+  const progress = Math.min(1, age / die);
+
+  const tile = (label, value, sub, cls = '') => `<div class="lt ${cls}"><span class="lt-l">${label}</span><b class="lt-v">${value}</b>${sub ? `<span class="lt-s">${sub}</span>` : ''}</div>`;
+  const wealthNote = r.wealth != null ? t('led.wealthNote', { v: fmtMoney(w0) }) : '';
+  out.innerHTML = `
+    <p class="hud-title mono"><span>OUTPUT</span><em>${t('led.h2')}</em></p>
+    ${age >= R ? `<p class="tip">${t('led.retired')}</p>` : ''}
+    <div class="lt-hero">${tile(t('led.lifetime'), fmtMoney(lifetime), t('led.lifetimeSub', { s: WORK_START, r: R }), 'big')}</div>
+    <div class="lt-row">
+      ${tile(t('led.earnLeft'), fmtMoney(earnLeft), '')}
+      ${tile(t('led.spendLeft'), fmtMoney(spendLeft), t('led.spendSub', { d: dieR }))}
+      ${tile(t(net >= 0 ? 'led.netPlus' : 'led.netMinus'), fmtMoney(Math.abs(net)), t('led.netSub'), net >= 0 ? 'good' : 'bad')}
+    </div>
+    <p class="lt-verdict ${runsOut ? 'bad' : 'good'}">${runsOut
+      ? t('led.lastsTo', { a: runsOut, y: Math.max(0, dieR - runsOut) })
+      : t('led.lastsAll', { d: dieR, v: fmtMoney(w) })} <span>${wealthNote}</span></p>
+    <div class="lt-row two">
+      ${tile(t('led.hour'), fmtMoney(mi / HOURS_PER_MONTH), t('led.hourSub'))}
+      <div class="lt"><span class="lt-l">${t('led.progress')}</span>
+        <div class="lt-bar"><i style="width:${(progress * 100).toFixed(1)}%"></i></div>
+        <span class="lt-s">${t('led.progressSub', { a: age, d: dieR, n: en() ? Math.round(r.life.exNat * 365).toLocaleString('en-US') : Math.round(r.life.exNat * 365) })}</span></div>
+    </div>
+    ${lives ? `<p class="lt-rich">${t('led.rich', { c: where, n: esc(nameOf(top)), x: en() ? fmtTimes(lives, 'times') : fmtTimes(lives, 'times').replace(/倍$/, '辈子') })}</p>` : ''}`;
 }
 
 // ---------- 保存成图片 ----------
@@ -906,6 +987,9 @@ async function init() {
   selectProv((provByCode(f?.prov) ?? provByCode('440000')).code);
 
   for (const id of ['income', 'wealth']) $(`#${id}`).addEventListener('input', () => showParsed(id));
+  restoreLedger();
+  for (const id of ['mi', 'me', 'retire', 'pension']) $(`#${id}`).addEventListener('input', () => { saveLedger(); renderLedger(); });
+  $('#ledger-form').addEventListener('submit', (e) => e.preventDefault());
   $('#country').addEventListener('change', async () => {
     await loadCountry($('#country').value);
     showParsed('income'); showParsed('wealth');
