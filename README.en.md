@@ -55,6 +55,8 @@ All ranks are estimates from public statistics, for fun and rough reference only
 Worth knowing:
 
 - **Income is compared with pre-tax national income**, which is broader than a salary: it also counts employer social contributions, imputed rent on owner-occupied homes and undistributed company profits. The same salary therefore ranks a little lower than you might expect.
+- **Rich people are assigned to countries by the residence in their Hurun profile.** About twenty profiles name a country and a city in different countries (e.g. "Norway – New York"); those people are left out of every national list. The list is `CONFLICT` in `tools/hurun-countries.mjs`.
+- **Ties take the middle rank.** About 4% of Chinese adults have zero pre-tax income, so entering 0 puts you in the middle of that 4%.
 - **Most distributions are modelled.** WID scores wealth data quality 0 out of 5 in every country, and most income series 1.
 - Sources, retrieval dates, definitions and spot checks are documented in `data/raw/*/README.md`.
 

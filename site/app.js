@@ -85,6 +85,9 @@ function parseMoney(s) {
 // th = [[p, v], ...]：v 是进入「前 (100-p)%」的最低值。返回比 x 低的人占百分之几。
 // 最高一档以上按帕累托尾巴外推，斜率取最后两档。
 function pctBelow(th, x) {
+  // 好几档门槛相同（比如收入为 0 的人占 0% 到 4%），正好落在这个值上的算并列，取并列区间的中间
+  const tied = th.filter(([, v]) => v === x);
+  if (tied.length > 1) return (tied[0][0] + tied[tied.length - 1][0]) / 2;
   if (x <= th[0][1]) return 0;
   for (let i = 0; i < th.length - 1; i++) {
     const [p0, v0] = th[i];

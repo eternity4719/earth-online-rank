@@ -3003,19 +3003,6 @@
           "iso3": "BEL"
         },
         {
-          "rank": 3475,
-          "name_zh": "Peter Kamprad",
-          "name_en": "Peter Kamprad",
-          "wealth_cny_100m": 85,
-          "wealth_usd_billion": 1,
-          "company_zh": "Ikano",
-          "company_en": "Ikano",
-          "residence_zh_raw": [
-            "比利时-伦敦"
-          ],
-          "iso3": "BEL"
-        },
-        {
           "rank": 41,
           "name_zh": "谢国民家族",
           "name_en": "Dhanin Chearavanont & family",
@@ -3211,28 +3198,41 @@
           "iso3": "CHE"
         },
         {
-          "rank": 122,
-          "name_zh": "阿利舍尔·乌斯马诺夫",
-          "name_en": "Alisher Usmanov",
-          "wealth_cny_100m": 1550,
-          "wealth_usd_billion": 22,
-          "company_zh": "Megafon",
-          "company_en": "Megafon",
+          "rank": 132,
+          "name_zh": "季姆琴科",
+          "name_en": "Gennady Timchenko",
+          "wealth_cny_100m": 1450,
+          "wealth_usd_billion": 21,
+          "company_zh": "Novatek",
+          "company_en": "Novatek",
           "residence_zh_raw": [
-            "瑞士-莫斯科"
+            "瑞士-日内瓦"
           ],
           "iso3": "CHE"
         },
         {
-          "rank": 122,
-          "name_zh": "豪尔赫·保罗·雷曼",
-          "name_en": "Jorge Paulo Lemann",
-          "wealth_cny_100m": 1550,
-          "wealth_usd_billion": 22,
-          "company_zh": "3GCapital",
-          "company_en": "3G Capital",
+          "rank": 142,
+          "name_zh": "Michael Platt",
+          "name_en": "Michael Platt",
+          "wealth_cny_100m": 1350,
+          "wealth_usd_billion": 19,
+          "company_zh": "BlueCrestCapitalManagement",
+          "company_en": "BlueCrest Capital Management",
           "residence_zh_raw": [
-            "瑞士-圣保罗"
+            "瑞士-日内瓦"
+          ],
+          "iso3": "CHE"
+        },
+        {
+          "rank": 142,
+          "name_zh": "Torstein Hagen",
+          "name_en": "Torstein Hagen",
+          "wealth_cny_100m": 1350,
+          "wealth_usd_billion": 19,
+          "company_zh": "VikingCruises",
+          "company_en": "Viking Cruises",
+          "residence_zh_raw": [
+            "瑞士-卢塞恩"
           ],
           "iso3": "CHE"
         },
@@ -4956,71 +4956,6 @@
           "iso3": "ITA"
         },
         {
-          "rank": 449,
-          "name_zh": "Ramzi Musallam",
-          "name_en": "Ramzi Musallam",
-          "wealth_cny_100m": 615,
-          "wealth_usd_billion": 9,
-          "company_zh": "VeritasCapital",
-          "company_en": "Veritas Capital",
-          "residence_zh_raw": [
-            "挪威-纽约"
-          ],
-          "iso3": "NOR"
-        },
-        {
-          "rank": 579,
-          "name_zh": "Odd Reitan",
-          "name_en": "Odd Reitan",
-          "wealth_cny_100m": 505,
-          "wealth_usd_billion": 7,
-          "company_zh": "ReitanGroup",
-          "company_en": "Reitan Group",
-          "residence_zh_raw": [
-            "挪威-特隆赫姆"
-          ],
-          "iso3": "NOR"
-        },
-        {
-          "rank": 845,
-          "name_zh": "Kjell Inge Rokke",
-          "name_en": "Kjell Inge Rokke",
-          "wealth_cny_100m": 370,
-          "wealth_usd_billion": 5,
-          "company_zh": "Aker",
-          "company_en": "Aker",
-          "residence_zh_raw": [
-            "挪威-福内布"
-          ],
-          "iso3": "NOR"
-        },
-        {
-          "rank": 1166,
-          "name_zh": "Stein Erik Hagen & family",
-          "name_en": "Stein Erik Hagen & family",
-          "wealth_cny_100m": 280,
-          "wealth_usd_billion": 4,
-          "company_zh": "Orkla",
-          "company_en": "Orkla",
-          "residence_zh_raw": [
-            "挪威-奥斯陆"
-          ],
-          "iso3": "NOR"
-        },
-        {
-          "rank": 1166,
-          "name_zh": "Ivar Tollefsen",
-          "name_en": "Ivar Tollefsen",
-          "wealth_cny_100m": 280,
-          "wealth_usd_billion": 4,
-          "company_zh": "Fredensborg",
-          "company_en": "Fredensborg",
-          "residence_zh_raw": [
-            "挪威-奥斯陆"
-          ],
-          "iso3": "NOR"
-        },
-        {
           "rank": 499,
           "name_zh": "郭令灿家族",
           "name_en": "Quek Leng Chan & family",
@@ -5202,6 +5137,71 @@
             "哈萨克斯坦-阿拉木图"
           ],
           "iso3": "KAZ"
+        },
+        {
+          "rank": 579,
+          "name_zh": "Odd Reitan",
+          "name_en": "Odd Reitan",
+          "wealth_cny_100m": 505,
+          "wealth_usd_billion": 7,
+          "company_zh": "ReitanGroup",
+          "company_en": "Reitan Group",
+          "residence_zh_raw": [
+            "挪威-特隆赫姆"
+          ],
+          "iso3": "NOR"
+        },
+        {
+          "rank": 845,
+          "name_zh": "Kjell Inge Rokke",
+          "name_en": "Kjell Inge Rokke",
+          "wealth_cny_100m": 370,
+          "wealth_usd_billion": 5,
+          "company_zh": "Aker",
+          "company_en": "Aker",
+          "residence_zh_raw": [
+            "挪威-福内布"
+          ],
+          "iso3": "NOR"
+        },
+        {
+          "rank": 1166,
+          "name_zh": "Stein Erik Hagen & family",
+          "name_en": "Stein Erik Hagen & family",
+          "wealth_cny_100m": 280,
+          "wealth_usd_billion": 4,
+          "company_zh": "Orkla",
+          "company_en": "Orkla",
+          "residence_zh_raw": [
+            "挪威-奥斯陆"
+          ],
+          "iso3": "NOR"
+        },
+        {
+          "rank": 1166,
+          "name_zh": "Ivar Tollefsen",
+          "name_en": "Ivar Tollefsen",
+          "wealth_cny_100m": 280,
+          "wealth_usd_billion": 4,
+          "company_zh": "Fredensborg",
+          "company_en": "Fredensborg",
+          "residence_zh_raw": [
+            "挪威-奥斯陆"
+          ],
+          "iso3": "NOR"
+        },
+        {
+          "rank": 1464,
+          "name_zh": "Johan Johannson & family",
+          "name_en": "Johan Johannson & family",
+          "wealth_cny_100m": 225,
+          "wealth_usd_billion": 3,
+          "company_zh": "NorgesGruppen",
+          "company_en": "NorgesGruppen",
+          "residence_zh_raw": [
+            "挪威-奥斯陆"
+          ],
+          "iso3": "NOR"
         },
         {
           "rank": 707,
@@ -5633,19 +5633,6 @@
           "iso3": "NLD"
         },
         {
-          "rank": 1419,
-          "name_zh": "Arnout Schuijff",
-          "name_en": "Arnout Schuijff",
-          "wealth_cny_100m": 230,
-          "wealth_usd_billion": 3,
-          "company_zh": "Adyen",
-          "company_en": "Adyen",
-          "residence_zh_raw": [
-            "尼德兰-加德满都"
-          ],
-          "iso3": "NLD"
-        },
-        {
           "rank": 1739,
           "name_zh": "John de Mol",
           "name_en": "John De Mol",
@@ -5672,15 +5659,41 @@
           "iso3": "NLD"
         },
         {
-          "rank": 1862,
-          "name_zh": "Lesley Bamberger",
-          "name_en": "Lesley Bamberger",
-          "wealth_cny_100m": 175,
-          "wealth_usd_billion": 3,
-          "company_zh": "KroonenbergGroep",
-          "company_en": "Kroonenberg Groep",
+          "rank": 2559,
+          "name_zh": "Adriaan Mol",
+          "name_en": "Adriaan Mol",
+          "wealth_cny_100m": 125,
+          "wealth_usd_billion": 2,
+          "company_zh": "Mollie",
+          "company_en": "Mollie",
           "residence_zh_raw": [
-            "尼德兰-加德满都"
+            "荷兰-阿姆斯特丹"
+          ],
+          "iso3": "NLD"
+        },
+        {
+          "rank": 2816,
+          "name_zh": "Gérita Wessels",
+          "name_en": "Gérita Wessels",
+          "wealth_cny_100m": 110,
+          "wealth_usd_billion": 2,
+          "company_zh": "VolkerWessels",
+          "company_en": "VolkerWessels",
+          "residence_zh_raw": [
+            "荷兰-Amersfoort"
+          ],
+          "iso3": "NLD"
+        },
+        {
+          "rank": 2816,
+          "name_zh": "Inge Wessels",
+          "name_en": "Inge Wessels",
+          "wealth_cny_100m": 110,
+          "wealth_usd_billion": 2,
+          "company_zh": "VolkerWessels",
+          "company_en": "VolkerWessels",
+          "residence_zh_raw": [
+            "荷兰-Amersfoort"
           ],
           "iso3": "NLD"
         },

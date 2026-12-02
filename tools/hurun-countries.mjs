@@ -34,9 +34,16 @@ const ALIAS = {
 // 少数只写了英文城市的
 const EN_CITY = { Bengaluru: 'IND', 'New Delhi': 'IND', Hyderabad: 'IND', Kolkata: 'IND', Bikaner: 'IND', Kozhikode: 'IND',
   Chandigarh: 'IND', Indore: 'IND', USA: 'USA', Redmond: 'USA', 'Santa Clara': 'USA' };
+// 国名和城市明显属于两个国家的写法（胡润原文如此）。不猜这些人实际住哪，直接不归入任何国家。
+// 有可能成立的不放进来：美国确有叫巴黎、维也纳的城市，英国王室属地（根西、泽西、马恩岛）按英国算。
+const CONFLICT = new Set([
+  '挪威-纽约', '尼德兰-加德满都', '瑞士-莫斯科', '瑞士-圣保罗', '比利时-伦敦', '英国-莫斯科', '英国-巴黎', '意大利-巴黎',
+  '俄罗斯-Grimisuat', '英国-斯卡尼亚-隆德', '英国-拿骚', '英国-大开曼岛', '英国-内卡群岛', '美国-威尼托-威尼斯',
+  '阿拉伯联合酋长国-曼谷', '印度尼西亚-西班牙', '澳大利亚-斯科内', '德国-伯克郡-斯劳',
+]);
 function countryOf(place) {
   const s = (place ?? '').trim();
-  if (!s) return null;
+  if (!s || CONFLICT.has(s)) return null;
   for (const [re, iso] of SPECIAL) if (re.test(s)) return iso;
   if (CN_PROV.test(s)) return 'CHN';
   // 长名字先试，免得「印度尼西亚」被「印度」截走

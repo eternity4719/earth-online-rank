@@ -149,7 +149,8 @@ const regions = Object.fromEntries(Object.entries(REGION_EN).map(([id, en]) => [
 const EN_FIX = {
   USA: 'United States', SWZ: 'Eswatini', KOR: 'South Korea', PRK: 'North Korea', LAO: 'Laos', VNM: 'Vietnam',
   RUS: 'Russia', SYR: 'Syria', BRN: 'Brunei', CIV: "Côte d'Ivoire", COG: 'Congo (Brazzaville)', COD: 'DR Congo',
-  IRN: 'Iran', TUR: 'Türkiye', CZE: 'Czechia', MAC: 'Macao', HKG: 'Hong Kong',
+  // 港澳台的英文名照数据来源世界银行的写法
+  IRN: 'Iran', TUR: 'Türkiye', CZE: 'Czechia', MAC: 'Macao SAR, China', HKG: 'Hong Kong SAR, China', TWN: 'Taiwan, China',
   VGB: 'British Virgin Islands', CHI: 'Channel Islands', MAF: 'Saint Martin (French part)', SXM: 'Sint Maarten', PSE: 'Palestine',
 };
 const isos = new Set([...Object.keys(wb), ...Object.keys(widC)]);
