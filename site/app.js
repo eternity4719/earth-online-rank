@@ -617,8 +617,13 @@ async function drawCard(r) {
   ctx.textAlign = 'left';
   ctx.fillStyle = '#dcf7ff'; ctx.font = `800 ${en() ? 84 : 100}px ${CN}`;
   ctx.fillText(titleText(r.titleKey), X, 250);
-  ctx.fillStyle = '#7fa3b0'; ctx.font = `500 28px ${MONO}`;
-  ctx.fillText([...metaLine(r), fmtLatLon(r.lock.lat, r.lock.lon)].join('   '), X, 312);
+  // 国名长的（United States 之类）一行放不下，就缩小字号
+  const metaText = [...metaLine(r), fmtLatLon(r.lock.lat, r.lock.lon)].join('   ');
+  let mf = 28;
+  ctx.font = `500 ${mf}px ${MONO}`;
+  while (ctx.measureText(metaText).width > W - 2 * X && mf > 16) ctx.font = `500 ${--mf}px ${MONO}`;
+  ctx.fillStyle = '#7fa3b0';
+  ctx.fillText(metaText, X, 312);
 
   let y = 370;
   const boxW = 790;
@@ -880,8 +885,9 @@ function renderAll() {
 
 // ---------- 启动 ----------
 async function init() {
-  let l = null;
-  try { l = localStorage.getItem('eo-lang'); } catch (e) { /* 隐私模式 */ }
+  // 语言：链接里的 ?lang=en|zh 优先，其次是上次手动切换的，最后看浏览器语言
+  let l = new URLSearchParams(location.search).get('lang');
+  if (!l) try { l = localStorage.getItem('eo-lang'); } catch (e) { /* 隐私模式 */ }
   setLang(l || (/^zh/i.test(navigator.language) ? 'zh' : 'en'));
   const [data, globe] = await Promise.all([fetch('data.json').then((r) => r.json()), fetch('globe.json').then((r) => r.json())]);
   D = data;

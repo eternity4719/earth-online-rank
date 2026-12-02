@@ -12,7 +12,8 @@
 <script>
   // 先定语言再渲染，免得中英文闪一下
   try {
-    const l = localStorage.getItem('eo-lang') || (/^zh/i.test(navigator.language) ? 'zh' : 'en');
+    const q = new URLSearchParams(location.search).get('lang');
+    const l = q || localStorage.getItem('eo-lang') || (/^zh/i.test(navigator.language) ? 'zh' : 'en');
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   } catch (e) {}
 </script>
