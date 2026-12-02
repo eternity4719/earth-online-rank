@@ -3,24 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>地球Online全服排名</title>
-<meta name="description" content="输入年龄、收入和净资产，查看你在全世界、全国和本省的排名。数据来自 WID、联合国人口司、国家统计局和胡润，所有计算在浏览器里完成。">
+<title>地球Online全服排名 · Earth Online Leaderboard</title>
+<meta name="description" content="输入年龄、收入和净资产，查看你在全世界和本国成年人里的排名。Enter your age, income and net worth to see where you rank among adults worldwide and in your country.">
 <meta name="theme-color" content="#02060a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%234fe3ff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23f0a63c'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/oxanium-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  // 先定语言再渲染，免得中英文闪一下
+  try {
+    const l = localStorage.getItem('eo-lang') || (/^zh/i.test(navigator.language) ? 'zh' : 'en');
+    document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
+  } catch (e) {}
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="bar">
-  <a class="logo" href="#top"><i></i>地球<b>ONLINE</b><span>// 全服排名</span></a>
+  <a class="logo" href="#top"><i></i><span class="zh-only">地球</span><b>ONLINE</b><span class="sub">// <span data-i18n="card.brand">全服排名</span></span></a>
   <nav>
-    <a href="#rich">富豪榜</a>
-    <a href="#china">区服</a>
-    <a href="#world">世界服</a>
-    <a href="#about">数据说明</a>
+    <a href="#rich" data-i18n="nav.rich">富豪榜</a>
+    <a href="#china" data-i18n="nav.china">区服</a>
+    <a href="#world" data-i18n="nav.world">世界服</a>
+    <a href="#about" data-i18n="nav.about">数据说明</a>
   </nav>
   <span class="clock mono" id="clock"></span>
+  <button type="button" class="lang mono" id="lang" data-i18n="lang.switch">EN</button>
 </header>
 
 <main id="top">
@@ -28,59 +36,60 @@
     <div class="hero-grid">
       <div class="hero-left">
         <p class="eyebrow mono">EARTH ONLINE / GLOBAL LEADERBOARD</p>
-        <h1>你在地球Online<br>排第几？</h1>
-        <p class="lead">读取你的存档，查看你在全服、国服和区服各排第几名。数字只在你的浏览器里计算，不会上传。</p>
+        <h1 data-i18n-html="hero.h1">你在地球Online<br>排第几？</h1>
+        <p class="lead" data-i18n="hero.lead"></p>
         <dl class="telemetry hud">
-          <div><dt class="mono">全服在线</dt><dd class="mono" id="online">—</dd></div>
-          <div><dt class="mono">每秒净增</dt><dd class="mono" id="growth">—</dd></div>
-          <div><dt class="mono">全服成年玩家</dt><dd class="mono" id="adults-wo">—</dd></div>
-          <div><dt class="mono">国服成年玩家</dt><dd class="mono" id="adults-cn">—</dd></div>
+          <div><dt class="mono" data-i18n="tel.online">全服在线</dt><dd class="mono" id="online">—</dd></div>
+          <div><dt class="mono" data-i18n="tel.growth">每秒净增</dt><dd class="mono" id="growth">—</dd></div>
+          <div><dt class="mono" data-i18n="tel.adultsWo">全服成年玩家</dt><dd class="mono" id="adults-wo">—</dd></div>
+          <div><dt class="mono" id="adults-c-label">国服成年玩家</dt><dd class="mono" id="adults-c">—</dd></div>
         </dl>
       </div>
 
       <div class="globe-wrap">
-        <canvas id="globe" aria-label="点阵地球，查询后会转到你所在的省份"></canvas>
-        <p class="globe-status mono" id="globe-status">SCANNING · 等待读取存档</p>
+        <canvas id="globe" aria-label="Earth"></canvas>
+        <p class="globe-status mono" id="globe-status" data-i18n="globe.scan">SCANNING</p>
       </div>
 
       <form id="form" class="save hud" autocomplete="off">
-        <p class="hud-title mono"><span>READ SAVE</span>读取存档</p>
-        <label class="f"><span>入服年份</span>
-          <input id="birth" type="number" inputmode="numeric" min="1926" max="2008" placeholder="出生年份，如 1995">
+        <p class="hud-title mono"><span>READ SAVE</span><em data-i18n="form.title">读取存档</em></p>
+        <label class="f"><span data-i18n="form.country">国服</span>
+          <select id="country"></select>
+        </label>
+        <label class="f"><span data-i18n="form.birth">入服年份</span>
+          <input id="birth" type="number" inputmode="numeric" min="1926" max="2008" data-i18n-ph="form.birthPh">
         </label>
         <div class="f2">
-          <label class="f"><span>性别</span>
-            <select id="sex"><option value="male">男</option><option value="female">女</option><option value="both">不填</option></select>
+          <label class="f"><span data-i18n="form.sex">性别</span>
+            <select id="sex"><option value="male" data-i18n="sex.male">男</option><option value="female" data-i18n="sex.female">女</option><option value="both" data-i18n="sex.both">不填</option></select>
           </label>
-          <label class="f"><span>区服</span>
-            <select id="prov"><option value="">不填省份</option></select>
+          <label class="f" id="prov-field"><span data-i18n="form.prov">区服</span>
+            <select id="prov"><option value="" data-i18n="form.provNone">不填省份</option></select>
           </label>
         </div>
-        <label class="f"><span>税后年收入 <em id="income-parsed"></em></span>
-          <input id="income" type="text" inputmode="decimal" placeholder="如 12万">
+        <label class="f"><span><span data-i18n="form.income">税前年收入</span> <b class="cur" data-cur></b> <em id="income-parsed"></em></span>
+          <input id="income" type="text" inputmode="decimal" data-i18n-ph="form.incomePh">
         </label>
-        <label class="f"><span>净资产 <em id="wealth-parsed"></em></span>
-          <input id="wealth" type="text" inputmode="decimal" placeholder="如 50万">
+        <label class="f"><span><span data-i18n="form.wealth">净资产</span> <b class="cur" data-cur></b> <em id="wealth-parsed"></em></span>
+          <input id="wealth" type="text" inputmode="decimal" data-i18n-ph="form.wealthPh">
         </label>
-        <p class="hint">收入算到手的工资、经营、投资和养老金。净资产是存款、房子、股票按现价加总，再减去房贷车贷。已婚的两项都填夫妻合计的一半。</p>
-        <p class="basis">比全服时按
-          <label><input type="radio" name="basis" value="PPP" checked>购买力</label>
-          <label><input type="radio" name="basis" value="MER">汇率</label>换算</p>
-        <button class="go" type="submit">查询排名</button>
+        <p class="hint" data-i18n="form.hint"></p>
+        <p class="basis" id="basis"></p>
+        <button class="go" type="submit" data-i18n="form.go">查询排名</button>
         <p class="err" id="form-msg" role="alert"></p>
-        <a class="to-results mono" id="to-results" href="#results" hidden>查看玩家档案 ↓</a>
+        <a class="to-results mono" id="to-results" href="#results" hidden data-i18n="form.toResults"></a>
       </form>
     </div>
   </section>
 
   <section id="results" class="results" hidden>
-    <header class="sec-head"><p class="eyebrow mono">PLAYER DOSSIER</p><h2>玩家档案</h2></header>
+    <header class="sec-head"><p class="eyebrow mono">PLAYER DOSSIER</p><h2 data-i18n="res.h2">玩家档案</h2></header>
     <div class="results-grid">
       <div class="card-col">
         <article class="pcard hud" id="pcard"></article>
         <div class="card-actions">
-          <button type="button" class="go" id="save-img">保存成图片</button>
-          <a class="ghost mono" href="#top">改数据 ↑</a>
+          <button type="button" class="go" id="save-img" data-i18n="res.save">保存成图片</button>
+          <a class="ghost mono" href="#top" data-i18n="res.edit">改数据 ↑</a>
         </div>
       </div>
       <div class="breakdown" id="breakdown"></div>
@@ -88,17 +97,16 @@
   </section>
 
   <section id="rich" class="sec">
-    <header class="sec-head"><p class="eyebrow mono">TOP PLAYERS</p><h2>富豪榜</h2><p id="rich-sub"></p></header>
+    <header class="sec-head"><p class="eyebrow mono">TOP PLAYERS</p><h2 data-i18n="rich.h2">富豪榜</h2><p data-i18n="rich.sub"></p></header>
     <div class="boards">
-      <article class="board hud"><p class="hud-title mono"><span>GLOBAL</span>全服 · 全世界前 10</p><ol id="rich-world"></ol></article>
-      <article class="board hud"><p class="hud-title mono"><span>CN</span>国服 · 住在大陆的前 10</p><ol id="rich-china"></ol></article>
-      <article class="board hud"><p class="hud-title mono" id="rich-prov-title"><span>REGION</span>区服前 5</p><ol id="rich-prov"></ol><p class="tip">点下面区服地图里的省份换一个区看。</p></article>
+      <article class="board hud"><p class="hud-title mono"><span>GLOBAL</span><em data-i18n="rich.world"></em></p><ol id="rich-world"></ol></article>
+      <article class="board hud"><p class="hud-title mono"><span>NATIONAL</span><em id="rich-country-title"></em></p><ol id="rich-country"></ol></article>
+      <article class="board hud"><p class="hud-title mono"><span>REGION</span><em id="rich-prov-title"></em></p><ol id="rich-prov"></ol><p class="tip" data-i18n="rich.tip"></p></article>
     </div>
   </section>
 
   <section id="china" class="sec">
-    <header class="sec-head"><p class="eyebrow mono">REGION MAP</p><h2>区服地图</h2>
-      <p>一格一个省级行政区，按大致位置排列。颜色是 2025 年居民人均可支配收入，点一格看这个区的情况。</p></header>
+    <header class="sec-head"><p class="eyebrow mono">REGION MAP</p><h2 data-i18n="china.h2">区服地图</h2><p data-i18n="china.p"></p></header>
     <div class="map-wrap">
       <div class="tiles" id="china-tiles"></div>
       <aside class="panel hud" id="china-detail"></aside>
@@ -107,64 +115,106 @@
   </section>
 
   <section id="world" class="sec">
-    <header class="sec-head"><p class="eyebrow mono">WORLD SERVER</p><h2>世界服</h2>
-      <p>每个点是一个国家或地区，从左到右按人均国民收入（按购买力平价）由低到高排开，越往右越富。点一个点看详情。</p></header>
+    <header class="sec-head"><p class="eyebrow mono">WORLD SERVER</p><h2 data-i18n="world.h2">世界服</h2><p data-i18n="world.p"></p></header>
     <p class="world-verdict" id="world-verdict"></p>
     <div class="swarm hud">
-      <div class="scroll-x"><svg id="world-svg" role="img" aria-label="各国人均国民收入分布"></svg></div>
+      <div class="scroll-x"><svg id="world-svg" role="img" aria-label="GNI per person by country"></svg></div>
     </div>
     <div class="world-pick">
-      <label class="mono" for="country-pick">选一个国家或地区</label>
+      <label class="mono" for="country-pick" data-i18n="world.pick">选一个国家或地区</label>
       <select id="country-pick"></select>
     </div>
-    <div class="panel hud" id="world-detail"><p class="tip">点上面的点，或者从下拉框里选。</p></div>
+    <div class="panel hud" id="world-detail"><p class="tip" data-i18n="world.detailTip"></p></div>
   </section>
 
   <section id="about" class="sec about">
-    <header class="sec-head"><p class="eyebrow mono">DATA SOURCES</p><h2>数据说明</h2><p>排名都是根据公开统计数据估算的，只供娱乐和参考。</p></header>
-    <div class="about-cols">
-      <div>
-        <h3>收入和净资产</h3>
-        <ul>
-          <li>分布来自 <a href="https://wid.world/" target="_blank" rel="noopener">World Inequality Database（WID.world）</a>：收入用税后可支配收入，净资产用个人净财富，都是 2024 年的分布，按 2025 年物价。<span>只算 20 岁以上的成年人，夫妻的收入和资产合起来后各算一半。</span></li>
-          <li>和全世界比之前，先把人民币换成美元。<span>WID 给的 2025 年系数是：按购买力平价 1 美元折 3.40 元，按市场汇率 1 美元折 7.16 元。</span></li>
-          <li>区服（本省）排名是估算。<span>WID 没有分省数据。这里用国家统计局 2025 年各省人均可支配收入除以全国平均（43377 元）得到一个倍数，把全国分布按这个倍数整体平移，等于假设各省内部的贫富差距和全国一样。</span></li>
-          <li>同样的工资，这里的排名会比按统计局数字算的低一些。<span>WID 把住户调查漏掉的高收入补了回来，中国成年人税后收入的中位数约 6.5 万元。国家统计局 2025 年居民人均可支配收入中位数是 36231 元，但它按人头平均、含孩子和老人，两个数不能直接比。</span></li>
-          <li>中国的财富分布可信度不高。<span>WID 对中国 2016 年以后的财富没有直接数据，是参照收入差距推算的。</span></li>
-          <li>「第几名」是排在你前面的比例乘成年人口。<span>全服和国服用 WID 2025 年 20 岁以上人口（约 55.6 亿、11.1 亿）；区服用 2025 年末常住人口乘 2020 年人口普查的 18 岁以上占比。</span></li>
-          <li>稀有度按排在前百分之几分：前 1% 传说，前 10% 史诗，前 30% 稀有，前 60% 精良，其余普通。</li>
-        </ul>
+    <div data-lang="zh">
+      <header class="sec-head"><p class="eyebrow mono">DATA SOURCES</p><h2>数据说明</h2><p>排名都是根据公开统计数据估算的，只供娱乐和参考。</p></header>
+      <div class="about-cols">
+        <div>
+          <h3>收入和净资产</h3>
+          <ul>
+            <li>分布来自 <a href="https://wid.world/" target="_blank" rel="noopener">World Inequality Database（WID.world）</a>，覆盖 212 个国家和地区。收入用税前国民收入，2025 年的分布；净资产用个人净财富，2024 年的分布；金额都按 2025 年物价。<span>只算 20 岁以上的成年人，夫妻的收入和资产合起来后各算一半。</span></li>
+            <li>税前国民收入比工资单上的税前工资宽。<span>它还算了雇主交的社保、自住房的折算租金、企业没分掉的利润等，所以同样的年薪，在这里的排名会比你的直觉低一些。</span></li>
+            <li>和全世界比之前，先把本币换成美元。<span>用的是 WID 给的 2025 年系数，可以选按购买力平价或按市场汇率。</span></li>
+            <li>区服（中国各省）排名是估算。<span>WID 没有分省数据。这里用国家统计局 2025 年各省人均可支配收入除以全国平均（43377 元）得到一个倍数，把全国分布按这个倍数整体平移，等于假设各省内部的贫富差距和全国一样。</span></li>
+            <li>多数国家的分布是推算的。<span>WID 给每国每年打 0 到 5 分的数据质量分：财富分布在所有国家都是 0 分，也就是参照收入差距和别国推出来的；收入分布大多是 1 分，是用最近一次调查往后外推的。</span></li>
+            <li>「第几名」是排在你前面的比例乘成年人口。<span>全服和国服用 WID 2025 年 20 岁以上人口；区服用 2025 年末常住人口乘 2020 年人口普查的 18 岁以上占比。</span></li>
+            <li>稀有度按排在前百分之几分：前 1% 传说，前 10% 史诗，前 30% 稀有，前 60% 精良，其余普通。</li>
+          </ul>
+        </div>
+        <div>
+          <h3>在线和剩余时长</h3>
+          <ul>
+            <li>「同期玩家仍在线」用联合国《世界人口展望 2024》（<a href="https://population.un.org/wpp/" target="_blank" rel="noopener">WPP 2024</a>）的逐年单岁生命表，沿出生年份一年一年连乘，算出同年出生的人活到 2026 年的比例。<span>不考虑迁移；2024 年以后用的是联合国的预测值；中国的数字不含港澳台。</span></li>
+            <li>「剩余时长」用 WPP 2024 的 2026 年生命表，是你这个年龄的人平均还能活多少年。</li>
+            <li>全服在线人数和每秒净增按 WPP 2024 的 2026、2027 年年中人口匀速推算，不是实时统计。<span>地球上闪的橙色光点只是装饰，按各国人口多少随机出现，不代表真实的出生地点。</span></li>
+          </ul>
+          <h3>富豪榜</h3>
+          <ul>
+            <li>来自胡润全球富豪榜 2026（2026 年 3 月发布）和胡润百富榜 2026（2026 年 10 月发布）。完整榜单请看<a href="https://www.hurun.net/" target="_blank" rel="noopener">胡润官网</a>。</li>
+            <li>中国大陆的国服用百富榜，只取住在大陆的人；原榜第一张一鸣住在新加坡，所以这里的第一名不同。其他国家和地区用全球榜，按居住地归国，各列前 5。</li>
+            <li>区服列的是住在这个省的前 5 名，按胡润人物资料里的居住地归省。<span>人物资料是现在的，不一定是发榜时的居住地；家族上榜的，任何一位成员住在哪里就算哪里。</span></li>
+          </ul>
+          <h3>地球和地图</h3>
+          <ul>
+            <li>首屏的地球是陆地上均匀撒的光点，用的是 Natural Earth 的陆地轮廓，不画国界，也不表示行政区划。</li>
+            <li>区服地图是方块示意图，不是地图。<span>每格代表一个省级行政区，按大致位置排列，不表示面积，也不画边界。颜色来自国家统计局；台湾、香港、澳门没有可比数据，只标首富。</span></li>
+            <li>世界服的数据来自<a href="https://data.worldbank.org/" target="_blank" rel="noopener">世界银行</a>的人均国民收入（按购买力平价，现价国际元），各国取最近一年，没有数据的不画点。</li>
+          </ul>
+          <h3>没做的</h3>
+          <ul>
+            <li>身体健康状况。<span>自评健康没有能拿来排名的分布数据，几项风险因素各自的研究结果也不能相乘成「少活几年」。</span></li>
+            <li>和同龄人比收入、资产。<span>没有公开的分年龄分布数据。</span></li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h3>在线和剩余时长</h3>
-        <ul>
-          <li>「同期玩家仍在线」用联合国《世界人口展望 2024》（<a href="https://population.un.org/wpp/" target="_blank" rel="noopener">WPP 2024</a>）的逐年单岁生命表，沿出生年份一年一年连乘，算出同年出生的人活到 2026 年的比例。<span>不考虑迁移；2024 年以后用的是联合国的预测值；中国的数字不含港澳台。</span></li>
-          <li>「剩余时长」用 WPP 2024 的 2026 年生命表，是你这个年龄的人平均还能活多少年。</li>
-          <li>全服在线人数和每秒净增按 WPP 2024 的 2026、2027 年年中人口匀速推算，不是实时统计。<span>地球上闪的橙色光点只是装饰，按各国人口多少随机出现，不代表真实的出生地点。</span></li>
-        </ul>
-        <h3>富豪榜</h3>
-        <ul>
-          <li>来自胡润全球富豪榜 2026（2026 年 3 月发布）和胡润百富榜 2026（2026 年 10 月发布）。完整榜单请看<a href="https://www.hurun.net/" target="_blank" rel="noopener">胡润官网</a>。</li>
-          <li>国服只取居住地在大陆的人。<span>胡润百富榜原榜还收居住在境外的中国企业家，比如原榜第一张一鸣住在新加坡。</span></li>
-          <li>区服列的是住在这个省的前 5 名，按胡润人物资料里的居住地归省。<span>人物资料是现在的，不一定是发榜时的居住地；家族上榜的，任何一位成员住在哪个省就算哪个省；不满 5 人的有几个列几个。</span></li>
-        </ul>
-        <h3>地球和地图</h3>
-        <ul>
-          <li>首屏的地球是陆地上均匀撒的光点，用的是 Natural Earth 的陆地轮廓，不画国界，也不表示行政区划。</li>
-          <li>区服地图是方块示意图，不是地图。<span>每格代表一个省级行政区，按大致位置排列，不表示面积，也不画边界。颜色来自国家统计局；台湾、香港、澳门没有可比数据，只标首富。</span></li>
-          <li>世界服的数据来自<a href="https://data.worldbank.org/" target="_blank" rel="noopener">世界银行</a>的人均国民收入（按购买力平价，现价国际元），各国取最近一年，没有数据的国家和地区不画点。</li>
-        </ul>
-        <h3>没做的</h3>
-        <ul>
-          <li>身体健康状况。<span>自评健康没有能拿来排名的分布数据，几项风险因素各自的研究结果也不能相乘成「少活几年」。</span></li>
-          <li>和同龄人比收入、资产。<span>国内没有公开的分年龄分布数据。</span></li>
-        </ul>
+    </div>
+    <div data-lang="en">
+      <header class="sec-head"><p class="eyebrow mono">DATA SOURCES</p><h2>About the data</h2><p>All ranks are estimates from public statistics. For fun and rough reference only.</p></header>
+      <div class="about-cols">
+        <div>
+          <h3>Income and net worth</h3>
+          <ul>
+            <li>Distributions come from the <a href="https://wid.world/" target="_blank" rel="noopener">World Inequality Database (WID.world)</a> for 212 countries and territories: pre-tax national income (2025 distribution) and personal net wealth (2024 distribution), in 2025 prices. <span>Adults aged 20 and over; couples' income and wealth are split equally.</span></li>
+            <li>Pre-tax national income is broader than a salary. <span>It also counts employer social contributions, imputed rent on owner-occupied housing and undistributed company profits, so the same salary ranks a little lower here than you might expect.</span></li>
+            <li>For the global comparison your amount is converted to US dollars with WID's 2025 factors, either at purchasing power parity or at market exchange rates.</li>
+            <li>Most distributions are modelled. <span>WID scores data quality from 0 to 5. Wealth scores 0 in every country, meaning it is inferred from income inequality and other countries; most income series score 1, meaning they extrapolate from the latest survey.</span></li>
+            <li>China's regional (province) ranks are estimates. <span>WID has no provincial data, so the national distribution is shifted by each province's 2025 mean disposable income relative to the national mean (China NBS).</span></li>
+            <li>"#N" multiplies the share ahead of you by the adult population (WID, aged 20+, 2025).</li>
+            <li>Rarity: top 1% Legendary, top 10% Epic, top 30% Rare, top 60% Uncommon, otherwise Common.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Survival and playtime left</h3>
+          <ul>
+            <li>"Still online" chains the UN <a href="https://population.un.org/wpp/" target="_blank" rel="noopener">World Population Prospects 2024</a> single-year life tables along each birth cohort to get the share alive in 2026. <span>Migration is ignored; years after 2023 use UN projections.</span></li>
+            <li>"Playtime left" is life expectancy at your age from the WPP 2024 life table for 2026.</li>
+            <li>The players-online counter interpolates WPP 2024 mid-year populations for 2026 and 2027. <span>The amber flashes on the globe are decoration, placed at random weighted by population.</span></li>
+          </ul>
+          <h3>Rich lists</h3>
+          <ul>
+            <li>From the Hurun Global Rich List 2026 and the Hurun China Rich List 2026. See <a href="https://www.hurun.net/en-US/" target="_blank" rel="noopener">hurun.net</a> for the full lists.</li>
+            <li>Mainland China uses the China list, residents of the mainland only. Other countries use the global list grouped by residence, top 5 each. Families count where any member lives.</li>
+          </ul>
+          <h3>Globe and maps</h3>
+          <ul>
+            <li>The globe is evenly spaced dots on land from Natural Earth's land outline. It shows no borders or administrative divisions.</li>
+            <li>The China map is a tile chart, not a map: one tile per province-level region, placed roughly by location.</li>
+            <li>The world chart uses <a href="https://data.worldbank.org/" target="_blank" rel="noopener">World Bank</a> GNI per capita (PPP, current international $), latest year per country.</li>
+          </ul>
+          <h3>Not included</h3>
+          <ul>
+            <li>Health. There is no rankable distribution for self-rated health, and separate risk factors cannot simply be multiplied into "years lost".</li>
+            <li>Comparison with people your age. No public income or wealth distributions by age exist.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="foot mono">EARTH ONLINE // 地球Online全服排名 · 数据：WID · 联合国人口司 · 国家统计局 · 世界银行 · 胡润 · 页面不收集你填的任何数字</footer>
+<footer class="foot mono" data-i18n="foot"></footer>
 
 <script src="app.js" type="module"></script>
 </body>

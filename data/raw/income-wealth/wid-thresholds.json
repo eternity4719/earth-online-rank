@@ -11,7 +11,7 @@
   "地区": "CN = 中国（单位人民币）；WO-PPP = 全世界，按购买力平价折成美元；WO-MER = 全世界，按市场汇率折成美元",
   "变量": {
    "tptinc992j": "税前国民收入（pre-tax national income）分位门槛。992 = 20 岁以上成年人；j = 夫妻平分（equal-split，夫妻二人的收入相加后各算一半）。国民收入口径包含企业留存利润、自有住房虚拟租金等，比个人到手工资宽",
-   "tdiinc992j": "税后可支配收入（post-tax disposable income）分位门槛，口径同上，只到 2024 年",
+   "tdiinc992j": "税后国民收入（post-tax national income，含政府公共支出分摊；2026-12-02 更正，原误写为税后可支配收入）分位门槛，口径同上，只到 2024 年",
    "thweal992j": "个人净财富（net personal wealth = 非金融资产 + 金融资产 - 负债）分位门槛，口径同上，只到 2024 年"
   },
   "价格": "所有金额都是 2025 年不变价（inyixx999i 在 2025 年等于 1；见 https://wid.world/codes-dictionary/ 「Series are at last year's prices」）。所以 2024 年的财富门槛已经按 2025 年物价表示，不是 2024 年的名义值",

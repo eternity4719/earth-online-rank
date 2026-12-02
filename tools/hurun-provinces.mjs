@@ -47,8 +47,11 @@ for (const r of raw.rows) {
     (byProv[p] ??= []).push({
       rank: r.hs_Rank_Rich_Ranking,
       name_zh: r.hs_Rank_Rich_ChaName_Cn,
+      name_en: r.hs_Rank_Rich_ChaName_En,
       wealth_cny_100m: r.hs_Rank_Rich_Wealth,
+      wealth_usd_million: r.hs_Rank_Rich_Wealth_USD,
       company_zh: r.hs_Rank_Rich_ComName_Cn,
+      company_en: r.hs_Rank_Rich_ComName_En,
       residence_zh_raw: places,
       province: p,
     });
@@ -68,6 +71,21 @@ out.lists.hurun_china_2026_province_top = {
   title: `胡润百富榜 2026：按居住地归省的各省前 ${TOP_N} 名`,
   note: '居住地取胡润人物资料（是人物当前资料，不一定是发榜时的居住地），按「中国-省-市」归省；只写了城市的按城市归省。家族上榜的，任何一位成员住在哪个省就算哪个省。第 5 名有并列的一起收。',
   entries,
+};
+// 国服前 10：住在大陆 31 个省区市的人（港澳台在全球榜里单列）
+const MAINLAND = new Set(PROVINCES.slice(0, 31));
+const seen = new Set();
+const mainland = [];
+for (const e of Object.values(byProv).flat().filter((x) => MAINLAND.has(x.province)).sort((a, b) => a.rank - b.rank)) {
+  if (seen.has(e.rank + e.name_zh)) continue;
+  seen.add(e.rank + e.name_zh);
+  const { province, ...rest } = e;
+  mainland.push({ ...rest, source_url: PAGE, retrieved: new Date().toISOString().slice(0, 10) });
+}
+out.lists.hurun_china_2026_mainland_residence_top10 = {
+  title: '胡润百富榜 2026（官网「中国百富榜」，记录时间 2026-10-13）中居住在大陆的前 10 名',
+  note: '去掉居住地在港澳台和境外的人，比如原榜第一张一鸣住在新加坡。',
+  entries: mainland.slice(0, 10),
 };
 writeFileSync(outPath, JSON.stringify(out, null, 2));
 const count = Object.fromEntries(PROVINCES.map((p) => [p, entries.filter((e) => e.province === p).length]));

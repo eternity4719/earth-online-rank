@@ -3,8 +3,10 @@
   "_说明": "从 richlist.json 里只摘出网页用到的三张胡润 2026 榜单（前 10 和各省榜首），福布斯数据因其使用条款不入库。",
   "lists": {
     "hurun_global_2026": {
-      "title": "胡润全球富豪榜（胡润官网「全球榜」2026 年，记录时间 2026-03-05 12:00:00）",
-      "note": "财富单位：中文页显示「亿」（人民币亿元）；英文页同一字段 Wealth_USD 显示单位为 B（十亿美元）。",
+      "title": "胡润全球富豪榜 2026（官网「全球榜」，记录时间 2026-03-05）前 10 名",
+      "note": "财富字段：wealth_cny_100m 是人民币亿元，wealth_usd_billion 是十亿美元。",
+      "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
+      "retrieved": "2026-12-02",
       "entries": [
         {
           "rank": 1,
@@ -13,9 +15,10 @@
           "wealth_cny_100m": 55400,
           "wealth_usd_billion": 792,
           "company_zh": "SpaceX",
-          "residence_zh": "美国-加利福尼亚-洛杉矶",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "SpaceX",
+          "residence_zh_raw": [
+            "美国-加利福尼亚-洛杉矶"
+          ]
         },
         {
           "rank": 2,
@@ -24,9 +27,10 @@
           "wealth_cny_100m": 21000,
           "wealth_usd_billion": 300,
           "company_zh": "亚马逊",
-          "residence_zh": "美国-华盛顿州-西雅图",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "Amazon",
+          "residence_zh_raw": [
+            "美国-华盛顿州-西雅图"
+          ]
         },
         {
           "rank": 3,
@@ -35,9 +39,10 @@
           "wealth_cny_100m": 19000,
           "wealth_usd_billion": 271,
           "company_zh": "Alphabet",
-          "residence_zh": "美国-加利福尼亚州-帕洛阿尔托",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "Alphabet",
+          "residence_zh_raw": [
+            "美国-加利福尼亚州-帕洛阿尔托"
+          ]
         },
         {
           "rank": 4,
@@ -46,9 +51,10 @@
           "wealth_cny_100m": 18700,
           "wealth_usd_billion": 267,
           "company_zh": "甲骨文",
-          "residence_zh": "美国-加利福尼亚-伍德赛德",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "Oracle",
+          "residence_zh_raw": [
+            "美国-加利福尼亚-伍德赛德"
+          ]
         },
         {
           "rank": 5,
@@ -57,9 +63,10 @@
           "wealth_cny_100m": 17300,
           "wealth_usd_billion": 247,
           "company_zh": "Alphabet",
-          "residence_zh": "美国-加利福尼亚-洛斯阿尔托斯",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "Alphabet",
+          "residence_zh_raw": [
+            "美国-加利福尼亚-洛斯阿尔托斯"
+          ]
         },
         {
           "rank": 6,
@@ -68,9 +75,10 @@
           "wealth_cny_100m": 16400,
           "wealth_usd_billion": 234,
           "company_zh": "MetaPlatforms",
-          "residence_zh": "美国-加利福尼亚州-帕洛阿尔托",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "Meta Platforms",
+          "residence_zh_raw": [
+            "美国-加利福尼亚州-帕洛阿尔托"
+          ]
         },
         {
           "rank": 7,
@@ -79,9 +87,10 @@
           "wealth_cny_100m": 12500,
           "wealth_usd_billion": 178,
           "company_zh": "酩悦·轩尼诗-路易·威登",
-          "residence_zh": "法国-巴黎省-巴黎",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "LVMH",
+          "residence_zh_raw": [
+            "法国-巴黎省-巴黎"
+          ]
         },
         {
           "rank": 8,
@@ -90,9 +99,10 @@
           "wealth_cny_100m": 12100,
           "wealth_usd_billion": 173,
           "company_zh": "伯克希尔·哈撒韦",
-          "residence_zh": "美国-内布拉斯加-奥马哈",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "Berkshire Hathaway",
+          "residence_zh_raw": [
+            "美国-内布拉斯加-奥马哈"
+          ]
         },
         {
           "rank": 9,
@@ -101,9 +111,10 @@
           "wealth_cny_100m": 12000,
           "wealth_usd_billion": 172,
           "company_zh": "英伟达",
-          "residence_zh": "美国-洛斯阿尔托斯",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "Nvidia",
+          "residence_zh_raw": [
+            "美国-洛斯阿尔托斯"
+          ]
         },
         {
           "rank": 10,
@@ -112,15 +123,16 @@
           "wealth_cny_100m": 11100,
           "wealth_usd_billion": 159,
           "company_zh": "微软",
-          "residence_zh": "美国-华盛顿州-汉兹角",
-          "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
-          "retrieved": "2026-12-02"
+          "company_en": "Microsoft",
+          "residence_zh_raw": [
+            "美国-华盛顿州-汉兹角"
+          ]
         }
       ]
     },
     "hurun_china_2026_mainland_residence_top10": {
-      "title": "胡润百富榜 2026：居住地在中国大陆的前 10 名",
-      "note": "按胡润人物资料里的居住地（hs_Character_Permanent_Cn）筛选，家族上榜取任一成员居住地在大陆即算。",
+      "title": "胡润百富榜 2026（官网「中国百富榜」，记录时间 2026-10-13）中居住在大陆的前 10 名",
+      "note": "去掉居住地在港澳台和境外的人，比如原榜第一张一鸣住在新加坡。",
       "entries": [
         {
           "rank": 2,
@@ -129,12 +141,9 @@
           "wealth_cny_100m": 4100,
           "wealth_usd_million": 61000,
           "company_zh": "养生堂",
-          "company_hq_zh": "浙江杭州",
+          "company_en": "YST",
           "residence_zh_raw": [
             "中国-浙江-杭州"
-          ],
-          "residence_province": [
-            "浙江"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -146,12 +155,9 @@
           "wealth_cny_100m": 3850,
           "wealth_usd_million": 57300,
           "company_zh": "宁德时代",
-          "company_hq_zh": "福建宁德",
+          "company_en": "CATL",
           "residence_zh_raw": [
             "中国-福建-宁德"
-          ],
-          "residence_province": [
-            "福建"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -163,12 +169,9 @@
           "wealth_cny_100m": 3460,
           "wealth_usd_million": 51500,
           "company_zh": "腾讯",
-          "company_hq_zh": "广东深圳",
+          "company_en": "Tencent",
           "residence_zh_raw": [
             "中国-广东-深圳"
-          ],
-          "residence_province": [
-            "广东"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -180,12 +183,9 @@
           "wealth_cny_100m": 3100,
           "wealth_usd_million": 46100,
           "company_zh": "美的",
-          "company_hq_zh": "广东佛山",
+          "company_en": "Midea",
           "residence_zh_raw": [
             "中国-广东-佛山"
-          ],
-          "residence_province": [
-            "广东"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -197,13 +197,10 @@
           "wealth_cny_100m": 3020,
           "wealth_usd_million": 44900,
           "company_zh": "恒力",
-          "company_hq_zh": "江苏苏州",
+          "company_en": "Hengli",
           "residence_zh_raw": [
             "中国-江苏-苏州",
             "中国-江苏-苏州"
-          ],
-          "residence_province": [
-            "江苏"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -215,12 +212,9 @@
           "wealth_cny_100m": 2800,
           "wealth_usd_million": 41700,
           "company_zh": "深度求索",
-          "company_hq_zh": "浙江杭州",
+          "company_en": "Deepseek",
           "residence_zh_raw": [
             "中国-浙江-杭州"
-          ],
-          "residence_province": [
-            "浙江"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -232,12 +226,9 @@
           "wealth_cny_100m": 2750,
           "wealth_usd_million": 40900,
           "company_zh": "网易",
-          "company_hq_zh": "浙江杭州",
+          "company_en": "Netease",
           "residence_zh_raw": [
             "中国-浙江-杭州"
-          ],
-          "residence_province": [
-            "浙江"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -249,12 +240,9 @@
           "wealth_cny_100m": 2050,
           "wealth_usd_million": 30500,
           "company_zh": "寒武纪",
-          "company_hq_zh": "北京",
+          "company_en": "Cambricon",
           "residence_zh_raw": [
             "中国-北京"
-          ],
-          "residence_province": [
-            "北京"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -266,12 +254,9 @@
           "wealth_cny_100m": 2020,
           "wealth_usd_million": 30100,
           "company_zh": "拼多多",
-          "company_hq_zh": "上海长宁",
+          "company_en": "Pinduoduo",
           "residence_zh_raw": [
             "中国-上海"
-          ],
-          "residence_province": [
-            "上海"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -283,12 +268,9 @@
           "wealth_cny_100m": 1850,
           "wealth_usd_million": 27500,
           "company_zh": "阿里系",
-          "company_hq_zh": "浙江杭州",
+          "company_en": "Alibaba",
           "residence_zh_raw": [
             "中国-浙江-杭州"
-          ],
-          "residence_province": [
-            "浙江"
           ],
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
@@ -302,8 +284,11 @@
         {
           "rank": 10,
           "name_zh": "陈天石",
+          "name_en": "Chen Tianshi",
           "wealth_cny_100m": 2050,
+          "wealth_usd_million": 30500,
           "company_zh": "寒武纪",
+          "company_en": "Cambricon",
           "residence_zh_raw": [
             "中国-北京"
           ],
@@ -314,8 +299,11 @@
         {
           "rank": 17,
           "name_zh": "雷军",
+          "name_en": "Lei Jun",
           "wealth_cny_100m": 1690,
+          "wealth_usd_million": 25100,
           "company_zh": "小米",
+          "company_en": "Xiaomi",
           "residence_zh_raw": [
             "中国-北京"
           ],
@@ -326,8 +314,11 @@
         {
           "rank": 39,
           "name_zh": "朱一明",
+          "name_en": "Zhu Yiming",
           "wealth_cny_100m": 1090,
+          "wealth_usd_million": 16200,
           "company_zh": "兆易创新、长鑫科技",
+          "company_en": "GigaDevice Semiconductor, Innotron",
           "residence_zh_raw": [
             "中国-北京"
           ],
@@ -338,8 +329,11 @@
         {
           "rank": 47,
           "name_zh": "李家杰",
+          "name_en": "Lee Ka Kit",
           "wealth_cny_100m": 950,
+          "wealth_usd_million": 14100,
           "company_zh": "恒基兆业",
+          "company_en": "Henderson Land",
           "residence_zh_raw": [
             "北京-北京"
           ],
@@ -350,8 +344,11 @@
         {
           "rank": 57,
           "name_zh": "王宁",
+          "name_en": "Wang Ning",
           "wealth_cny_100m": 875,
+          "wealth_usd_million": 13000,
           "company_zh": "泡泡玛特",
+          "company_en": "Pop Mart",
           "residence_zh_raw": [
             "中国-北京"
           ],
@@ -362,8 +359,11 @@
         {
           "rank": 257,
           "name_zh": "林来嵘",
+          "name_en": "Lin Lairong",
           "wealth_cny_100m": 270,
+          "wealth_usd_million": 4020,
           "company_zh": "众兴",
+          "company_en": "Zhongxing",
           "residence_zh_raw": [
             "中国-天津"
           ],
@@ -374,8 +374,11 @@
         {
           "rank": 381,
           "name_zh": "洪浩",
+          "name_en": "Hong Hao",
           "wealth_cny_100m": 185,
+          "wealth_usd_million": 2750,
           "company_zh": "凯莱英",
+          "company_en": "Casymchen",
           "residence_zh_raw": [
             "中国-天津"
           ],
@@ -386,8 +389,11 @@
         {
           "rank": 445,
           "name_zh": "张剑、张格格",
+          "name_en": "Zhang Jian、Zhang Gege",
           "wealth_cny_100m": 165,
+          "wealth_usd_million": 2460,
           "company_zh": "爱玛",
+          "company_en": "Aima",
           "residence_zh_raw": [
             "中国-天津",
             "中国-天津"
@@ -399,8 +405,11 @@
         {
           "rank": 560,
           "name_zh": "张荣华",
+          "name_en": "Zhang Ronghua",
           "wealth_cny_100m": 135,
+          "wealth_usd_million": 2010,
           "company_zh": "荣程",
+          "company_en": "Rockcheck",
           "residence_zh_raw": [
             "中国-天津"
           ],
@@ -411,8 +420,11 @@
         {
           "rank": 583,
           "name_zh": "闫希军",
+          "name_en": "Yan Xijun",
           "wealth_cny_100m": 130,
+          "wealth_usd_million": 1930,
           "company_zh": "天士力",
+          "company_en": "Tasly",
           "residence_zh_raw": [
             "中国-天津"
           ],
@@ -423,8 +435,11 @@
         {
           "rank": 71,
           "name_zh": "魏建军、韩雪娟",
+          "name_en": "Wei Jianjun、Han Xuejuan",
           "wealth_cny_100m": 735,
+          "wealth_usd_million": 10900,
           "company_zh": "长城",
+          "company_en": "Great Wall Motor",
           "residence_zh_raw": [
             "中国-河北-保定",
             "中国-河北-保定"
@@ -436,8 +451,11 @@
         {
           "rank": 81,
           "name_zh": "王玉锁、赵宝菊",
+          "name_en": "Wang Yusuo、Zhao Baoju",
           "wealth_cny_100m": 680,
+          "wealth_usd_million": 10100,
           "company_zh": "新奥",
+          "company_en": "ENN",
           "residence_zh_raw": [
             "中国-河北-廊坊",
             "中国-河北-廊坊"
@@ -449,8 +467,11 @@
         {
           "rank": 95,
           "name_zh": "周超男",
+          "name_en": "Zhou Chaonan",
           "wealth_cny_100m": 620,
+          "wealth_usd_million": 9230,
           "company_zh": "润泽科技",
+          "company_en": "Range Technology",
           "residence_zh_raw": [
             "中国-河北-廊坊"
           ],
@@ -461,8 +482,11 @@
         {
           "rank": 247,
           "name_zh": "蔡东晨",
+          "name_en": "Cai Dongchen",
           "wealth_cny_100m": 280,
+          "wealth_usd_million": 4170,
           "company_zh": "石药",
+          "company_en": "CSPC Pharmaceutical",
           "residence_zh_raw": [
             "中国-河北-石家庄"
           ],
@@ -473,8 +497,11 @@
         {
           "rank": 341,
           "name_zh": "姚奎章",
+          "name_en": "Yao Kuizhang",
           "wealth_cny_100m": 205,
+          "wealth_usd_million": 3050,
           "company_zh": "养元饮品",
+          "company_en": "Yangyuan ZhiHui",
           "residence_zh_raw": [
             "中国-河北-衡水"
           ],
@@ -485,8 +512,11 @@
         {
           "rank": 820,
           "name_zh": "杨霞",
+          "name_en": "Yang Xia",
           "wealth_cny_100m": 95,
+          "wealth_usd_million": 1410,
           "company_zh": "锦波生物",
+          "company_en": "Jinbo",
           "residence_zh_raw": [
             "中国-山西-太原"
           ],
@@ -497,8 +527,11 @@
         {
           "rank": 1097,
           "name_zh": "姚俊良",
+          "name_en": "Yao Junliang",
           "wealth_cny_100m": 70,
+          "wealth_usd_million": 1040,
           "company_zh": "美锦能源",
+          "company_en": "Meijing Energy",
           "residence_zh_raw": [
             "中国-山西-太原"
           ],
@@ -509,8 +542,11 @@
         {
           "rank": 1448,
           "name_zh": "王春翔",
+          "name_en": "Wang Chunxiang",
           "wealth_cny_100m": 50,
+          "wealth_usd_million": 740,
           "company_zh": "华翔股份",
+          "company_en": "Huaxiang",
           "residence_zh_raw": [
             "中国-山西-临汾"
           ],
@@ -521,8 +557,11 @@
         {
           "rank": 109,
           "name_zh": "郭金树",
+          "name_en": "Guo Jinshu",
           "wealth_cny_100m": 565,
+          "wealth_usd_million": 8410,
           "company_zh": "汇能",
+          "company_en": "Huineng",
           "residence_zh_raw": [
             "中国-内蒙古-鄂尔多斯"
           ],
@@ -533,8 +572,11 @@
         {
           "rank": 195,
           "name_zh": "李金阳",
+          "name_en": "Li Jinyang",
           "wealth_cny_100m": 335,
+          "wealth_usd_million": 4990,
           "company_zh": "赤峰黄金",
+          "company_en": "Jilong",
           "residence_zh_raw": [
             "中国-内蒙古-赤峰"
           ],
@@ -545,8 +587,11 @@
         {
           "rank": 223,
           "name_zh": "杜江涛、郝虹",
+          "name_en": "Du Jiangtao、Hao Hong",
           "wealth_cny_100m": 305,
+          "wealth_usd_million": 4540,
           "company_zh": "君正",
+          "company_en": "Junzheng",
           "residence_zh_raw": [
             "中国-内蒙古乌海",
             "中国-内蒙古乌海"
@@ -558,8 +603,11 @@
         {
           "rank": 229,
           "name_zh": "王俊峰",
+          "name_en": "Wang Junfeng",
           "wealth_cny_100m": 300,
+          "wealth_usd_million": 4460,
           "company_zh": "鼎泰高科",
+          "company_en": "Dtech",
           "residence_zh_raw": [
             "中国-内蒙古-鄂尔多斯"
           ],
@@ -570,8 +618,11 @@
         {
           "rank": 316,
           "name_zh": "张双旺、张东海",
+          "name_en": "Zhang Shuangwang、Zhang Donghai",
           "wealth_cny_100m": 220,
+          "wealth_usd_million": 3270,
           "company_zh": "伊泰",
+          "company_en": "Yitai",
           "residence_zh_raw": [
             "中国-内蒙古-鄂尔多斯",
             "中国-内蒙古-鄂尔多斯"
@@ -583,8 +634,11 @@
         {
           "rank": 344,
           "name_zh": "范秀莲、杨飞",
+          "name_en": "Fan Xiulian、Yang Fei",
           "wealth_cny_100m": 200,
+          "wealth_usd_million": 2980,
           "company_zh": "海思科",
+          "company_en": "Haisco Pharmaceutical",
           "residence_zh_raw": [
             "中国-辽宁-沈阳",
             "中国-辽宁-沈阳"
@@ -596,8 +650,11 @@
         {
           "rank": 537,
           "name_zh": "郑广文",
+          "name_en": "Zheng Guangwen",
           "wealth_cny_100m": 140,
+          "wealth_usd_million": 2080,
           "company_zh": "富创精密",
+          "company_en": "Fortune Precision",
           "residence_zh_raw": [
             "中国-辽宁-沈阳"
           ],
@@ -608,8 +665,11 @@
         {
           "rank": 696,
           "name_zh": "何著胜",
+          "name_en": "He Zhusheng",
           "wealth_cny_100m": 110,
+          "wealth_usd_million": 1640,
           "company_zh": "后英",
+          "company_en": "Houying",
           "residence_zh_raw": [
             "中国-辽宁-鞍山"
           ],
@@ -620,8 +680,11 @@
         {
           "rank": 771,
           "name_zh": "金鑫",
+          "name_en": "Jin Xin",
           "wealth_cny_100m": 100,
+          "wealth_usd_million": 1490,
           "company_zh": "大金重工",
+          "company_en": "Dajin Heavy Industry",
           "residence_zh_raw": [
             "中国-辽宁-阜新"
           ],
@@ -632,8 +695,11 @@
         {
           "rank": 820,
           "name_zh": "娄竞",
+          "name_en": "Lou Jing",
           "wealth_cny_100m": 95,
+          "wealth_usd_million": 1410,
           "company_zh": "三生制药",
+          "company_en": "3SBio",
           "residence_zh_raw": [
             "中国-辽宁-沈阳"
           ],
@@ -644,8 +710,11 @@
         {
           "rank": 163,
           "name_zh": "修涞贵、李艳华",
+          "name_en": "Xiu Laigui、Li Yanhua",
           "wealth_cny_100m": 400,
+          "wealth_usd_million": 5950,
           "company_zh": "修正药业",
+          "company_en": "Xiuzheng",
           "residence_zh_raw": [
             "中国-吉林-长春",
             "中国-吉林-长春"
@@ -657,8 +726,11 @@
         {
           "rank": 1029,
           "name_zh": "金磊、李凤玲",
+          "name_en": "Jin Lei、Li Fengling",
           "wealth_cny_100m": 75,
+          "wealth_usd_million": 1120,
           "company_zh": "佰仁医疗",
+          "company_en": "Balance Medical",
           "residence_zh_raw": [
             "中国-吉林-长春",
             "中国-北京"
@@ -670,8 +742,11 @@
         {
           "rank": 1264,
           "name_zh": "金磊",
+          "name_en": "Jin Lei",
           "wealth_cny_100m": 60,
+          "wealth_usd_million": 890,
           "company_zh": "长春高新",
+          "company_en": "Changchun High-tech Industries",
           "residence_zh_raw": [
             "中国-吉林-长春"
           ],
@@ -682,8 +757,11 @@
         {
           "rank": 1448,
           "name_zh": "张远",
+          "name_en": "Zhang Yuan",
           "wealth_cny_100m": 50,
+          "wealth_usd_million": 740,
           "company_zh": "致远新能",
+          "company_en": "Zhiyuan New Energy",
           "residence_zh_raw": [
             "中国-吉林-长春"
           ],
@@ -694,8 +772,11 @@
         {
           "rank": 674,
           "name_zh": "张立国",
+          "name_en": "Zhang Liguo",
           "wealth_cny_100m": 115,
+          "wealth_usd_million": 1710,
           "company_zh": "敷尔佳",
+          "company_en": "Voolga",
           "residence_zh_raw": [
             "中国-黑龙江-哈尔滨"
           ],
@@ -706,8 +787,11 @@
         {
           "rank": 1264,
           "name_zh": "王文博、吕冬芳",
+          "name_en": "Wang Wenbo、Lv Dongfang",
           "wealth_cny_100m": 60,
+          "wealth_usd_million": 890,
           "company_zh": "天有为",
+          "company_en": "Tianyouwei",
           "residence_zh_raw": [
             "中国-黑龙江-哈尔滨",
             "中国-黑龙江-哈尔滨"
@@ -719,8 +803,11 @@
         {
           "rank": 11,
           "name_zh": "黄峥",
+          "name_en": "Huang Zheng",
           "wealth_cny_100m": 2020,
+          "wealth_usd_million": 30100,
           "company_zh": "拼多多",
+          "company_en": "Pinduoduo",
           "residence_zh_raw": [
             "中国-上海"
           ],
@@ -731,8 +818,11 @@
         {
           "rank": 27,
           "name_zh": "刘永行、刘相宇",
+          "name_en": "Liu Yongxing、Liu Xiangyu",
           "wealth_cny_100m": 1370,
+          "wealth_usd_million": 20400,
           "company_zh": "东方希望",
+          "company_en": "East Hope",
           "residence_zh_raw": [
             "中国-上海",
             "中国-上海"
@@ -744,8 +834,11 @@
         {
           "rank": 28,
           "name_zh": "于泳",
+          "name_en": "Yu Yong",
           "wealth_cny_100m": 1360,
+          "wealth_usd_million": 20200,
           "company_zh": "鸿商产业",
+          "company_en": "Cathay Fortune",
           "residence_zh_raw": [
             "中国-上海"
           ],
@@ -756,8 +849,11 @@
         {
           "rank": 33,
           "name_zh": "蔡浩宇",
+          "name_en": "Cai Haoyu",
           "wealth_cny_100m": 1280,
+          "wealth_usd_million": 19000,
           "company_zh": "米哈游",
+          "company_en": "Mihoyo",
           "residence_zh_raw": [
             "中国-上海"
           ],
@@ -768,8 +864,11 @@
         {
           "rank": 35,
           "name_zh": "钟慧娟",
+          "name_en": "Zhong Huijuan",
           "wealth_cny_100m": 1240,
+          "wealth_usd_million": 18500,
           "company_zh": "翰森",
+          "company_en": "Hansoh",
           "residence_zh_raw": [
             "中国-上海"
           ],
@@ -780,8 +879,11 @@
         {
           "rank": 6,
           "name_zh": "陈建华、范红卫",
+          "name_en": "Chen Jianhua、Fan Hongwei",
           "wealth_cny_100m": 3020,
+          "wealth_usd_million": 44900,
           "company_zh": "恒力",
+          "company_en": "Hengli",
           "residence_zh_raw": [
             "中国-江苏-苏州",
             "中国-江苏-苏州"
@@ -793,8 +895,11 @@
         {
           "rank": 25,
           "name_zh": "严昊",
+          "name_en": "Yan Hao",
           "wealth_cny_100m": 1450,
+          "wealth_usd_million": 21600,
           "company_zh": "太平洋建设",
+          "company_en": "China Pacific Construction",
           "residence_zh_raw": [
             "中国-江苏-南京"
           ],
@@ -805,8 +910,11 @@
         {
           "rank": 37,
           "name_zh": "袁富根",
+          "name_en": "Yuan Fugen",
           "wealth_cny_100m": 1170,
+          "wealth_usd_million": 17400,
           "company_zh": "东山精密",
+          "company_en": "Dongshan Precision Manufacturing",
           "residence_zh_raw": [
             "中国-江苏-苏州"
           ],
@@ -817,8 +925,11 @@
         {
           "rank": 42,
           "name_zh": "邹支农",
+          "name_en": "Zou Zhinong",
           "wealth_cny_100m": 1050,
+          "wealth_usd_million": 15600,
           "company_zh": "天孚通信",
+          "company_en": "Tfc Optical",
           "residence_zh_raw": [
             "中国-江苏-苏州"
           ],
@@ -829,8 +940,11 @@
         {
           "rank": 44,
           "name_zh": "裴振华、容建芬",
+          "name_en": "Pei Zhenhua、Rong Jianfen",
           "wealth_cny_100m": 980,
+          "wealth_usd_million": 14600,
           "company_zh": "天华超净",
+          "company_en": "Canmax",
           "residence_zh_raw": [
             "中国-江苏-苏州",
             "中国-江苏-苏州"
@@ -842,8 +956,11 @@
         {
           "rank": 2,
           "name_zh": "钟睒睒",
+          "name_en": "Zhong Shanshan",
           "wealth_cny_100m": 4100,
+          "wealth_usd_million": 61000,
           "company_zh": "养生堂",
+          "company_en": "YST",
           "residence_zh_raw": [
             "中国-浙江-杭州"
           ],
@@ -854,8 +971,11 @@
         {
           "rank": 7,
           "name_zh": "梁文锋",
+          "name_en": "Liang Wenfeng",
           "wealth_cny_100m": 2800,
+          "wealth_usd_million": 41700,
           "company_zh": "深度求索",
+          "company_en": "Deepseek",
           "residence_zh_raw": [
             "中国-浙江-杭州"
           ],
@@ -866,8 +986,11 @@
         {
           "rank": 8,
           "name_zh": "丁磊",
+          "name_en": "Ding Lei",
           "wealth_cny_100m": 2750,
+          "wealth_usd_million": 40900,
           "company_zh": "网易",
+          "company_en": "Netease",
           "residence_zh_raw": [
             "中国-浙江-杭州"
           ],
@@ -878,8 +1001,11 @@
         {
           "rank": 13,
           "name_zh": "马云",
+          "name_en": "Ma Yun",
           "wealth_cny_100m": 1850,
+          "wealth_usd_million": 27500,
           "company_zh": "阿里系",
+          "company_en": "Alibaba",
           "residence_zh_raw": [
             "中国-浙江-杭州"
           ],
@@ -890,8 +1016,11 @@
         {
           "rank": 14,
           "name_zh": "李书福",
+          "name_en": "Li Shufu",
           "wealth_cny_100m": 1800,
+          "wealth_usd_million": 26800,
           "company_zh": "吉利",
+          "company_en": "Geely",
           "residence_zh_raw": [
             "中国-浙江-杭州"
           ],
@@ -902,8 +1031,11 @@
         {
           "rank": 96,
           "name_zh": "曹仁贤、苏蕾",
+          "name_en": "Cao Renxian、Su Lei",
           "wealth_cny_100m": 615,
+          "wealth_usd_million": 9150,
           "company_zh": "阳光电源",
+          "company_en": "Sungrow Power Supply",
           "residence_zh_raw": [
             "中国-安徽-合肥",
             "中国-安徽-合肥"
@@ -915,8 +1047,11 @@
         {
           "rank": 326,
           "name_zh": "余竹云",
+          "name_en": "Yu Zhuyun",
           "wealth_cny_100m": 215,
+          "wealth_usd_million": 3200,
           "company_zh": "中环新能源",
+          "company_en": "Central Holding",
           "residence_zh_raw": [
             "中国-安徽-合肥"
           ],
@@ -927,8 +1062,11 @@
         {
           "rank": 483,
           "name_zh": "程卓",
+          "name_en": "Cheng Zhuo",
           "wealth_cny_100m": 155,
+          "wealth_usd_million": 2310,
           "company_zh": "芯碁微装",
+          "company_en": "CFME",
           "residence_zh_raw": [
             "中国-安徽-合肥"
           ],
@@ -939,8 +1077,11 @@
         {
           "rank": 559,
           "name_zh": "吴绪顺",
+          "name_en": "Wu Xushun",
           "wealth_cny_100m": 136,
+          "wealth_usd_million": 2020,
           "company_zh": "三七互娱",
+          "company_en": "37 Interactive",
           "residence_zh_raw": [
             "中国-安徽-芜湖"
           ],
@@ -951,8 +1092,11 @@
         {
           "rank": 582,
           "name_zh": "倪永培",
+          "name_en": "Ni Yongpei",
           "wealth_cny_100m": 133,
+          "wealth_usd_million": 1980,
           "company_zh": "迎驾",
+          "company_en": "Yingjia",
           "residence_zh_raw": [
             "中国-安徽-六安"
           ],
@@ -963,8 +1107,11 @@
         {
           "rank": 3,
           "name_zh": "曾毓群",
+          "name_en": "Zeng Yuqun",
           "wealth_cny_100m": 3850,
+          "wealth_usd_million": 57300,
           "company_zh": "宁德时代",
+          "company_en": "CATL",
           "residence_zh_raw": [
             "中国-福建-宁德"
           ],
@@ -975,8 +1122,11 @@
         {
           "rank": 15,
           "name_zh": "黄世霖",
+          "name_en": "Huang Shilin",
           "wealth_cny_100m": 1750,
+          "wealth_usd_million": 26000,
           "company_zh": "宁德时代",
+          "company_en": "CATL",
           "residence_zh_raw": [
             "中国-福建-宁德"
           ],
@@ -987,8 +1137,11 @@
         {
           "rank": 68,
           "name_zh": "李平",
+          "name_en": "Li Ping",
           "wealth_cny_100m": 740,
+          "wealth_usd_million": 11000,
           "company_zh": "宁德时代",
+          "company_en": "CATL",
           "residence_zh_raw": [
             "中国-福建-宁德"
           ],
@@ -999,8 +1152,11 @@
         {
           "rank": 114,
           "name_zh": "许世辉",
+          "name_en": "Xu Shihui",
           "wealth_cny_100m": 550,
+          "wealth_usd_million": 8180,
           "company_zh": "达利食品",
+          "company_en": "Dali Foods",
           "residence_zh_raw": [
             "中国-福建-泉州"
           ],
@@ -1011,8 +1167,11 @@
         {
           "rank": 161,
           "name_zh": "丁世忠",
+          "name_en": "Ding Shizhong",
           "wealth_cny_100m": 405,
+          "wealth_usd_million": 6030,
           "company_zh": "安踏",
+          "company_en": "Anta",
           "residence_zh_raw": [
             "中国-福建-泉州"
           ],
@@ -1023,8 +1182,11 @@
         {
           "rank": 106,
           "name_zh": "叶森然",
+          "name_en": "Ye Senran",
           "wealth_cny_100m": 570,
+          "wealth_usd_million": 8480,
           "company_zh": "红板科技",
+          "company_en": "Redboard",
           "residence_zh_raw": [
             "中国-江西-吉安"
           ],
@@ -1035,8 +1197,11 @@
         {
           "rank": 307,
           "name_zh": "李良彬",
+          "name_en": "Li Liangbin",
           "wealth_cny_100m": 225,
+          "wealth_usd_million": 3350,
           "company_zh": "赣锋锂业",
+          "company_en": "Ganfeng Lithium",
           "residence_zh_raw": [
             "中国-江西-新余"
           ],
@@ -1047,8 +1212,11 @@
         {
           "rank": 344,
           "name_zh": "黄泽兰、赖香英",
+          "name_en": "Huang Zelan、Lai Xiangying",
           "wealth_cny_100m": 200,
+          "wealth_usd_million": 2980,
           "company_zh": "章源钨业",
+          "company_en": "Zhangyuan Tungsten",
           "residence_zh_raw": [
             "中国-江西-赣州",
             "中国-江西-赣州"
@@ -1060,8 +1228,11 @@
         {
           "rank": 362,
           "name_zh": "马科",
+          "name_en": "Ma Ke",
           "wealth_cny_100m": 190,
+          "wealth_usd_million": 2830,
           "company_zh": "德福科技",
+          "company_en": "Defu Tech",
           "residence_zh_raw": [
             "中国-江西-九江"
           ],
@@ -1072,8 +1243,11 @@
         {
           "rank": 463,
           "name_zh": "高明清",
+          "name_en": "Gao Mingqing",
           "wealth_cny_100m": 160,
+          "wealth_usd_million": 2380,
           "company_zh": "万国黄金集团",
+          "company_en": "Wanguo Gold",
           "residence_zh_raw": [
             "中国-江西-宜春"
           ],
@@ -1084,8 +1258,11 @@
         {
           "rank": 19,
           "name_zh": "张刚",
+          "name_en": "Zhang Gang",
           "wealth_cny_100m": 1550,
+          "wealth_usd_million": 23100,
           "company_zh": "信发铝电",
+          "company_en": "Xinfalyudian",
           "residence_zh_raw": [
             "中国-山东-聊城"
           ],
@@ -1096,8 +1273,11 @@
         {
           "rank": 21,
           "name_zh": "王伟修、王晓东",
+          "name_en": "Wang Weixiu、Wang Xiaodong",
           "wealth_cny_100m": 1500,
+          "wealth_usd_million": 22300,
           "company_zh": "中际旭创",
+          "company_en": "Zhongji Innolight",
           "residence_zh_raw": [
             "中国-山东-烟台",
             "中国-山东-烟台"
@@ -1109,8 +1289,11 @@
         {
           "rank": 76,
           "name_zh": "张波",
+          "name_en": "Zhang Bo",
           "wealth_cny_100m": 705,
+          "wealth_usd_million": 10500,
           "company_zh": "魏桥创业",
+          "company_en": "Weiqiao Pioneering",
           "residence_zh_raw": [
             "中国-山东-滨州"
           ],
@@ -1121,8 +1304,11 @@
         {
           "rank": 116,
           "name_zh": "杜双华",
+          "name_en": "Du Shuanghua",
           "wealth_cny_100m": 545,
+          "wealth_usd_million": 8110,
           "company_zh": "日照钢铁",
+          "company_en": "Rizhao Iron and Steel",
           "residence_zh_raw": [
             "中国-山东-日照"
           ],
@@ -1133,8 +1319,11 @@
         {
           "rank": 117,
           "name_zh": "张红霞",
+          "name_en": "Zhang Hongxia",
           "wealth_cny_100m": 540,
+          "wealth_usd_million": 8040,
           "company_zh": "魏桥创业",
+          "company_en": "Weiqiao Pioneering",
           "residence_zh_raw": [
             "中国-山东-滨州"
           ],
@@ -1145,8 +1334,11 @@
         {
           "rank": 19,
           "name_zh": "秦英林、钱瑛",
+          "name_en": "Qin Yinglin、Qian Ying",
           "wealth_cny_100m": 1550,
+          "wealth_usd_million": 23100,
           "company_zh": "牧原",
+          "company_en": "Muyuan",
           "residence_zh_raw": [
             "中国-河南-南阳",
             "中国-河南-南阳"
@@ -1158,8 +1350,11 @@
         {
           "rank": 236,
           "name_zh": "张红甫",
+          "name_en": "Zhang Hongfu",
           "wealth_cny_100m": 290,
+          "wealth_usd_million": 4320,
           "company_zh": "蜜雪",
+          "company_en": "MXBC",
           "residence_zh_raw": [
             "中国-河南-郑州"
           ],
@@ -1170,8 +1365,11 @@
         {
           "rank": 236,
           "name_zh": "张红超",
+          "name_en": "Zhang Hongchao",
           "wealth_cny_100m": 290,
+          "wealth_usd_million": 4320,
           "company_zh": "蜜雪",
+          "company_en": "MXBC",
           "residence_zh_raw": [
             "中国-河南-郑州"
           ],
@@ -1182,8 +1380,11 @@
         {
           "rank": 463,
           "name_zh": "安康",
+          "name_en": "An Kang",
           "wealth_cny_100m": 160,
+          "wealth_usd_million": 2380,
           "company_zh": "华兰生物",
+          "company_en": "Hualan Biological Engineering",
           "residence_zh_raw": [
             "中国-河南-新乡"
           ],
@@ -1194,8 +1395,11 @@
         {
           "rank": 498,
           "name_zh": "刘卫平",
+          "name_en": "Liu Weiping",
           "wealth_cny_100m": 150,
+          "wealth_usd_million": 2230,
           "company_zh": "卫龙",
+          "company_en": "Weilong",
           "residence_zh_raw": [
             "中国-河南-漯河"
           ],
@@ -1206,8 +1410,11 @@
         {
           "rank": 179,
           "name_zh": "黄立、黄晟",
+          "name_en": "Huang Li、Huang Sheng",
           "wealth_cny_100m": 360,
+          "wealth_usd_million": 5360,
           "company_zh": "高德电气",
+          "company_en": "Guide Electrics",
           "residence_zh_raw": [
             "中国-湖北-武汉",
             "中国-湖北-武汉"
@@ -1219,8 +1426,11 @@
         {
           "rank": 426,
           "name_zh": "吴少勋",
+          "name_en": "Wu Shaoxun",
           "wealth_cny_100m": 170,
+          "wealth_usd_million": 2530,
           "company_zh": "劲牌",
+          "company_en": "Jingjiu",
           "residence_zh_raw": [
             "中国-湖北-黄石"
           ],
@@ -1231,8 +1441,11 @@
         {
           "rank": 583,
           "name_zh": "彭骞",
+          "name_en": "Peng Qian",
           "wealth_cny_100m": 130,
+          "wealth_usd_million": 1930,
           "company_zh": "精测电子",
+          "company_en": "Jingce",
           "residence_zh_raw": [
             "中国-湖北-武汉"
           ],
@@ -1243,8 +1456,11 @@
         {
           "rank": 645,
           "name_zh": "潘协保",
+          "name_en": "Pan Xiebao",
           "wealth_cny_100m": 120,
+          "wealth_usd_million": 1790,
           "company_zh": "平安电工",
+          "company_en": "Pamica",
           "residence_zh_raw": [
             "中国-湖北-咸宁"
           ],
@@ -1255,8 +1471,11 @@
         {
           "rank": 645,
           "name_zh": "李志刚",
+          "name_en": "Li Zhigang",
           "wealth_cny_100m": 120,
+          "wealth_usd_million": 1790,
           "company_zh": "帝尔激光",
+          "company_en": "DR Laser",
           "residence_zh_raw": [
             "中国-湖北-武汉"
           ],
@@ -1267,8 +1486,11 @@
         {
           "rank": 33,
           "name_zh": "周群飞、郑俊龙",
+          "name_en": "Zhou Qunfei、Zheng Junlong",
           "wealth_cny_100m": 1280,
+          "wealth_usd_million": 19000,
           "company_zh": "蓝思科技",
+          "company_en": "Lens",
           "residence_zh_raw": [
             "中国-湖南-长沙",
             "中国-湖南-长沙"
@@ -1280,8 +1502,11 @@
         {
           "rank": 75,
           "name_zh": "梁稳根、梁在中",
+          "name_en": "Liang Wengen、Liang Zaizhong",
           "wealth_cny_100m": 715,
+          "wealth_usd_million": 10600,
           "company_zh": "三一",
+          "company_en": "Sany",
           "residence_zh_raw": [
             "中国-湖南-长沙",
             "中国-湖南-长沙"
@@ -1293,8 +1518,11 @@
         {
           "rank": 156,
           "name_zh": "陈邦",
+          "name_en": "Chen Bang",
           "wealth_cny_100m": 420,
+          "wealth_usd_million": 6250,
           "company_zh": "爱尔眼科",
+          "company_en": "Aier Ophthalmology",
           "residence_zh_raw": [
             "中国-湖南-长沙"
           ],
@@ -1305,8 +1533,11 @@
         {
           "rank": 186,
           "name_zh": "阳萌、贺丽",
+          "name_en": "Yang Meng、He Li",
           "wealth_cny_100m": 345,
+          "wealth_usd_million": 5130,
           "company_zh": "安克",
+          "company_en": "Anker",
           "residence_zh_raw": [
             "中国-湖南-长沙",
             "中国-湖南-长沙"
@@ -1318,8 +1549,11 @@
         {
           "rank": 195,
           "name_zh": "曾小山",
+          "name_en": "Zeng Xiaoshan",
           "wealth_cny_100m": 335,
+          "wealth_usd_million": 4990,
           "company_zh": "曾氏企业",
+          "company_en": "Zengshi",
           "residence_zh_raw": [
             "中国-湖南-长沙"
           ],
@@ -1330,8 +1564,11 @@
         {
           "rank": 4,
           "name_zh": "马化腾",
+          "name_en": "Ma Huateng",
           "wealth_cny_100m": 3460,
+          "wealth_usd_million": 51500,
           "company_zh": "腾讯",
+          "company_en": "Tencent",
           "residence_zh_raw": [
             "中国-广东-深圳"
           ],
@@ -1342,8 +1579,11 @@
         {
           "rank": 5,
           "name_zh": "何享健",
+          "name_en": "He Xiangjian",
           "wealth_cny_100m": 3100,
+          "wealth_usd_million": 46100,
           "company_zh": "美的",
+          "company_en": "Midea",
           "residence_zh_raw": [
             "中国-广东-佛山"
           ],
@@ -1354,8 +1594,11 @@
         {
           "rank": 16,
           "name_zh": "吕向阳、张长虹",
+          "name_en": "Lyu Xiangyang、Zhang Changhong",
           "wealth_cny_100m": 1700,
+          "wealth_usd_million": 25300,
           "company_zh": "融捷",
+          "company_en": "Youngy",
           "residence_zh_raw": [
             "中国-广东-广州",
             "中国-广东-广州"
@@ -1367,8 +1610,11 @@
         {
           "rank": 21,
           "name_zh": "王传福",
+          "name_en": "Wang Chuanfu",
           "wealth_cny_100m": 1500,
+          "wealth_usd_million": 22300,
           "company_zh": "比亚迪",
+          "company_en": "BYD",
           "residence_zh_raw": [
             "中国-广东-深圳"
           ],
@@ -1379,8 +1625,11 @@
         {
           "rank": 26,
           "name_zh": "张志东",
+          "name_en": "Zhang Zhidong",
           "wealth_cny_100m": 1400,
+          "wealth_usd_million": 20800,
           "company_zh": "腾讯",
+          "company_en": "Tencent",
           "residence_zh_raw": [
             "中国-广东-深圳"
           ],
@@ -1391,8 +1640,11 @@
         {
           "rank": 860,
           "name_zh": "史英文、董晓丽",
+          "name_en": "Shi Yingwen、Dong Xiaoli",
           "wealth_cny_100m": 90,
+          "wealth_usd_million": 1340,
           "company_zh": "荣和",
+          "company_en": "Ronghe",
           "residence_zh_raw": [
             "中国-广西-南宁",
             "中国-广西南宁"
@@ -1404,8 +1656,11 @@
         {
           "rank": 1029,
           "name_zh": "黎福超",
+          "name_en": "Li Fuchao",
           "wealth_cny_100m": 75,
+          "wealth_usd_million": 1120,
           "company_zh": "福达股份",
+          "company_en": "Fuda",
           "residence_zh_raw": [
             "中国-广西-桂林"
           ],
@@ -1416,8 +1671,11 @@
         {
           "rank": 1097,
           "name_zh": "李建国、蒋鹂北",
+          "name_en": "Li Jianguo、Jiang Libei",
           "wealth_cny_100m": 70,
+          "wealth_usd_million": 1040,
           "company_zh": "润建股份",
+          "company_en": "Runjian Communication",
           "residence_zh_raw": [
             "中国-广西-南宁",
             "中国-广东-广州"
@@ -1429,8 +1687,11 @@
         {
           "rank": 1448,
           "name_zh": "冯小华",
+          "name_en": "Feng Xiaohua",
           "wealth_cny_100m": 50,
+          "wealth_usd_million": 740,
           "company_zh": "洋浦南华糖业",
+          "company_en": "Nanhua Sugar",
           "residence_zh_raw": [
             "中国-广西-南宁"
           ],
@@ -1441,8 +1702,11 @@
         {
           "rank": 537,
           "name_zh": "李志远、靖宇清",
+          "name_en": "Li Zhiyuan、Jing Yuqing",
           "wealth_cny_100m": 140,
+          "wealth_usd_million": 2080,
           "company_zh": "金盘科技",
+          "company_en": "Jinpan Smart Technology",
           "residence_zh_raw": [
             "中国-海南-海口",
             "中国-海南-海口"
@@ -1454,8 +1718,11 @@
         {
           "rank": 1097,
           "name_zh": "李红京",
+          "name_en": "Li Hongjing",
           "wealth_cny_100m": 70,
+          "wealth_usd_million": 1040,
           "company_zh": "道通科技",
+          "company_en": "Autel",
           "residence_zh_raw": [
             "中国-海口"
           ],
@@ -1466,8 +1733,11 @@
         {
           "rank": 242,
           "name_zh": "蒋仁生",
+          "name_en": "Jiang Rensheng",
           "wealth_cny_100m": 285,
+          "wealth_usd_million": 4240,
           "company_zh": "智飞生物",
+          "company_en": "Zhifei",
           "residence_zh_raw": [
             "中国-重庆"
           ],
@@ -1478,8 +1748,11 @@
         {
           "rank": 396,
           "name_zh": "王兵、夏冰",
+          "name_en": "Wang Bin、Xiabing",
           "wealth_cny_100m": 180,
+          "wealth_usd_million": 2680,
           "company_zh": "臻宝科技",
+          "company_en": "Genori",
           "residence_zh_raw": [
             "中国-山东-东营",
             "中国-重庆"
@@ -1491,8 +1764,11 @@
         {
           "rank": 407,
           "name_zh": "袁志伦",
+          "name_en": "Yuan Zhilun",
           "wealth_cny_100m": 175,
+          "wealth_usd_million": 2600,
           "company_zh": "博赛矿业",
+          "company_en": "Bosai Minerals",
           "residence_zh_raw": [
             "中国-重庆"
           ],
@@ -1503,8 +1779,11 @@
         {
           "rank": 516,
           "name_zh": "吴冠江、刘铁鹰",
+          "name_en": "Wu Guanjiang、Liu Tieying",
           "wealth_cny_100m": 145,
+          "wealth_usd_million": 2160,
           "company_zh": "智飞生物",
+          "company_en": "Zhifei",
           "residence_zh_raw": [
             "中国-重庆",
             "中国-重庆"
@@ -1516,8 +1795,11 @@
         {
           "rank": 537,
           "name_zh": "张兴海、颜敏",
+          "name_en": "Zhang Xinghai、Yan Min",
           "wealth_cny_100m": 140,
+          "wealth_usd_million": 2080,
           "company_zh": "小康控股",
+          "company_en": "Xiaokang",
           "residence_zh_raw": [
             "中国-重庆",
             "中国-重庆"
@@ -1529,8 +1811,11 @@
         {
           "rank": 64,
           "name_zh": "朱义",
+          "name_en": "Zhu Yi",
           "wealth_cny_100m": 790,
+          "wealth_usd_million": 11800,
           "company_zh": "百利天恒",
+          "company_en": "Biokin Pharmaceutical",
           "residence_zh_raw": [
             "中国-成都"
           ],
@@ -1541,8 +1826,11 @@
         {
           "rank": 87,
           "name_zh": "刘永好",
+          "name_en": "Liu Yonghao",
           "wealth_cny_100m": 650,
+          "wealth_usd_million": 9670,
           "company_zh": "新希望",
+          "company_en": "New Hope",
           "residence_zh_raw": [
             "中国-四川-成都"
           ],
@@ -1553,8 +1841,11 @@
         {
           "rank": 106,
           "name_zh": "刘汉元、管亚梅",
+          "name_en": "Liu Hanyuan、Guan Yamei",
           "wealth_cny_100m": 570,
+          "wealth_usd_million": 8480,
           "company_zh": "通威",
+          "company_en": "Tongwei",
           "residence_zh_raw": [
             "中国-四川-成都",
             "中国-四川-成都"
@@ -1566,8 +1857,11 @@
         {
           "rank": 129,
           "name_zh": "汪俊林",
+          "name_en": "Wang Junlin",
           "wealth_cny_100m": 485,
+          "wealth_usd_million": 7220,
           "company_zh": "郎酒",
+          "company_en": "Langjiu",
           "residence_zh_raw": [
             "中国-四川-成都"
           ],
@@ -1578,8 +1872,11 @@
         {
           "rank": 163,
           "name_zh": "黄晓雷",
+          "name_en": "Huang Xiaolei",
           "wealth_cny_100m": 400,
+          "wealth_usd_million": 5950,
           "company_zh": "新易盛",
+          "company_en": "Eoptolink",
           "residence_zh_raw": [
             "中国-四川-成都"
           ],
@@ -1590,8 +1887,11 @@
         {
           "rank": 696,
           "name_zh": "李妙行",
+          "name_en": "Li Miaohang",
           "wealth_cny_100m": 110,
+          "wealth_usd_million": 1640,
           "company_zh": "老干妈",
+          "company_en": "Laoganma",
           "residence_zh_raw": [
             "中国-贵州-贵阳"
           ],
@@ -1602,8 +1902,11 @@
         {
           "rank": 735,
           "name_zh": "李贵山",
+          "name_en": "Li Guishan",
           "wealth_cny_100m": 105,
+          "wealth_usd_million": 1560,
           "company_zh": "老干妈",
+          "company_en": "Laoganma",
           "residence_zh_raw": [
             "中国-贵州-贵阳"
           ],
@@ -1614,8 +1917,11 @@
         {
           "rank": 483,
           "name_zh": "李晓明",
+          "name_en": "Li Xiaoming",
           "wealth_cny_100m": 155,
+          "wealth_usd_million": 2310,
           "company_zh": "恩捷股份",
+          "company_en": "Energy New Material",
           "residence_zh_raw": [
             "中国-云南-玉溪"
           ],
@@ -1626,8 +1932,11 @@
         {
           "rank": 611,
           "name_zh": "李晓华",
+          "name_en": "Li Xiaohua",
           "wealth_cny_100m": 125,
+          "wealth_usd_million": 1860,
           "company_zh": "恩捷股份",
+          "company_en": "Energy New Material",
           "residence_zh_raw": [
             "中国-云南-玉溪"
           ],
@@ -1638,8 +1947,11 @@
         {
           "rank": 674,
           "name_zh": "李晓明",
+          "name_en": "Li Xiaoming",
           "wealth_cny_100m": 115,
+          "wealth_usd_million": 1710,
           "company_zh": "汇绿生态",
+          "company_en": "Huilyu Ecological",
           "residence_zh_raw": [
             "中国-云南-玉溪"
           ],
@@ -1650,8 +1962,11 @@
         {
           "rank": 965,
           "name_zh": "何祖训",
+          "name_en": "He Zuxun",
           "wealth_cny_100m": 80,
+          "wealth_usd_million": 1190,
           "company_zh": "神农集团",
+          "company_en": "Shennong",
           "residence_zh_raw": [
             "中国-云南-昆明"
           ],
@@ -1662,8 +1977,11 @@
         {
           "rank": 1448,
           "name_zh": "郭振宇",
+          "name_en": "Guo Zhenyu",
           "wealth_cny_100m": 50,
+          "wealth_usd_million": 740,
           "company_zh": "贝泰妮",
+          "company_en": "Botanee",
           "residence_zh_raw": [
             "中国-云南-昆明"
           ],
@@ -1674,8 +1992,11 @@
         {
           "rank": 583,
           "name_zh": "雷菊芳、程若琼",
+          "name_en": "Lei Jufang、Cheng Ruoqiong",
           "wealth_cny_100m": 130,
+          "wealth_usd_million": 1930,
           "company_zh": "奇正藏药",
+          "company_en": "Qizheng Pharmaceutical",
           "residence_zh_raw": [
             "中国-西藏-林芝",
             "中国-西藏-林芝"
@@ -1687,8 +2008,11 @@
         {
           "rank": 264,
           "name_zh": "李春安",
+          "name_en": "Li Chunan",
           "wealth_cny_100m": 260,
+          "wealth_usd_million": 3870,
           "company_zh": "隆基",
+          "company_en": "Longi",
           "residence_zh_raw": [
             "中国-陕西-西安"
           ],
@@ -1699,8 +2023,11 @@
         {
           "rank": 289,
           "name_zh": "李振国、李喜燕",
+          "name_en": "Li Zhenguo、Li Xiyan",
           "wealth_cny_100m": 240,
+          "wealth_usd_million": 3570,
           "company_zh": "隆基",
+          "company_en": "Longi",
           "residence_zh_raw": [
             "中国-陕西-西安",
             "中国-陕西-西安"
@@ -1712,8 +2039,11 @@
         {
           "rank": 299,
           "name_zh": "张欣刚",
+          "name_en": "Zhang Xingang",
           "wealth_cny_100m": 230,
+          "wealth_usd_million": 3420,
           "company_zh": "源杰科技",
+          "company_en": "Yuanjie",
           "residence_zh_raw": [
             "中国-陕西-西安"
           ],
@@ -1724,8 +2054,11 @@
         {
           "rank": 381,
           "name_zh": "严建亚、范代娣",
+          "name_en": "Yan Jianya、Fan Daidi",
           "wealth_cny_100m": 185,
+          "wealth_usd_million": 2750,
           "company_zh": "巨子生物",
+          "company_en": "Giant Biogene",
           "residence_zh_raw": [
             "中国-西安",
             "中国-陕西-西安"
@@ -1737,8 +2070,11 @@
         {
           "rank": 583,
           "name_zh": "寇晓康、高月静",
+          "name_en": "Kou Xiaokang、Gao Yuejing",
           "wealth_cny_100m": 130,
+          "wealth_usd_million": 1930,
           "company_zh": "蓝晓科技",
+          "company_en": "Sunresin",
           "residence_zh_raw": [
             "中国-陕西-西安",
             "中国-陕西-西安"
@@ -1750,8 +2086,11 @@
         {
           "rank": 463,
           "name_zh": "李明、杜楠",
+          "name_en": "Li Ming、Dunan",
           "wealth_cny_100m": 160,
+          "wealth_usd_million": 2380,
           "company_zh": "亚特",
+          "company_en": "Yate",
           "residence_zh_raw": [
             "中国-甘肃-陇南",
             "中国-甘肃-陇南"
@@ -1763,8 +2102,11 @@
         {
           "rank": 674,
           "name_zh": "赵满堂",
+          "name_en": "Zhao Mantang",
           "wealth_cny_100m": 115,
+          "wealth_usd_million": 1710,
           "company_zh": "盛达",
+          "company_en": "Shengda",
           "residence_zh_raw": [
             "中国-甘肃-天水"
           ],
@@ -1775,8 +2117,11 @@
         {
           "rank": 1264,
           "name_zh": "张国芳",
+          "name_en": "Zhang Guofang",
           "wealth_cny_100m": 60,
+          "wealth_usd_million": 890,
           "company_zh": "国芳",
+          "company_en": "Guofang",
           "residence_zh_raw": [
             "中国-甘肃-兰州"
           ],
@@ -1787,8 +2132,11 @@
         {
           "rank": 21,
           "name_zh": "党彦宝",
+          "name_en": "Dang Yanbao",
           "wealth_cny_100m": 1500,
+          "wealth_usd_million": 22300,
           "company_zh": "宝丰",
+          "company_en": "Baofeng Energy",
           "residence_zh_raw": [
             "中国-宁夏-吴忠"
           ],
@@ -1799,8 +2147,11 @@
         {
           "rank": 445,
           "name_zh": "顾伟",
+          "name_en": "Gu Wei",
           "wealth_cny_100m": 165,
+          "wealth_usd_million": 2460,
           "company_zh": "兆驰股份",
+          "company_en": "Mtc",
           "residence_zh_raw": [
             "中国-新疆-乌鲁木齐"
           ],
@@ -1811,8 +2162,11 @@
         {
           "rank": 696,
           "name_zh": "孙广信",
+          "name_en": "Sun Guangxin",
           "wealth_cny_100m": 110,
+          "wealth_usd_million": 1640,
           "company_zh": "广汇",
+          "company_en": "Guanghui",
           "residence_zh_raw": [
             "中国-新疆-乌鲁木齐"
           ],
@@ -1823,8 +2177,11 @@
         {
           "rank": 735,
           "name_zh": "张新",
+          "name_en": "Zhang Xin",
           "wealth_cny_100m": 105,
+          "wealth_usd_million": 1560,
           "company_zh": "特变电工",
+          "company_en": "TBEA",
           "residence_zh_raw": [
             "中国-新疆-昌吉"
           ],
@@ -1835,8 +2192,11 @@
         {
           "rank": 1448,
           "name_zh": "米恩华",
+          "name_en": "Mi Enhua",
           "wealth_cny_100m": 50,
+          "wealth_usd_million": 740,
           "company_zh": "华凌工贸",
+          "company_en": "Hualing",
           "residence_zh_raw": [
             "中国-新疆-乌鲁木齐"
           ],
@@ -1847,8 +2207,11 @@
         {
           "rank": 29,
           "name_zh": "张虔生",
+          "name_en": "Jason Chang",
           "wealth_cny_100m": 1350,
+          "wealth_usd_million": 20100,
           "company_zh": "日月光",
+          "company_en": "ASE",
           "residence_zh_raw": [
             "中国-台湾-高雄"
           ],
@@ -1859,8 +2222,11 @@
         {
           "rank": 29,
           "name_zh": "林聪吉",
+          "name_en": "Lin Tsung-Chi",
           "wealth_cny_100m": 1350,
+          "wealth_usd_million": 20100,
           "company_zh": "川湖科技",
+          "company_en": "King Slide",
           "residence_zh_raw": [
             "台湾高雄"
           ],
@@ -1871,8 +2237,11 @@
         {
           "rank": 36,
           "name_zh": "郭台铭",
+          "name_en": "Terry Guo Tai-Ming",
           "wealth_cny_100m": 1230,
+          "wealth_usd_million": 18300,
           "company_zh": "鸿海",
+          "company_en": "Hon Hai",
           "residence_zh_raw": [
             "中国-台湾-台北"
           ],
@@ -1883,8 +2252,11 @@
         {
           "rank": 52,
           "name_zh": "郑崇华",
+          "name_en": "Bruce Cheng Chung-Hua",
           "wealth_cny_100m": 905,
+          "wealth_usd_million": 13500,
           "company_zh": "台达电子",
+          "company_en": "Delta",
           "residence_zh_raw": [
             "中国-台湾-台北"
           ],
@@ -1895,8 +2267,11 @@
         {
           "rank": 55,
           "name_zh": "林百里",
+          "name_en": "Barry Lin Bai-Li",
           "wealth_cny_100m": 895,
+          "wealth_usd_million": 13300,
           "company_zh": "广达电脑",
+          "company_en": "Quanta Computer",
           "residence_zh_raw": [
             "中国-台湾-桃园"
           ],
@@ -1907,8 +2282,11 @@
         {
           "rank": 9,
           "name_zh": "李嘉诚、李泽钜",
+          "name_en": "Li Ka-shing、Victor Li Tzar Kuoi",
           "wealth_cny_100m": 2530,
+          "wealth_usd_million": 37600,
           "company_zh": "长江实业",
+          "company_en": "Cheung Kong",
           "residence_zh_raw": [
             "中国-香港",
             "中国-香港"
@@ -1920,8 +2298,11 @@
         {
           "rank": 18,
           "name_zh": "郑家纯",
+          "name_en": "Henry Cheng Kar-shun",
           "wealth_cny_100m": 1650,
+          "wealth_usd_million": 24600,
           "company_zh": "周大福",
+          "company_en": "Chow Tai Fook",
           "residence_zh_raw": [
             "中国-香港"
           ],
@@ -1932,8 +2313,11 @@
         {
           "rank": 24,
           "name_zh": "李蔡美灵",
+          "name_en": "Lee Choi Mei Ling",
           "wealth_cny_100m": 1480,
+          "wealth_usd_million": 22000,
           "company_zh": "李锦记",
+          "company_en": "Lee Kun Kee",
           "residence_zh_raw": [
             "中国-香港"
           ],
@@ -1944,8 +2328,11 @@
         {
           "rank": 41,
           "name_zh": "吴光正",
+          "name_en": "Peter Woo Kwong-ching",
           "wealth_cny_100m": 1070,
+          "wealth_usd_million": 15900,
           "company_zh": "会德丰",
+          "company_en": "Wheelock",
           "residence_zh_raw": [
             "中国-香港"
           ],
@@ -1956,14 +2343,3723 @@
         {
           "rank": 44,
           "name_zh": "王卫",
+          "name_en": "Wang Wei",
           "wealth_cny_100m": 980,
+          "wealth_usd_million": 14600,
           "company_zh": "顺丰",
+          "company_en": "SF",
           "residence_zh_raw": [
             "中国-香港"
           ],
           "province": "香港",
           "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich&num=ODQWWABC",
           "retrieved": "2026-12-02"
+        }
+      ]
+    },
+    "hurun_global_2026_by_country": {
+      "title": "胡润全球富豪榜 2026：按居住地归国的各国前 5 名（中国大陆除外）",
+      "note": "居住地取胡润人物资料的中文字段，按开头的国名或地区名归国；港澳台单列；家族上榜的，任何一位成员住在哪国就算哪国；第 5 名有并列的一起收。",
+      "source_url": "https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global&num=ND88BFWM",
+      "retrieved": "2026-12-02",
+      "entries": [
+        {
+          "rank": 1,
+          "name_zh": "埃隆·马斯克",
+          "name_en": "Elon Musk",
+          "wealth_cny_100m": 55400,
+          "wealth_usd_billion": 792,
+          "company_zh": "SpaceX",
+          "company_en": "SpaceX",
+          "residence_zh_raw": [
+            "美国-加利福尼亚-洛杉矶"
+          ],
+          "iso3": "USA"
+        },
+        {
+          "rank": 2,
+          "name_zh": "杰夫·贝佐斯",
+          "name_en": "Jeff Bezos",
+          "wealth_cny_100m": 21000,
+          "wealth_usd_billion": 300,
+          "company_zh": "亚马逊",
+          "company_en": "Amazon",
+          "residence_zh_raw": [
+            "美国-华盛顿州-西雅图"
+          ],
+          "iso3": "USA"
+        },
+        {
+          "rank": 3,
+          "name_zh": "拉里·佩奇",
+          "name_en": "Larry Page",
+          "wealth_cny_100m": 19000,
+          "wealth_usd_billion": 271,
+          "company_zh": "Alphabet",
+          "company_en": "Alphabet",
+          "residence_zh_raw": [
+            "美国-加利福尼亚州-帕洛阿尔托"
+          ],
+          "iso3": "USA"
+        },
+        {
+          "rank": 4,
+          "name_zh": "拉里·埃里森",
+          "name_en": "Larry Ellison",
+          "wealth_cny_100m": 18700,
+          "wealth_usd_billion": 267,
+          "company_zh": "甲骨文",
+          "company_en": "Oracle",
+          "residence_zh_raw": [
+            "美国-加利福尼亚-伍德赛德"
+          ],
+          "iso3": "USA"
+        },
+        {
+          "rank": 5,
+          "name_zh": "谢尔盖·布林",
+          "name_en": "Sergey Brin",
+          "wealth_cny_100m": 17300,
+          "wealth_usd_billion": 247,
+          "company_zh": "Alphabet",
+          "company_en": "Alphabet",
+          "residence_zh_raw": [
+            "美国-加利福尼亚-洛斯阿尔托斯"
+          ],
+          "iso3": "USA"
+        },
+        {
+          "rank": 7,
+          "name_zh": "伯纳德·阿诺特",
+          "name_en": "Bernard Arnault",
+          "wealth_cny_100m": 12500,
+          "wealth_usd_billion": 178,
+          "company_zh": "酩悦·轩尼诗-路易·威登",
+          "company_en": "LVMH",
+          "residence_zh_raw": [
+            "法国-巴黎省-巴黎"
+          ],
+          "iso3": "FRA"
+        },
+        {
+          "rank": 20,
+          "name_zh": "弗朗索瓦丝·贝当古·梅耶尔",
+          "name_en": "Francoise Bettencourt Meyers",
+          "wealth_cny_100m": 6350,
+          "wealth_usd_billion": 91,
+          "company_zh": "欧莱雅",
+          "company_en": "L'Oreal",
+          "residence_zh_raw": [
+            "法国-巴黎"
+          ],
+          "iso3": "FRA"
+        },
+        {
+          "rank": 64,
+          "name_zh": "阿兰·维德摩尔",
+          "name_en": "Alain Wertheimer",
+          "wealth_cny_100m": 2250,
+          "wealth_usd_billion": 32,
+          "company_zh": "香奈儿",
+          "company_en": "Chanel",
+          "residence_zh_raw": [
+            "法国-巴黎"
+          ],
+          "iso3": "FRA"
+        },
+        {
+          "rank": 73,
+          "name_zh": "弗朗索瓦·皮诺家族",
+          "name_en": "Francois Pinault & family",
+          "wealth_cny_100m": 2100,
+          "wealth_usd_billion": 30,
+          "company_zh": "开云集团",
+          "company_en": "Kering",
+          "residence_zh_raw": [
+            "法国-巴黎"
+          ],
+          "iso3": "FRA"
+        },
+        {
+          "rank": 81,
+          "name_zh": "Emmanuel Besnier",
+          "name_en": "Emmanuel Besnier",
+          "wealth_cny_100m": 1950,
+          "wealth_usd_billion": 28,
+          "company_zh": "Lactalis",
+          "company_en": "Lactalis",
+          "residence_zh_raw": [
+            "法国-拉瓦尔"
+          ],
+          "iso3": "FRA"
+        },
+        {
+          "rank": 11,
+          "name_zh": "阿曼西奥·奥特加",
+          "name_en": "Amancio Ortega",
+          "wealth_cny_100m": 10400,
+          "wealth_usd_billion": 149,
+          "company_zh": "蒂则诺",
+          "company_en": "Inditex",
+          "residence_zh_raw": [
+            "西班牙-拉科鲁尼亚"
+          ],
+          "iso3": "ESP"
+        },
+        {
+          "rank": 232,
+          "name_zh": "Sandra Ortega Mera",
+          "name_en": "Sandra Ortega Mera",
+          "wealth_cny_100m": 910,
+          "wealth_usd_billion": 13,
+          "company_zh": "Inditex",
+          "company_en": "Inditex",
+          "residence_zh_raw": [
+            "西班牙-拉科鲁纳"
+          ],
+          "iso3": "ESP"
+        },
+        {
+          "rank": 347,
+          "name_zh": "Rafael del Pino Calvo-Sotelo",
+          "name_en": "Rafael Del Pino Calvo-Sotelo",
+          "wealth_cny_100m": 700,
+          "wealth_usd_billion": 10,
+          "company_zh": "Ferrovial",
+          "company_en": "Ferrovial",
+          "residence_zh_raw": [
+            "西班牙-马德里"
+          ],
+          "iso3": "ESP"
+        },
+        {
+          "rank": 347,
+          "name_zh": "Juan Roig & Hortensia Herrero",
+          "name_en": "Juan Roig & Hortensia Herrero",
+          "wealth_cny_100m": 700,
+          "wealth_usd_billion": 10,
+          "company_zh": "Mercadona",
+          "company_en": "Mercadona",
+          "residence_zh_raw": [
+            "西班牙-瓦伦西亚",
+            "西班牙-西班牙-瓦伦西亚"
+          ],
+          "iso3": "ESP"
+        },
+        {
+          "rank": 912,
+          "name_zh": "Miguel Fluxa Rossello",
+          "name_en": "Miguel Fluxa Rossello",
+          "wealth_cny_100m": 345,
+          "wealth_usd_billion": 5,
+          "company_zh": "GrupoIberostar",
+          "company_en": "Grupo Iberostar",
+          "residence_zh_raw": [
+            "西班牙-埃斯波莱斯"
+          ],
+          "iso3": "ESP"
+        },
+        {
+          "rank": 17,
+          "name_zh": "穆克什·安巴尼家族",
+          "name_en": "Mukesh Ambani & family",
+          "wealth_cny_100m": 7650,
+          "wealth_usd_billion": 109,
+          "company_zh": "RelianceIndustries",
+          "company_en": "Reliance Industries",
+          "residence_zh_raw": [
+            "印度-马哈拉施特拉邦-孟买"
+          ],
+          "iso3": "IND"
+        },
+        {
+          "rank": 23,
+          "name_zh": "高塔姆·阿达尼家族",
+          "name_en": "Gautam Adani & family",
+          "wealth_cny_100m": 5800,
+          "wealth_usd_billion": 83,
+          "company_zh": "Adani",
+          "company_en": "Adani",
+          "residence_zh_raw": [
+            "印度-古吉拉特-艾哈迈达巴德"
+          ],
+          "iso3": "IND"
+        },
+        {
+          "rank": 52,
+          "name_zh": "罗什尼·纳达尔家族",
+          "name_en": "Roshni Nadar Malhotra & family",
+          "wealth_cny_100m": 2500,
+          "wealth_usd_billion": 36,
+          "company_zh": "HCLTechnologies",
+          "company_en": "HCL Technologies",
+          "residence_zh_raw": [
+            "印度-新德里"
+          ],
+          "iso3": "IND"
+        },
+        {
+          "rank": 58,
+          "name_zh": "Cyrus S Poonawalla & family",
+          "name_en": "Cyrus S Poonawalla & family",
+          "wealth_cny_100m": 2300,
+          "wealth_usd_billion": 33,
+          "company_zh": "SerumInstituteofIndia",
+          "company_en": "Serum Institute of India",
+          "residence_zh_raw": [
+            "印度-普纳"
+          ],
+          "iso3": "IND"
+        },
+        {
+          "rank": 81,
+          "name_zh": "Kumar Mangalam Birla & family",
+          "name_en": "Kumar Mangalam Birla & family",
+          "wealth_cny_100m": 1950,
+          "wealth_usd_billion": 28,
+          "company_zh": "AdityaBirla",
+          "company_en": "Aditya Birla",
+          "residence_zh_raw": [
+            "印度-马哈拉施特拉邦-孟买"
+          ],
+          "iso3": "IND"
+        },
+        {
+          "rank": 18,
+          "name_zh": "卡洛斯·斯利姆·埃卢家族",
+          "name_en": "Carlos Slim Helu & family",
+          "wealth_cny_100m": 7050,
+          "wealth_usd_billion": 101,
+          "company_zh": "墨西哥美洲电信公司",
+          "company_en": "America Movil",
+          "residence_zh_raw": [
+            "墨西哥-墨西哥市-墨西哥州"
+          ],
+          "iso3": "MEX"
+        },
+        {
+          "rank": 29,
+          "name_zh": "格尔曼·拉利阿·莫塔·维拉斯科家族",
+          "name_en": "German Larrea Mota Velasco & family",
+          "wealth_cny_100m": 4050,
+          "wealth_usd_billion": 58,
+          "company_zh": "GrupoMexico",
+          "company_en": "Grupo Mexico",
+          "residence_zh_raw": [
+            "墨西哥-墨西哥-墨西哥城"
+          ],
+          "iso3": "MEX"
+        },
+        {
+          "rank": 87,
+          "name_zh": "Alejandro Bailleres gual",
+          "name_en": "Alejandro Bailleres Gual",
+          "wealth_cny_100m": 1900,
+          "wealth_usd_billion": 27,
+          "company_zh": "GrupoNacionalProvincial(GrupoBal)",
+          "company_en": "Grupo Nacional Provincial (Grupo Bal)",
+          "residence_zh_raw": [
+            "墨西哥-墨西哥城"
+          ],
+          "iso3": "MEX"
+        },
+        {
+          "rank": 257,
+          "name_zh": "Daniel Servitje Montull & family",
+          "name_en": "Daniel Servitje Montull & family",
+          "wealth_cny_100m": 840,
+          "wealth_usd_billion": 12,
+          "company_zh": "GrupoBimbo",
+          "company_en": "Grupo Bimbo",
+          "residence_zh_raw": [
+            "墨西哥-墨西哥城"
+          ],
+          "iso3": "MEX"
+        },
+        {
+          "rank": 406,
+          "name_zh": "Maria Asuncion Aramburuzabala",
+          "name_en": "Maria Asuncion Aramburuzabala",
+          "wealth_cny_100m": 650,
+          "wealth_usd_billion": 9,
+          "company_zh": "Anheuser-BuschInBev",
+          "company_en": "Anheuser-Busch InBev",
+          "residence_zh_raw": [
+            "墨西哥-墨西哥城"
+          ],
+          "iso3": "MEX"
+        },
+        {
+          "rank": 25,
+          "name_zh": "张一鸣",
+          "name_en": "Zhang Yiming",
+          "wealth_cny_100m": 5500,
+          "wealth_usd_billion": 79,
+          "company_zh": "字节跳动",
+          "company_en": "ByteDance",
+          "residence_zh_raw": [
+            "新加坡"
+          ],
+          "iso3": "SGP"
+        },
+        {
+          "rank": 58,
+          "name_zh": "爱德华多·萨维林",
+          "name_en": "Eduardo Saverin",
+          "wealth_cny_100m": 2300,
+          "wealth_usd_billion": 33,
+          "company_zh": "脸书",
+          "company_en": "Meta Platforms",
+          "residence_zh_raw": [
+            "新加坡"
+          ],
+          "iso3": "SGP"
+        },
+        {
+          "rank": 257,
+          "name_zh": "李西廷",
+          "name_en": "Li Xiting",
+          "wealth_cny_100m": 840,
+          "wealth_usd_billion": 12,
+          "company_zh": "迈瑞",
+          "company_en": "Mindray",
+          "residence_zh_raw": [
+            "新加坡"
+          ],
+          "iso3": "SGP"
+        },
+        {
+          "rank": 393,
+          "name_zh": "Chuang Yong Eng",
+          "name_en": "Chuang Yong Eng",
+          "wealth_cny_100m": 670,
+          "wealth_usd_billion": 10,
+          "company_zh": "UnitedOverseasBank",
+          "company_en": "United Overseas Bank",
+          "residence_zh_raw": [
+            "新加坡"
+          ],
+          "iso3": "SGP"
+        },
+        {
+          "rank": 425,
+          "name_zh": "张勇、舒萍夫妇",
+          "name_en": "Zhang Yong & Shu Ping",
+          "wealth_cny_100m": 635,
+          "wealth_usd_billion": 9,
+          "company_zh": "海底捞",
+          "company_en": "Haidilao",
+          "residence_zh_raw": [
+            "中国-浙江-杭州",
+            "新加坡"
+          ],
+          "iso3": "SGP"
+        },
+        {
+          "rank": 34,
+          "name_zh": "柳井正",
+          "name_en": "Tadashi Yanai",
+          "wealth_cny_100m": 3650,
+          "wealth_usd_billion": 52,
+          "company_zh": "迅销",
+          "company_en": "Fast Retailing",
+          "residence_zh_raw": [
+            "日本-东京"
+          ],
+          "iso3": "JPN"
+        },
+        {
+          "rank": 36,
+          "name_zh": "孙正义",
+          "name_en": "Masayoshi Son",
+          "wealth_cny_100m": 3500,
+          "wealth_usd_billion": 50,
+          "company_zh": "软银",
+          "company_en": "SoftBank",
+          "residence_zh_raw": [
+            "日本-东京"
+          ],
+          "iso3": "JPN"
+        },
+        {
+          "rank": 152,
+          "name_zh": "滝崎武光家族",
+          "name_en": "Takemitsu Takizaki & family",
+          "wealth_cny_100m": 1250,
+          "wealth_usd_billion": 18,
+          "company_zh": "基恩士",
+          "company_en": "Keyence",
+          "residence_zh_raw": [
+            "日本-关西-大阪"
+          ],
+          "iso3": "JPN"
+        },
+        {
+          "rank": 742,
+          "name_zh": "Kagemasa Kozuki",
+          "name_en": "Kagemasa Kozuki",
+          "wealth_cny_100m": 420,
+          "wealth_usd_billion": 6,
+          "company_zh": "Konami",
+          "company_en": "Konami",
+          "residence_zh_raw": [
+            "日本-东京"
+          ],
+          "iso3": "JPN"
+        },
+        {
+          "rank": 798,
+          "name_zh": "Hiroshi Mikitani",
+          "name_en": "Hiroshi Mikitani",
+          "wealth_cny_100m": 390,
+          "wealth_usd_billion": 6,
+          "company_zh": "Rakuten",
+          "company_en": "Rakuten",
+          "residence_zh_raw": [
+            "日本-东京"
+          ],
+          "iso3": "JPN"
+        },
+        {
+          "rank": 38,
+          "name_zh": "彭云鹏",
+          "name_en": "Prajogo Pangestu",
+          "wealth_cny_100m": 3450,
+          "wealth_usd_billion": 49,
+          "company_zh": "BaritoPacificGroup",
+          "company_en": "Barito Pacific Group",
+          "residence_zh_raw": [
+            "印度尼西亚-雅加达"
+          ],
+          "iso3": "IDN"
+        },
+        {
+          "rank": 110,
+          "name_zh": "Low Tuck Kwong",
+          "name_en": "Low Tuck Kwong",
+          "wealth_cny_100m": 1600,
+          "wealth_usd_billion": 23,
+          "company_zh": "BayanResources",
+          "company_en": "Bayan Resources",
+          "residence_zh_raw": [
+            "印度尼西亚-雅加达"
+          ],
+          "iso3": "IDN"
+        },
+        {
+          "rank": 132,
+          "name_zh": "黄惠忠",
+          "name_en": "R Budi Hartono",
+          "wealth_cny_100m": 1450,
+          "wealth_usd_billion": 21,
+          "company_zh": "中亚银行",
+          "company_en": "Bank Central Asia",
+          "residence_zh_raw": [
+            "印度尼西亚-古德什"
+          ],
+          "iso3": "IDN"
+        },
+        {
+          "rank": 136,
+          "name_zh": "黄惠祥",
+          "name_en": "Michael Hartono",
+          "wealth_cny_100m": 1400,
+          "wealth_usd_billion": 20,
+          "company_zh": "中亚银行",
+          "company_en": "Bank Central Asia",
+          "residence_zh_raw": [
+            "印度尼西亚-古德什"
+          ],
+          "iso3": "IDN"
+        },
+        {
+          "rank": 232,
+          "name_zh": "林逢生",
+          "name_en": "Anthoni Salim",
+          "wealth_cny_100m": 910,
+          "wealth_usd_billion": 13,
+          "company_zh": "第一太平",
+          "company_en": "Salim Group",
+          "residence_zh_raw": [
+            "印度尼西亚-凯迪里"
+          ],
+          "iso3": "IDN"
+        },
+        {
+          "rank": 39,
+          "name_zh": "伊里斯家族",
+          "name_en": "Iris Fontbona & family",
+          "wealth_cny_100m": 3350,
+          "wealth_usd_billion": 48,
+          "company_zh": "Antofagasta",
+          "company_en": "Antofagasta",
+          "residence_zh_raw": [
+            "智利-圣地亚哥"
+          ],
+          "iso3": "CHL"
+        },
+        {
+          "rank": 1123,
+          "name_zh": "Julio Ponce Lerou",
+          "name_en": "Julio Ponce Lerou",
+          "wealth_cny_100m": 285,
+          "wealth_usd_billion": 4,
+          "company_zh": "SQM",
+          "company_en": "SQM",
+          "residence_zh_raw": [
+            "智利-圣地亚哥"
+          ],
+          "iso3": "CHL"
+        },
+        {
+          "rank": 1340,
+          "name_zh": "Luis Enrique Yarur Rey",
+          "name_en": "Luis Enrique Yarur Rey",
+          "wealth_cny_100m": 245,
+          "wealth_usd_billion": 4,
+          "company_zh": "BancodeCréditoeInversiones",
+          "company_en": "Banco de Crédito e Inversiones",
+          "residence_zh_raw": [
+            "智利-圣地亚哥"
+          ],
+          "iso3": "CHL"
+        },
+        {
+          "rank": 1340,
+          "name_zh": "Jose Luis Del Rio Goudie & family",
+          "name_en": "Jose Luis Del Rio Goudie & family",
+          "wealth_cny_100m": 245,
+          "wealth_usd_billion": 4,
+          "company_zh": "SACIFalabella",
+          "company_en": "SACI Falabella",
+          "residence_zh_raw": [
+            "智利-圣地亚哥"
+          ],
+          "iso3": "CHL"
+        },
+        {
+          "rank": 1374,
+          "name_zh": "Cecilia Morel",
+          "name_en": "Cecilia Morel",
+          "wealth_cny_100m": 240,
+          "wealth_usd_billion": 3,
+          "company_zh": "LATAM",
+          "company_en": "LATAM",
+          "residence_zh_raw": [
+            "智利-圣地亚哥"
+          ],
+          "iso3": "CHL"
+        },
+        {
+          "rank": 40,
+          "name_zh": "乔瓦尼·费列罗",
+          "name_en": "Giovanni Ferrero",
+          "wealth_cny_100m": 3300,
+          "wealth_usd_billion": 47,
+          "company_zh": "费列罗集团",
+          "company_en": "Ferrero Rocher",
+          "residence_zh_raw": [
+            "比利时-布鲁塞尔"
+          ],
+          "iso3": "BEL"
+        },
+        {
+          "rank": 1464,
+          "name_zh": "Catheline Perier D'Ieteren",
+          "name_en": "Catheline Perier D'Ieteren",
+          "wealth_cny_100m": 225,
+          "wealth_usd_billion": 3,
+          "company_zh": "D'Ieteren",
+          "company_en": "D'Ieteren",
+          "residence_zh_raw": [
+            "比利时--"
+          ],
+          "iso3": "BEL"
+        },
+        {
+          "rank": 1952,
+          "name_zh": "Pierre van der Mersch",
+          "name_en": "Pierre van der Mersch",
+          "wealth_cny_100m": 170,
+          "wealth_usd_billion": 2,
+          "company_zh": "Brederode SA",
+          "company_en": "Brederode SA",
+          "residence_zh_raw": [
+            "比利时-Braine L'Alleud"
+          ],
+          "iso3": "BEL"
+        },
+        {
+          "rank": 3306,
+          "name_zh": "Luc Tack",
+          "name_en": "Luc Tack",
+          "wealth_cny_100m": 90,
+          "wealth_usd_billion": 1,
+          "company_zh": "TessenderloGroup",
+          "company_en": "Tessenderlo Group",
+          "residence_zh_raw": [
+            "比利时-Deinze"
+          ],
+          "iso3": "BEL"
+        },
+        {
+          "rank": 3475,
+          "name_zh": "Peter Kamprad",
+          "name_en": "Peter Kamprad",
+          "wealth_cny_100m": 85,
+          "wealth_usd_billion": 1,
+          "company_zh": "Ikano",
+          "company_en": "Ikano",
+          "residence_zh_raw": [
+            "比利时-伦敦"
+          ],
+          "iso3": "BEL"
+        },
+        {
+          "rank": 41,
+          "name_zh": "谢国民家族",
+          "name_en": "Dhanin Chearavanont & family",
+          "wealth_cny_100m": 3150,
+          "wealth_usd_billion": 45,
+          "company_zh": "平安保险",
+          "company_en": "CP Group",
+          "residence_zh_raw": [
+            "泰国-曼谷"
+          ],
+          "iso3": "THA"
+        },
+        {
+          "rank": 209,
+          "name_zh": "Sarath Ratanavadi",
+          "name_en": "Sarath Ratanavadi",
+          "wealth_cny_100m": 980,
+          "wealth_usd_billion": 14,
+          "company_zh": "GulfEnergyDevelopment",
+          "company_en": "Gulf Energy Development",
+          "residence_zh_raw": [
+            "泰国-曼谷"
+          ],
+          "iso3": "THA"
+        },
+        {
+          "rank": 257,
+          "name_zh": "苏旭明",
+          "name_en": "Charoen Sirivadhanabhakdi",
+          "wealth_cny_100m": 840,
+          "wealth_usd_billion": 12,
+          "company_zh": "泰国酿酒",
+          "company_en": "Thai Beverage",
+          "residence_zh_raw": [
+            "泰国-曼谷"
+          ],
+          "iso3": "THA"
+        },
+        {
+          "rank": 687,
+          "name_zh": "谢中民",
+          "name_en": "Sumet Jiaravanon",
+          "wealth_cny_100m": 455,
+          "wealth_usd_billion": 7,
+          "company_zh": "正大集团",
+          "company_en": "CP Group",
+          "residence_zh_raw": [
+            "泰国-曼谷"
+          ],
+          "iso3": "THA"
+        },
+        {
+          "rank": 751,
+          "name_zh": "Jaran Chiaravanont",
+          "name_en": "Jaran Chiaravanont",
+          "wealth_cny_100m": 415,
+          "wealth_usd_billion": 6,
+          "company_zh": "正大集团",
+          "company_en": "CP Group",
+          "residence_zh_raw": [
+            "泰国-曼谷"
+          ],
+          "iso3": "THA"
+        },
+        {
+          "rank": 44,
+          "name_zh": "迪特尔·施瓦茨",
+          "name_en": "Dieter Schwarz",
+          "wealth_cny_100m": 3000,
+          "wealth_usd_billion": 43,
+          "company_zh": "施瓦茨集团",
+          "company_en": "Schwarz",
+          "residence_zh_raw": [
+            "德国-内卡苏尔姆"
+          ],
+          "iso3": "DEU"
+        },
+        {
+          "rank": 81,
+          "name_zh": "雷诺德·福士家族",
+          "name_en": "Reinhold Wuerth & family",
+          "wealth_cny_100m": 1950,
+          "wealth_usd_billion": 28,
+          "company_zh": "保沃思",
+          "company_en": "Wurth",
+          "residence_zh_raw": [
+            "德国-金泽尔索"
+          ],
+          "iso3": "DEU"
+        },
+        {
+          "rank": 110,
+          "name_zh": "苏珊娜·克拉腾",
+          "name_en": "Susanne Klatten",
+          "wealth_cny_100m": 1600,
+          "wealth_usd_billion": 23,
+          "company_zh": "宝马",
+          "company_en": "BMW",
+          "residence_zh_raw": [
+            "德国-巴德洪堡"
+          ],
+          "iso3": "DEU"
+        },
+        {
+          "rank": 110,
+          "name_zh": "斯特凡·科万特",
+          "name_en": "Stefan Quandt",
+          "wealth_cny_100m": 1600,
+          "wealth_usd_billion": 23,
+          "company_zh": "宝马",
+          "company_en": "BMW",
+          "residence_zh_raw": [
+            "德国-法兰克福"
+          ],
+          "iso3": "DEU"
+        },
+        {
+          "rank": 122,
+          "name_zh": "Martin Viessmann",
+          "name_en": "Martin Viessmann",
+          "wealth_cny_100m": 1550,
+          "wealth_usd_billion": 22,
+          "company_zh": "ViessmannWerke",
+          "company_en": "Viessmann Werke",
+          "residence_zh_raw": [
+            "德国-阿伦多夫"
+          ],
+          "iso3": "DEU"
+        },
+        {
+          "rank": 122,
+          "name_zh": "卡尔.阿尔巴切特家族",
+          "name_en": "Karl Albrecht Jr & family",
+          "wealth_cny_100m": 1550,
+          "wealth_usd_billion": 22,
+          "company_zh": "奥乐齐",
+          "company_en": "Aldi Sued",
+          "residence_zh_raw": [
+            "德国-北莱茵-威斯特法伦州默尔海姆"
+          ],
+          "iso3": "DEU"
+        },
+        {
+          "rank": 122,
+          "name_zh": "贝亚特·海斯特",
+          "name_en": "Beate Heister",
+          "wealth_cny_100m": 1550,
+          "wealth_usd_billion": 22,
+          "company_zh": "奥乐齐",
+          "company_en": "Aldi Sued",
+          "residence_zh_raw": [
+            "德国-慕尼黑"
+          ],
+          "iso3": "DEU"
+        },
+        {
+          "rank": 47,
+          "name_zh": "Gianluigi Aponte & Family",
+          "name_en": "Gianluigi Aponte & Family",
+          "wealth_cny_100m": 2870,
+          "wealth_usd_billion": 41,
+          "company_zh": "MediterraneanShipping",
+          "company_en": "Mediterranean Shipping",
+          "residence_zh_raw": [
+            "瑞士-日内瓦"
+          ],
+          "iso3": "CHE"
+        },
+        {
+          "rank": 55,
+          "name_zh": "克劳斯-迈克尔·库恩",
+          "name_en": "Klaus-Michael Kuehne",
+          "wealth_cny_100m": 2400,
+          "wealth_usd_billion": 34,
+          "company_zh": "德迅",
+          "company_en": "Kuehne & Nagel",
+          "residence_zh_raw": [
+            "瑞士-辛德尔雷基"
+          ],
+          "iso3": "CHE"
+        },
+        {
+          "rank": 64,
+          "name_zh": "Andrea Pignatarro",
+          "name_en": "Andrea Pignataro",
+          "wealth_cny_100m": 2250,
+          "wealth_usd_billion": 32,
+          "company_zh": "ION Group",
+          "company_en": "ION Group",
+          "residence_zh_raw": [
+            "瑞士-圣莫里茨"
+          ],
+          "iso3": "CHE"
+        },
+        {
+          "rank": 122,
+          "name_zh": "阿利舍尔·乌斯马诺夫",
+          "name_en": "Alisher Usmanov",
+          "wealth_cny_100m": 1550,
+          "wealth_usd_billion": 22,
+          "company_zh": "Megafon",
+          "company_en": "Megafon",
+          "residence_zh_raw": [
+            "瑞士-莫斯科"
+          ],
+          "iso3": "CHE"
+        },
+        {
+          "rank": 122,
+          "name_zh": "豪尔赫·保罗·雷曼",
+          "name_en": "Jorge Paulo Lemann",
+          "wealth_cny_100m": 1550,
+          "wealth_usd_billion": 22,
+          "company_zh": "3GCapital",
+          "company_en": "3G Capital",
+          "residence_zh_raw": [
+            "瑞士-圣保罗"
+          ],
+          "iso3": "CHE"
+        },
+        {
+          "rank": 54,
+          "name_zh": "李嘉诚、李泽钜父子",
+          "name_en": "Li Ka-shing & Victor Li Tzar Kuoi",
+          "wealth_cny_100m": 2450,
+          "wealth_usd_billion": 35,
+          "company_zh": "长江实业",
+          "company_en": "Cheung Kong",
+          "residence_zh_raw": [
+            "中国-香港",
+            "中国-香港"
+          ],
+          "iso3": "HKG"
+        },
+        {
+          "rank": 101,
+          "name_zh": "郑家纯家族",
+          "name_en": "Henry Cheng Kar-shun & family",
+          "wealth_cny_100m": 1700,
+          "wealth_usd_billion": 24,
+          "company_zh": "周大福",
+          "company_en": "Chow Tai Fook",
+          "residence_zh_raw": [
+            "中国-香港"
+          ],
+          "iso3": "HKG"
+        },
+        {
+          "rank": 132,
+          "name_zh": "李蔡美灵家族",
+          "name_en": "Lee Choi Mei Ling & family",
+          "wealth_cny_100m": 1450,
+          "wealth_usd_billion": 21,
+          "company_zh": "李锦记",
+          "company_en": "Lee Kun Kee",
+          "residence_zh_raw": [
+            "中国-香港"
+          ],
+          "iso3": "HKG"
+        },
+        {
+          "rank": 162,
+          "name_zh": "王卫",
+          "name_en": "Wang Wei",
+          "wealth_cny_100m": 1200,
+          "wealth_usd_billion": 17,
+          "company_zh": "顺丰",
+          "company_en": "SF",
+          "residence_zh_raw": [
+            "中国-香港"
+          ],
+          "iso3": "HKG"
+        },
+        {
+          "rank": 175,
+          "name_zh": "吴光正家族",
+          "name_en": "Peter Woo Kwong-ching & family",
+          "wealth_cny_100m": 1100,
+          "wealth_usd_billion": 16,
+          "company_zh": "会德丰",
+          "company_en": "Wheelock",
+          "residence_zh_raw": [
+            "中国-香港"
+          ],
+          "iso3": "HKG"
+        },
+        {
+          "rank": 64,
+          "name_zh": "潘日旺",
+          "name_en": "Pham Nhat Vuong",
+          "wealth_cny_100m": 2250,
+          "wealth_usd_billion": 32,
+          "company_zh": "Vingroup",
+          "company_en": "Vingroup",
+          "residence_zh_raw": [
+            "越南-河内"
+          ],
+          "iso3": "VNM"
+        },
+        {
+          "rank": 871,
+          "name_zh": "Nguyen Thi Phuong Thao",
+          "name_en": "Nguyen Thi Phuong Thao",
+          "wealth_cny_100m": 355,
+          "wealth_usd_billion": 5,
+          "company_zh": "VietJet",
+          "company_en": "VietJet",
+          "residence_zh_raw": [
+            "越南胡志明市"
+          ],
+          "iso3": "VNM"
+        },
+        {
+          "rank": 1862,
+          "name_zh": "Tran Dinh Long",
+          "name_en": "Tran Dinh Long",
+          "wealth_cny_100m": 175,
+          "wealth_usd_billion": 3,
+          "company_zh": "HoaPhatGroup",
+          "company_en": "Hoa Phat Group",
+          "residence_zh_raw": [
+            "越南-河内"
+          ],
+          "iso3": "VNM"
+        },
+        {
+          "rank": 2044,
+          "name_zh": "Ho Hung Anh",
+          "name_en": "Ho Hung Anh",
+          "wealth_cny_100m": 160,
+          "wealth_usd_billion": 2,
+          "company_zh": "Techcombank",
+          "company_en": "Techcombank",
+          "residence_zh_raw": [
+            "越南-河内"
+          ],
+          "iso3": "VNM"
+        },
+        {
+          "rank": 3138,
+          "name_zh": "Tran Ba Duong",
+          "name_en": "Tran Ba Duong",
+          "wealth_cny_100m": 100,
+          "wealth_usd_billion": 1,
+          "company_zh": "TruongHaiAuto",
+          "company_en": "Truong Hai Auto",
+          "residence_zh_raw": [
+            "越南-胡志明"
+          ],
+          "iso3": "VNM"
+        },
+        {
+          "rank": 64,
+          "name_zh": "Eyal Ofer",
+          "name_en": "Eyal Ofer",
+          "wealth_cny_100m": 2250,
+          "wealth_usd_billion": 32,
+          "company_zh": "OferGlobal",
+          "company_en": "Ofer Global",
+          "residence_zh_raw": [
+            "摩纳哥-蒙特卡洛"
+          ],
+          "iso3": "MCO"
+        },
+        {
+          "rank": 347,
+          "name_zh": "Eric Wittouck",
+          "name_en": "Eric Wittouck",
+          "wealth_cny_100m": 700,
+          "wealth_usd_billion": 10,
+          "company_zh": "Artel",
+          "company_en": "Artel",
+          "residence_zh_raw": [
+            "摩纳哥-摩纳哥城"
+          ],
+          "iso3": "MCO"
+        },
+        {
+          "rank": 378,
+          "name_zh": "Shapoor Pallonji Mistry",
+          "name_en": "Shapoor Pallonji Mistry",
+          "wealth_cny_100m": 685,
+          "wealth_usd_billion": 10,
+          "company_zh": "SterlingInvestments",
+          "company_en": "Sterling Investments",
+          "residence_zh_raw": [
+            "摩纳哥-蒙特卡洛"
+          ],
+          "iso3": "MCO"
+        },
+        {
+          "rank": 418,
+          "name_zh": "Dmitry Rybolovlev",
+          "name_en": "Dmitry Rybolovlev",
+          "wealth_cny_100m": 645,
+          "wealth_usd_billion": 9,
+          "company_zh": "Uralkali",
+          "company_en": "Uralkali",
+          "residence_zh_raw": [
+            "摩纳哥-蒙特卡洛"
+          ],
+          "iso3": "MCO"
+        },
+        {
+          "rank": 798,
+          "name_zh": "斯特凡诺·佩斯纳",
+          "name_en": "Stefano Pessina",
+          "wealth_cny_100m": 390,
+          "wealth_usd_billion": 6,
+          "company_zh": "沃尔格林",
+          "company_en": "Walgreens",
+          "residence_zh_raw": [
+            "摩纳哥-蒙特卡洛"
+          ],
+          "iso3": "MCO"
+        },
+        {
+          "rank": 69,
+          "name_zh": "阿里科·丹格特",
+          "name_en": "Aliko Dangote",
+          "wealth_cny_100m": 2150,
+          "wealth_usd_billion": 31,
+          "company_zh": "丹格特水泥",
+          "company_en": "Dangote Cement",
+          "residence_zh_raw": [
+            "尼日利亚-拉戈斯"
+          ],
+          "iso3": "NGA"
+        },
+        {
+          "rank": 257,
+          "name_zh": "Abdulsamad Rabiu",
+          "name_en": "Abdulsamad Rabiu",
+          "wealth_cny_100m": 840,
+          "wealth_usd_billion": 12,
+          "company_zh": "BUA",
+          "company_en": "BUA",
+          "residence_zh_raw": [
+            "尼日利亚-拉戈斯"
+          ],
+          "iso3": "NGA"
+        },
+        {
+          "rank": 723,
+          "name_zh": "Mike Adenuga",
+          "name_en": "Mike Adenuga",
+          "wealth_cny_100m": 435,
+          "wealth_usd_billion": 6,
+          "company_zh": "Globacom",
+          "company_en": "Globacom",
+          "residence_zh_raw": [
+            "尼日利亚-拉戈斯"
+          ],
+          "iso3": "NGA"
+        },
+        {
+          "rank": 2134,
+          "name_zh": "Prateek Suri",
+          "name_en": "Prateek Suri",
+          "wealth_cny_100m": 155,
+          "wealth_usd_billion": 2,
+          "company_zh": "Maser Group",
+          "company_en": "Maser Group",
+          "residence_zh_raw": [
+            "尼日利亚-拉各斯"
+          ],
+          "iso3": "NGA"
+        },
+        {
+          "rank": 2559,
+          "name_zh": "Femi Otedola",
+          "name_en": "Femi Otedola",
+          "wealth_cny_100m": 125,
+          "wealth_usd_billion": 2,
+          "company_zh": "Geregu",
+          "company_en": "Geregu",
+          "residence_zh_raw": [
+            "尼日利亚-拉各斯"
+          ],
+          "iso3": "NGA"
+        },
+        {
+          "rank": 2559,
+          "name_zh": "Folorunsho Alakija",
+          "name_en": "Folorunsho Alakija",
+          "wealth_cny_100m": 125,
+          "wealth_usd_billion": 2,
+          "company_zh": "Famfa",
+          "company_en": "Famfa",
+          "residence_zh_raw": [
+            "尼日利亚-拉戈斯"
+          ],
+          "iso3": "NGA"
+        },
+        {
+          "rank": 69,
+          "name_zh": "Idan Ofer",
+          "name_en": "Idan Ofer",
+          "wealth_cny_100m": 2150,
+          "wealth_usd_billion": 31,
+          "company_zh": "EasternShippingCompany",
+          "company_en": "Eastern Shipping Company",
+          "residence_zh_raw": [
+            "以色列-特拉维夫"
+          ],
+          "iso3": "ISR"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Michael Federmann",
+          "name_en": "Michael Federmann",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "ElbitSystems",
+          "company_en": "Elbit Systems",
+          "residence_zh_raw": [
+            "以色列-特拉维夫"
+          ],
+          "iso3": "ISR"
+        },
+        {
+          "rank": 508,
+          "name_zh": "Shari Arison",
+          "name_en": "Shari Arison",
+          "wealth_cny_100m": 555,
+          "wealth_usd_billion": 8,
+          "company_zh": "CarnivalCorporation",
+          "company_en": "Carnival Corporation",
+          "residence_zh_raw": [
+            "以色列-特拉维夫"
+          ],
+          "iso3": "ISR"
+        },
+        {
+          "rank": 767,
+          "name_zh": "Gil Shwed",
+          "name_en": "Gil Shwed",
+          "wealth_cny_100m": 405,
+          "wealth_usd_billion": 6,
+          "company_zh": "CheckPoint",
+          "company_en": "Check Point",
+          "residence_zh_raw": [
+            "以色列-特拉维夫"
+          ],
+          "iso3": "ISR"
+        },
+        {
+          "rank": 845,
+          "name_zh": "Teddy Sagi",
+          "name_en": "Teddy Sagi",
+          "wealth_cny_100m": 370,
+          "wealth_usd_billion": 5,
+          "company_zh": "labtechLondon",
+          "company_en": "labtech London",
+          "residence_zh_raw": [
+            "以色列-特拉维夫"
+          ],
+          "iso3": "ISR"
+        },
+        {
+          "rank": 73,
+          "name_zh": "莱恩·布拉瓦特尼克",
+          "name_en": "Leonard Blavatnik",
+          "wealth_cny_100m": 2100,
+          "wealth_usd_billion": 30,
+          "company_zh": "华纳音乐",
+          "company_en": "Warner Music",
+          "residence_zh_raw": [
+            "英国-伦敦"
+          ],
+          "iso3": "GBR"
+        },
+        {
+          "rank": 95,
+          "name_zh": "拉克希米·米塔尔",
+          "name_en": "Lakshmi N Mittal",
+          "wealth_cny_100m": 1750,
+          "wealth_usd_billion": 25,
+          "company_zh": "安赛乐米塔尔",
+          "company_en": "ArcelorMittal",
+          "residence_zh_raw": [
+            "英国-伦敦"
+          ],
+          "iso3": "GBR"
+        },
+        {
+          "rank": 136,
+          "name_zh": "Nikolay Storonsky",
+          "name_en": "Nikolay Storonsky",
+          "wealth_cny_100m": 1400,
+          "wealth_usd_billion": 20,
+          "company_zh": "Revolut",
+          "company_en": "Revolut",
+          "residence_zh_raw": [
+            "英国-伦敦"
+          ],
+          "iso3": "GBR"
+        },
+        {
+          "rank": 152,
+          "name_zh": "James Dyson",
+          "name_en": "James Dyson",
+          "wealth_cny_100m": 1250,
+          "wealth_usd_billion": 18,
+          "company_zh": "戴森",
+          "company_en": "Dyson",
+          "residence_zh_raw": [
+            "英国-马尔姆斯伯里"
+          ],
+          "iso3": "GBR"
+        },
+        {
+          "rank": 152,
+          "name_zh": "Anil Agarwal & family",
+          "name_en": "Anil Agarwal & family",
+          "wealth_cny_100m": 1250,
+          "wealth_usd_billion": 18,
+          "company_zh": "VedantaResources",
+          "company_en": "Vedanta Resources",
+          "residence_zh_raw": [
+            "英国-伦敦"
+          ],
+          "iso3": "GBR"
+        },
+        {
+          "rank": 152,
+          "name_zh": "John Fredriksen",
+          "name_en": "John Fredriksen",
+          "wealth_cny_100m": 1250,
+          "wealth_usd_billion": 18,
+          "company_zh": "Frontline",
+          "company_en": "Frontline",
+          "residence_zh_raw": [
+            "英国-伦敦"
+          ],
+          "iso3": "GBR"
+        },
+        {
+          "rank": 76,
+          "name_zh": "赵长鹏",
+          "name_en": "Zhao Changpeng",
+          "wealth_cny_100m": 2000,
+          "wealth_usd_billion": 29,
+          "company_zh": "币安",
+          "company_en": "Binance",
+          "residence_zh_raw": [
+            "阿联酋迪拜"
+          ],
+          "iso3": "ARE"
+        },
+        {
+          "rank": 110,
+          "name_zh": "Pavel Durov",
+          "name_en": "Pavel Durov",
+          "wealth_cny_100m": 1600,
+          "wealth_usd_billion": 23,
+          "company_zh": "Telegram",
+          "company_en": "Telegram",
+          "residence_zh_raw": [
+            "迪拜-迪拜"
+          ],
+          "iso3": "ARE"
+        },
+        {
+          "rank": 347,
+          "name_zh": "Abdulla Ahmed Al Ghurair & family",
+          "name_en": "Abdulla Ahmed Al Ghurair & family",
+          "wealth_cny_100m": 700,
+          "wealth_usd_billion": 10,
+          "company_zh": "MashreqBank",
+          "company_en": "Mashreq Bank",
+          "residence_zh_raw": [
+            "阿拉伯联合酋长国-迪拜"
+          ],
+          "iso3": "ARE"
+        },
+        {
+          "rank": 418,
+          "name_zh": "Hussain Sajwani",
+          "name_en": "Hussain Sajwani",
+          "wealth_cny_100m": 645,
+          "wealth_usd_billion": 9,
+          "company_zh": "DamacProperties",
+          "company_en": "Damac Properties",
+          "residence_zh_raw": [
+            "阿拉伯联合酋长国-迪拜"
+          ],
+          "iso3": "ARE"
+        },
+        {
+          "rank": 640,
+          "name_zh": "MA Yusuff Ali",
+          "name_en": "MA Yusuff Ali",
+          "wealth_cny_100m": 485,
+          "wealth_usd_billion": 7,
+          "company_zh": "LuLu",
+          "company_en": "LuLu",
+          "residence_zh_raw": [
+            "阿拉伯联合酋长国-阿布扎比"
+          ],
+          "iso3": "ARE"
+        },
+        {
+          "rank": 76,
+          "name_zh": "马克·马特希茨",
+          "name_en": "Mark Mateschitz",
+          "wealth_cny_100m": 2000,
+          "wealth_usd_billion": 29,
+          "company_zh": "红牛",
+          "company_en": "Red Bull",
+          "residence_zh_raw": [
+            "奥地利-滨湖富施尔"
+          ],
+          "iso3": "AUT"
+        },
+        {
+          "rank": 579,
+          "name_zh": "Georg Stumpf",
+          "name_en": "Georg Stumpf",
+          "wealth_cny_100m": 505,
+          "wealth_usd_billion": 7,
+          "company_zh": "M+W",
+          "company_en": "M+W",
+          "residence_zh_raw": [
+            "奥地利-维也纳"
+          ],
+          "iso3": "AUT"
+        },
+        {
+          "rank": 579,
+          "name_zh": "Johann Graf",
+          "name_en": "Johann Graf",
+          "wealth_cny_100m": 505,
+          "wealth_usd_billion": 7,
+          "company_zh": "Novamtic",
+          "company_en": "Novamtic",
+          "residence_zh_raw": [
+            "奥地利-维也纳"
+          ],
+          "iso3": "AUT"
+        },
+        {
+          "rank": 1419,
+          "name_zh": "Wolfgang Leitner",
+          "name_en": "Wolfgang Leitner",
+          "wealth_cny_100m": 230,
+          "wealth_usd_billion": 3,
+          "company_zh": "Andritz",
+          "company_en": "Andritz",
+          "residence_zh_raw": [
+            "奥地利-格拉茨"
+          ],
+          "iso3": "AUT"
+        },
+        {
+          "rank": 1862,
+          "name_zh": "Hubertus Benteler",
+          "name_en": "Hubertus Benteler",
+          "wealth_cny_100m": 175,
+          "wealth_usd_billion": 3,
+          "company_zh": "BentelerInternational",
+          "company_en": "Benteler International",
+          "residence_zh_raw": [
+            "奥地利-萨尔茨堡"
+          ],
+          "iso3": "AUT"
+        },
+        {
+          "rank": 76,
+          "name_zh": "列昂尼德·米赫尔松",
+          "name_en": "Leonid Mikhelson",
+          "wealth_cny_100m": 2000,
+          "wealth_usd_billion": 29,
+          "company_zh": "Novatek",
+          "company_en": "Novatek",
+          "residence_zh_raw": [
+            "俄罗斯-莫斯科"
+          ],
+          "iso3": "RUS"
+        },
+        {
+          "rank": 76,
+          "name_zh": "弗拉基米尔·波塔宁",
+          "name_en": "Vladimir Potanin",
+          "wealth_cny_100m": 2000,
+          "wealth_usd_billion": 29,
+          "company_zh": "诺尔里斯克镍矿公司",
+          "company_en": "Norilsk Nickel",
+          "residence_zh_raw": [
+            "俄罗斯-莫斯科"
+          ],
+          "iso3": "RUS"
+        },
+        {
+          "rank": 91,
+          "name_zh": "德烈·梅尔尼琴科",
+          "name_en": "Andrey Melnichenko",
+          "wealth_cny_100m": 1800,
+          "wealth_usd_billion": 26,
+          "company_zh": "西伯利亚煤炭能源",
+          "company_en": "EuroChem",
+          "residence_zh_raw": [
+            "俄罗斯-莫斯科"
+          ],
+          "iso3": "RUS"
+        },
+        {
+          "rank": 101,
+          "name_zh": "瓦吉特·阿列克佩罗夫",
+          "name_en": "Vagit Alekperov",
+          "wealth_cny_100m": 1700,
+          "wealth_usd_billion": 24,
+          "company_zh": "卢克石油",
+          "company_en": "Lukoil",
+          "residence_zh_raw": [
+            "俄罗斯-莫斯科"
+          ],
+          "iso3": "RUS"
+        },
+        {
+          "rank": 110,
+          "name_zh": "阿列克谢·莫尔达索夫家族",
+          "name_en": "Alexey Mordashov & family",
+          "wealth_cny_100m": 1600,
+          "wealth_usd_billion": 23,
+          "company_zh": "谢韦尔钢铁",
+          "company_en": "Severstal",
+          "residence_zh_raw": [
+            "俄罗斯-莫斯科"
+          ],
+          "iso3": "RUS"
+        },
+        {
+          "rank": 110,
+          "name_zh": "弗拉基米尔·利辛",
+          "name_en": "Vladimir Lisin",
+          "wealth_cny_100m": 1600,
+          "wealth_usd_billion": 23,
+          "company_zh": "新利佩茨克钢铁公司",
+          "company_en": "Novolipetsk Steel",
+          "residence_zh_raw": [
+            "俄罗斯-莫斯科"
+          ],
+          "iso3": "RUS"
+        },
+        {
+          "rank": 91,
+          "name_zh": "Jaime Gilinski Bacal",
+          "name_en": "Jaime Gilinski Bacal",
+          "wealth_cny_100m": 1800,
+          "wealth_usd_billion": 26,
+          "company_zh": "BancoGNB",
+          "company_en": "Banco GNB",
+          "residence_zh_raw": [
+            "哥伦比亚-考卡-卡利山谷"
+          ],
+          "iso3": "COL"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Luis Carlos Sarmiento",
+          "name_en": "Luis Carlos Sarmiento",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "GrupoAval",
+          "company_en": "Grupo Aval",
+          "residence_zh_raw": [
+            "哥伦比亚-波哥大"
+          ],
+          "iso3": "COL"
+        },
+        {
+          "rank": 91,
+          "name_zh": "吉娜·莱因哈特",
+          "name_en": "Gina Rinehart",
+          "wealth_cny_100m": 1800,
+          "wealth_usd_billion": 26,
+          "company_zh": "HancockProspecting",
+          "company_en": "Hancock Prospecting",
+          "residence_zh_raw": [
+            "澳大利亚-珀斯"
+          ],
+          "iso3": "AUS"
+        },
+        {
+          "rank": 110,
+          "name_zh": "安德鲁·弗雷斯特家族",
+          "name_en": "Andrew Forrest",
+          "wealth_cny_100m": 1600,
+          "wealth_usd_billion": 23,
+          "company_zh": "福蒂斯丘金属集团",
+          "company_en": "Fortescue Metals",
+          "residence_zh_raw": [
+            "澳大利亚-珀斯"
+          ],
+          "iso3": "AUS"
+        },
+        {
+          "rank": 122,
+          "name_zh": "哈里·特里古波夫",
+          "name_en": "Harry Triguboff",
+          "wealth_cny_100m": 1550,
+          "wealth_usd_billion": 22,
+          "company_zh": "Meriton",
+          "company_en": "Meriton",
+          "residence_zh_raw": [
+            "澳大利亚-悉尼"
+          ],
+          "iso3": "AUS"
+        },
+        {
+          "rank": 232,
+          "name_zh": "Cliff Obrecht & Melanie Perkins",
+          "name_en": "Cliff Obrecht & Melanie Perkins",
+          "wealth_cny_100m": 910,
+          "wealth_usd_billion": 13,
+          "company_zh": "Canva",
+          "company_en": "Canva",
+          "residence_zh_raw": [
+            "澳大利亚-悉尼",
+            "澳大利亚-悉尼"
+          ],
+          "iso3": "AUS"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Anthony Pratt",
+          "name_en": "Anthony Pratt",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "VisyIndustries",
+          "company_en": "Visy Industries",
+          "residence_zh_raw": [
+            "澳大利亚-墨尔本"
+          ],
+          "iso3": "AUS"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Frank Lowy & family",
+          "name_en": "Frank Lowy & family",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "Westfield",
+          "company_en": "Westfield",
+          "residence_zh_raw": [
+            "澳大利亚-悉尼"
+          ],
+          "iso3": "AUS"
+        },
+        {
+          "rank": 101,
+          "name_zh": "斯蒂芬·佩尔森",
+          "name_en": "Stefan Persson",
+          "wealth_cny_100m": 1700,
+          "wealth_usd_billion": 24,
+          "company_zh": "H&M",
+          "company_en": "H&M",
+          "residence_zh_raw": [
+            "瑞典-斯德哥尔摩县-斯德哥尔摩"
+          ],
+          "iso3": "SWE"
+        },
+        {
+          "rank": 257,
+          "name_zh": "Antonia Ax:son Johnson & family",
+          "name_en": "Antonia Ax:Son Johnson & family",
+          "wealth_cny_100m": 840,
+          "wealth_usd_billion": 12,
+          "company_zh": "AxelJohnson",
+          "company_en": "Axel Johnson",
+          "residence_zh_raw": [
+            "瑞典-斯德哥尔摩县-斯德哥尔摩"
+          ],
+          "iso3": "SWE"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Carl Bennet",
+          "name_en": "Carl Bennet",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "Lifco",
+          "company_en": "Lifco",
+          "residence_zh_raw": [
+            "瑞典-格廷格"
+          ],
+          "iso3": "SWE"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Martin Lorentzon",
+          "name_en": "Martin Lorentzon",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "Spotify",
+          "company_en": "Spotify",
+          "residence_zh_raw": [
+            "瑞典-斯德哥尔摩"
+          ],
+          "iso3": "SWE"
+        },
+        {
+          "rank": 571,
+          "name_zh": "Fredrik Lundberg",
+          "name_en": "Fredrik Lundberg",
+          "wealth_cny_100m": 510,
+          "wealth_usd_billion": 7,
+          "company_zh": "LELundbergforetagen",
+          "company_en": "LE Lundbergforetagen",
+          "residence_zh_raw": [
+            "瑞典-斯德哥尔摩"
+          ],
+          "iso3": "SWE"
+        },
+        {
+          "rank": 142,
+          "name_zh": "Galen Weston & family",
+          "name_en": "Galen Weston & family",
+          "wealth_cny_100m": 1350,
+          "wealth_usd_billion": 19,
+          "company_zh": "GeorgeWeston",
+          "company_en": "George Weston",
+          "residence_zh_raw": [
+            "加拿大-多伦多"
+          ],
+          "iso3": "CAN"
+        },
+        {
+          "rank": 209,
+          "name_zh": "Tobias Lutke",
+          "name_en": "Tobias Lutke",
+          "wealth_cny_100m": 980,
+          "wealth_usd_billion": 14,
+          "company_zh": "Shopify",
+          "company_en": "Shopify",
+          "residence_zh_raw": [
+            "加拿大-渥太华"
+          ],
+          "iso3": "CAN"
+        },
+        {
+          "rank": 257,
+          "name_zh": "Sherry Brydson",
+          "name_en": "Sherry Brydson",
+          "wealth_cny_100m": 840,
+          "wealth_usd_billion": 12,
+          "company_zh": "汤森路透",
+          "company_en": "Thomson Reuters",
+          "residence_zh_raw": [
+            "加拿大-安大略"
+          ],
+          "iso3": "CAN"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Jim Pattison",
+          "name_en": "Jim Pattison",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "JimPattisonGroup",
+          "company_en": "Jim Pattison Group",
+          "residence_zh_raw": [
+            "加拿大-不列颠哥伦比亚省-温哥华"
+          ],
+          "iso3": "CAN"
+        },
+        {
+          "rank": 347,
+          "name_zh": "大卫·汤姆森家族",
+          "name_en": "David Thomson",
+          "wealth_cny_100m": 700,
+          "wealth_usd_billion": 10,
+          "company_zh": "汤森路透",
+          "company_en": "Thomson Reuters",
+          "residence_zh_raw": [
+            "加拿大-多伦多"
+          ],
+          "iso3": "CAN"
+        },
+        {
+          "rank": 152,
+          "name_zh": "阿尔瓦利德·本·塔拉勒·阿苏德",
+          "name_en": "Alwaleed Bin Talal Al Saud",
+          "wealth_cny_100m": 1250,
+          "wealth_usd_billion": 18,
+          "company_zh": "金达控股",
+          "company_en": "Kingdom Holding",
+          "residence_zh_raw": [
+            "沙特阿拉伯-利雅得"
+          ],
+          "iso3": "SAU"
+        },
+        {
+          "rank": 378,
+          "name_zh": "Mohammed Al Amoudi",
+          "name_en": "Mohammed Al Amoudi",
+          "wealth_cny_100m": 685,
+          "wealth_usd_billion": 10,
+          "company_zh": "CorralPetroleumHoldings",
+          "company_en": "Corral Petroleum Holdings",
+          "residence_zh_raw": [
+            "沙特阿拉伯-吉达"
+          ],
+          "iso3": "SAU"
+        },
+        {
+          "rank": 418,
+          "name_zh": "Mohamed Bin Issa Al Jaber",
+          "name_en": "Mohamed Bin Issa Al Jaber",
+          "wealth_cny_100m": 645,
+          "wealth_usd_billion": 9,
+          "company_zh": "MBIInternational",
+          "company_en": "MBI International",
+          "residence_zh_raw": [
+            "沙特阿拉伯-吉达"
+          ],
+          "iso3": "SAU"
+        },
+        {
+          "rank": 1374,
+          "name_zh": "Mohammed Bin Saud Al Kabeer",
+          "name_en": "Mohammed Bin Saud Al Kabeer",
+          "wealth_cny_100m": 240,
+          "wealth_usd_billion": 3,
+          "company_zh": "Almarai",
+          "company_en": "Almarai",
+          "residence_zh_raw": [
+            "沙特阿拉伯-利雅得"
+          ],
+          "iso3": "SAU"
+        },
+        {
+          "rank": 1739,
+          "name_zh": "Mohammed Serafi",
+          "name_en": "Mohammed Serafi",
+          "wealth_cny_100m": 190,
+          "wealth_usd_billion": 3,
+          "company_zh": "MakkahConstruction",
+          "company_en": "Makkah Construction",
+          "residence_zh_raw": [
+            "沙特阿拉伯-麦加"
+          ],
+          "iso3": "SAU"
+        },
+        {
+          "rank": 162,
+          "name_zh": "Paolo & Gianfelice Mario Rocca & family",
+          "name_en": "Paolo & Gianfelice Mario Rocca & family",
+          "wealth_cny_100m": 1200,
+          "wealth_usd_billion": 17,
+          "company_zh": "Techint",
+          "company_en": "Techint",
+          "residence_zh_raw": [
+            "",
+            "阿根廷-布宜诺斯艾利斯"
+          ],
+          "iso3": "ARG"
+        },
+        {
+          "rank": 482,
+          "name_zh": "Marcos Galperin",
+          "name_en": "Marcos Galperin",
+          "wealth_cny_100m": 590,
+          "wealth_usd_billion": 8,
+          "company_zh": "MercadoLibre",
+          "company_en": "MercadoLibre",
+          "residence_zh_raw": [
+            "阿根廷-布宜诺斯艾利斯"
+          ],
+          "iso3": "ARG"
+        },
+        {
+          "rank": 553,
+          "name_zh": "Hugo Sigman",
+          "name_en": "Hugo Sigman",
+          "wealth_cny_100m": 520,
+          "wealth_usd_billion": 7,
+          "company_zh": "Insud Pharma",
+          "company_en": "Insud Pharma",
+          "residence_zh_raw": [
+            "阿根廷-布宜诺斯艾利斯"
+          ],
+          "iso3": "ARG"
+        },
+        {
+          "rank": 822,
+          "name_zh": "Luis Alejandro Pagani",
+          "name_en": "Luis Alejandro Pagani",
+          "wealth_cny_100m": 380,
+          "wealth_usd_billion": 5,
+          "company_zh": "GrupoArcor",
+          "company_en": "Grupo Arcor",
+          "residence_zh_raw": [
+            "阿根廷-科尔多瓦"
+          ],
+          "iso3": "ARG"
+        },
+        {
+          "rank": 894,
+          "name_zh": "Eduardo Eurnekian",
+          "name_en": "Eduardo Eurnekian",
+          "wealth_cny_100m": 350,
+          "wealth_usd_billion": 5,
+          "company_zh": "CorporaciónAméricaAirports",
+          "company_en": "Corporación América Airports",
+          "residence_zh_raw": [
+            "阿根廷-布宜诺斯艾利斯"
+          ],
+          "iso3": "ARG"
+        },
+        {
+          "rank": 162,
+          "name_zh": "Renata Kellnerova & family",
+          "name_en": "Renata Kellnerova & family",
+          "wealth_cny_100m": 1200,
+          "wealth_usd_billion": 17,
+          "company_zh": "PPF",
+          "company_en": "PPF",
+          "residence_zh_raw": [
+            "捷克共和国-布拉格"
+          ],
+          "iso3": "CZE"
+        },
+        {
+          "rank": 257,
+          "name_zh": "Michal Strnad",
+          "name_en": "Michal Strnad",
+          "wealth_cny_100m": 840,
+          "wealth_usd_billion": 12,
+          "company_zh": "CzechoslovakGroup(CSG)",
+          "company_en": "Czechoslovak Group (CSG)",
+          "residence_zh_raw": [
+            "捷克共和国-布拉格"
+          ],
+          "iso3": "CZE"
+        },
+        {
+          "rank": 257,
+          "name_zh": "Karel Komarek",
+          "name_en": "Karel Komarek",
+          "wealth_cny_100m": 840,
+          "wealth_usd_billion": 12,
+          "company_zh": "Allwyn",
+          "company_en": "Allwyn",
+          "residence_zh_raw": [
+            "捷克共和国-维尔克·波波维奇"
+          ],
+          "iso3": "CZE"
+        },
+        {
+          "rank": 425,
+          "name_zh": "Pavel Tykac",
+          "name_en": "Pavel Tykac",
+          "wealth_cny_100m": 635,
+          "wealth_usd_billion": 9,
+          "company_zh": "Sev.enEnergyGroup",
+          "company_en": "Sev.en Energy Group",
+          "residence_zh_raw": [
+            "捷克共和国-布拉格"
+          ],
+          "iso3": "CZE"
+        },
+        {
+          "rank": 545,
+          "name_zh": "Radovan Vitek & family",
+          "name_en": "Radovan Vitek & family",
+          "wealth_cny_100m": 525,
+          "wealth_usd_billion": 8,
+          "company_zh": "CPIProperty",
+          "company_en": "CPI Property",
+          "residence_zh_raw": [
+            "捷克共和国-布拉格"
+          ],
+          "iso3": "CZE"
+        },
+        {
+          "rank": 162,
+          "name_zh": "David Velez",
+          "name_en": "David Velez",
+          "wealth_cny_100m": 1200,
+          "wealth_usd_billion": 17,
+          "company_zh": "NuHoldings",
+          "company_en": "Nu Holdings",
+          "residence_zh_raw": [
+            "巴西-圣保罗"
+          ],
+          "iso3": "BRA"
+        },
+        {
+          "rank": 347,
+          "name_zh": "马塞尔·赫尔曼· 泰列斯",
+          "name_en": "Marcel Herrmann Telles",
+          "wealth_cny_100m": 700,
+          "wealth_usd_billion": 10,
+          "company_zh": "3GCapital",
+          "company_en": "3G Capital",
+          "residence_zh_raw": [
+            "巴西-圣保罗"
+          ],
+          "iso3": "BRA"
+        },
+        {
+          "rank": 387,
+          "name_zh": "Jorge Moll Filho",
+          "name_en": "Jorge Moll Filho",
+          "wealth_cny_100m": 680,
+          "wealth_usd_billion": 10,
+          "company_zh": "RedeD'or",
+          "company_en": "Rede D'or",
+          "residence_zh_raw": [
+            "巴西-里约热内卢"
+          ],
+          "iso3": "BRA"
+        },
+        {
+          "rank": 471,
+          "name_zh": "Carlos Alberto Sicupira",
+          "name_en": "Carlos Alberto Sicupira",
+          "wealth_cny_100m": 600,
+          "wealth_usd_billion": 9,
+          "company_zh": "3GCapital",
+          "company_en": "3G Capital",
+          "residence_zh_raw": [
+            "巴西-圣保罗"
+          ],
+          "iso3": "BRA"
+        },
+        {
+          "rank": 489,
+          "name_zh": "Décio da Silva & family",
+          "name_en": "Décio da Silva & family",
+          "wealth_cny_100m": 580,
+          "wealth_usd_billion": 8,
+          "company_zh": "WEGIndustries",
+          "company_en": "WEG Industries",
+          "residence_zh_raw": [
+            "巴西-圣卡塔琳娜"
+          ],
+          "iso3": "BRA"
+        },
+        {
+          "rank": 162,
+          "name_zh": "Jae-yong Lee",
+          "name_en": "Jae-yong Lee",
+          "wealth_cny_100m": 1200,
+          "wealth_usd_billion": 17,
+          "company_zh": "三星",
+          "company_en": "Samsung",
+          "residence_zh_raw": [
+            "南韩-首尔"
+          ],
+          "iso3": "KOR"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Cho Jung-Ho",
+          "name_en": "Cho Jung-Ho",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "MeritzFinancial",
+          "company_en": "Meritz Financial",
+          "residence_zh_raw": [
+            "韩国-首尔"
+          ],
+          "iso3": "KOR"
+        },
+        {
+          "rank": 441,
+          "name_zh": "Seo Jung Jin",
+          "name_en": "Seo Jung Jin",
+          "wealth_cny_100m": 625,
+          "wealth_usd_billion": 9,
+          "company_zh": "赛尔群",
+          "company_en": "Celltrion",
+          "residence_zh_raw": [
+            "韩国-首尔"
+          ],
+          "iso3": "KOR"
+        },
+        {
+          "rank": 471,
+          "name_zh": "Hong Lee Ra-Hee",
+          "name_en": "Hong Lee Ra-Hee",
+          "wealth_cny_100m": 600,
+          "wealth_usd_billion": 9,
+          "company_zh": "三星",
+          "company_en": "Samsung",
+          "residence_zh_raw": [
+            "韩国-首尔"
+          ],
+          "iso3": "KOR"
+        },
+        {
+          "rank": 471,
+          "name_zh": "Michael Kim",
+          "name_en": "Michael Kim",
+          "wealth_cny_100m": 600,
+          "wealth_usd_billion": 9,
+          "company_zh": "MBKPartners",
+          "company_en": "MBK Partners",
+          "residence_zh_raw": [
+            "韩国-首尔"
+          ],
+          "iso3": "KOR"
+        },
+        {
+          "rank": 175,
+          "name_zh": "Johann Rupert & family",
+          "name_en": "Johann Rupert & family",
+          "wealth_cny_100m": 1100,
+          "wealth_usd_billion": 16,
+          "company_zh": "Richemont",
+          "company_en": "Richemont",
+          "residence_zh_raw": [
+            "南非-西开普-开普敦"
+          ],
+          "iso3": "ZAF"
+        },
+        {
+          "rank": 347,
+          "name_zh": "Nicky Oppenheimer & family",
+          "name_en": "Nicky Oppenheimer & family",
+          "wealth_cny_100m": 700,
+          "wealth_usd_billion": 10,
+          "company_zh": "DeBeers",
+          "company_en": "De Beers",
+          "residence_zh_raw": [
+            "南非-高登-约翰内斯堡"
+          ],
+          "iso3": "ZAF"
+        },
+        {
+          "rank": 1123,
+          "name_zh": "Patrice Motsepe",
+          "name_en": "Patrice Motsepe",
+          "wealth_cny_100m": 285,
+          "wealth_usd_billion": 4,
+          "company_zh": "AfricanRainbowMinerals",
+          "company_en": "African Rainbow Minerals",
+          "residence_zh_raw": [
+            "南非-高登-约翰内斯堡"
+          ],
+          "iso3": "ZAF"
+        },
+        {
+          "rank": 1297,
+          "name_zh": "Michiel Le Roux",
+          "name_en": "Michiel Le Roux",
+          "wealth_cny_100m": 250,
+          "wealth_usd_billion": 4,
+          "company_zh": "CapitecBank",
+          "company_en": "Capitec Bank",
+          "residence_zh_raw": [
+            "南非-斯坦陵布什"
+          ],
+          "iso3": "ZAF"
+        },
+        {
+          "rank": 1464,
+          "name_zh": "Koos Bekker",
+          "name_en": "Koos Bekker",
+          "wealth_cny_100m": 225,
+          "wealth_usd_billion": 3,
+          "company_zh": "Naspers",
+          "company_en": "Naspers",
+          "residence_zh_raw": [
+            "南非-西开普-开普敦"
+          ],
+          "iso3": "ZAF"
+        },
+        {
+          "rank": 175,
+          "name_zh": "Enrique Razon Jr",
+          "name_en": "Enrique Razon Jr",
+          "wealth_cny_100m": 1100,
+          "wealth_usd_billion": 16,
+          "company_zh": "InternationalContainerTerminalServices",
+          "company_en": "International Container Terminal Services",
+          "residence_zh_raw": [
+            "菲律宾-马尼拉"
+          ],
+          "iso3": "PHL"
+        },
+        {
+          "rank": 374,
+          "name_zh": "Manuel Villar & family",
+          "name_en": "Manuel Villar & family",
+          "wealth_cny_100m": 695,
+          "wealth_usd_billion": 10,
+          "company_zh": "GoldenBriaHoldings",
+          "company_en": "Golden Bria Holdings",
+          "residence_zh_raw": [
+            "菲律宾-菲律宾-马尼拉"
+          ],
+          "iso3": "PHL"
+        },
+        {
+          "rank": 1689,
+          "name_zh": "Mary Vy Ty & family",
+          "name_en": "Mary Vy Ty & family",
+          "wealth_cny_100m": 195,
+          "wealth_usd_billion": 3,
+          "company_zh": "GTCapital",
+          "company_en": "GT Capital",
+          "residence_zh_raw": [
+            "菲律宾-马尼拉"
+          ],
+          "iso3": "PHL"
+        },
+        {
+          "rank": 1862,
+          "name_zh": "陈永栽家族",
+          "name_en": "Lucio Tan & family",
+          "wealth_cny_100m": 175,
+          "wealth_usd_billion": 3,
+          "company_zh": "LTGroup",
+          "company_en": "LT Group",
+          "residence_zh_raw": [
+            "菲律宾-马尼拉"
+          ],
+          "iso3": "PHL"
+        },
+        {
+          "rank": 1952,
+          "name_zh": "Ramon S. Ang",
+          "name_en": "Ramon S. Ang",
+          "wealth_cny_100m": 170,
+          "wealth_usd_billion": 2,
+          "company_zh": "SanMiguel",
+          "company_en": "San Miguel",
+          "residence_zh_raw": [
+            "菲律宾-马尼拉"
+          ],
+          "iso3": "PHL"
+        },
+        {
+          "rank": 175,
+          "name_zh": "郭台铭",
+          "name_en": "Terry Guo Tai-Ming",
+          "wealth_cny_100m": 1100,
+          "wealth_usd_billion": 16,
+          "company_zh": "鸿海",
+          "company_en": "Hon Hai",
+          "residence_zh_raw": [
+            "中国-台湾-台北"
+          ],
+          "iso3": "TWN"
+        },
+        {
+          "rank": 299,
+          "name_zh": "林百里家族",
+          "name_en": "Barry Lin Bai-Li & family",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "广达电脑",
+          "company_en": "Quanta Computer",
+          "residence_zh_raw": [
+            "中国-台湾-桃园"
+          ],
+          "iso3": "TWN"
+        },
+        {
+          "rank": 299,
+          "name_zh": "张虔生家族",
+          "name_en": "Jason Chang & family",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "日月光",
+          "company_en": "ASE",
+          "residence_zh_raw": [
+            "中国-台湾-高雄"
+          ],
+          "iso3": "TWN"
+        },
+        {
+          "rank": 299,
+          "name_zh": "张国华家族",
+          "name_en": "Chang Kuo-hua & family",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "长荣",
+          "company_en": "Evergreen",
+          "residence_zh_raw": [
+            "中国-台湾-台北"
+          ],
+          "iso3": "TWN"
+        },
+        {
+          "rank": 425,
+          "name_zh": "张忠谋",
+          "name_en": "Morris Chang Chung-Mou",
+          "wealth_cny_100m": 635,
+          "wealth_usd_billion": 9,
+          "company_zh": "台积电",
+          "company_en": "TSMC",
+          "residence_zh_raw": [
+            "中国-台湾-新竹"
+          ],
+          "iso3": "TWN"
+        },
+        {
+          "rank": 209,
+          "name_zh": "Kenneth Dart",
+          "name_en": "Kenneth Dart",
+          "wealth_cny_100m": 980,
+          "wealth_usd_billion": 14,
+          "company_zh": "DartEnterprises",
+          "company_en": "Dart Enterprises",
+          "residence_zh_raw": [
+            "开曼群岛-开曼群岛"
+          ],
+          "iso3": "CYM"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Anders Holch Povlsen",
+          "name_en": "Anders Holch Povlsen",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "Bestseller",
+          "company_en": "Bestseller",
+          "residence_zh_raw": [
+            "丹麦-奥胡斯"
+          ],
+          "iso3": "DNK"
+        },
+        {
+          "rank": 508,
+          "name_zh": "Thomas Kirk Kiaer Kristiansen",
+          "name_en": "Thomas Kirk Kiaer Kristiansen",
+          "wealth_cny_100m": 555,
+          "wealth_usd_billion": 8,
+          "company_zh": "乐高",
+          "company_en": "Lego",
+          "residence_zh_raw": [
+            "丹麦-比伦德"
+          ],
+          "iso3": "DNK"
+        },
+        {
+          "rank": 508,
+          "name_zh": "Agnete Kirk Thinggaard",
+          "name_en": "Agnete Kirk Thinggaard",
+          "wealth_cny_100m": 555,
+          "wealth_usd_billion": 8,
+          "company_zh": "乐高",
+          "company_en": "Lego",
+          "residence_zh_raw": [
+            "丹麦-比伦德"
+          ],
+          "iso3": "DNK"
+        },
+        {
+          "rank": 508,
+          "name_zh": "Sofie Kirk Kiaer Kristiansen",
+          "name_en": "Sofie Kirk Kiaer Kristiansen",
+          "wealth_cny_100m": 555,
+          "wealth_usd_billion": 8,
+          "company_zh": "乐高",
+          "company_en": "Lego",
+          "residence_zh_raw": [
+            "丹麦-比伦德"
+          ],
+          "iso3": "DNK"
+        },
+        {
+          "rank": 508,
+          "name_zh": "Kirk Kristiansen",
+          "name_en": "Kirk Kristiansen",
+          "wealth_cny_100m": 555,
+          "wealth_usd_billion": 8,
+          "company_zh": "乐高",
+          "company_en": "Lego",
+          "residence_zh_raw": [
+            "丹麦-比隆"
+          ],
+          "iso3": "DNK"
+        },
+        {
+          "rank": 508,
+          "name_zh": "Niels Peter Louis-Hansen",
+          "name_en": "Niels Peter Louis-Hansen",
+          "wealth_cny_100m": 555,
+          "wealth_usd_billion": 8,
+          "company_zh": "Coloplast",
+          "company_en": "Coloplast",
+          "residence_zh_raw": [
+            "丹麦-胡姆勒贝克"
+          ],
+          "iso3": "DNK"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Graeme Hart",
+          "name_en": "Graeme Hart",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "Rank",
+          "company_en": "Rank",
+          "residence_zh_raw": [
+            "新西兰-奥克兰"
+          ],
+          "iso3": "NZL"
+        },
+        {
+          "rank": 863,
+          "name_zh": "Peter Beck",
+          "name_en": "Peter Beck",
+          "wealth_cny_100m": 365,
+          "wealth_usd_billion": 5,
+          "company_zh": "Rocket Labs",
+          "company_en": "Rocket Labs",
+          "residence_zh_raw": [
+            "新西兰-南岛"
+          ],
+          "iso3": "NZL"
+        },
+        {
+          "rank": 2311,
+          "name_zh": "Peter Jackson",
+          "name_en": "Peter Jackson",
+          "wealth_cny_100m": 140,
+          "wealth_usd_billion": 2,
+          "company_zh": "WetaFX",
+          "company_en": "Weta FX",
+          "residence_zh_raw": [
+            "新西兰-惠灵顿"
+          ],
+          "iso3": "NZL"
+        },
+        {
+          "rank": 3475,
+          "name_zh": "James Cameron",
+          "name_en": "James Cameron",
+          "wealth_cny_100m": 85,
+          "wealth_usd_billion": 1,
+          "company_zh": "Lightstorm Entertainment",
+          "company_en": "Lightstorm Entertainment",
+          "residence_zh_raw": [
+            "新西兰-Wairarapa"
+          ],
+          "iso3": "NZL"
+        },
+        {
+          "rank": 299,
+          "name_zh": "Juan Carlos Escotet",
+          "name_en": "Juan Carlos Escotet",
+          "wealth_cny_100m": 770,
+          "wealth_usd_billion": 11,
+          "company_zh": "Banesco",
+          "company_en": "Banesco",
+          "residence_zh_raw": [
+            "委内瑞拉-加拉加斯"
+          ],
+          "iso3": "VEN"
+        },
+        {
+          "rank": 347,
+          "name_zh": "Naguib Sawiris",
+          "name_en": "Naguib Sawiris",
+          "wealth_cny_100m": 700,
+          "wealth_usd_billion": 10,
+          "company_zh": "VEON",
+          "company_en": "VEON",
+          "residence_zh_raw": [
+            "埃及-开罗"
+          ],
+          "iso3": "EGY"
+        },
+        {
+          "rank": 502,
+          "name_zh": "Nassef Sawiris",
+          "name_en": "Nassef Sawiris",
+          "wealth_cny_100m": 560,
+          "wealth_usd_billion": 8,
+          "company_zh": "OCIGlobal",
+          "company_en": "OCI Global",
+          "residence_zh_raw": [
+            "埃及-开罗"
+          ],
+          "iso3": "EGY"
+        },
+        {
+          "rank": 1374,
+          "name_zh": "Youssef Mansour & family",
+          "name_en": "Youssef Mansour & family",
+          "wealth_cny_100m": 240,
+          "wealth_usd_billion": 3,
+          "company_zh": "MansourGroup",
+          "company_en": "Mansour Group",
+          "residence_zh_raw": [
+            "埃及-开罗"
+          ],
+          "iso3": "EGY"
+        },
+        {
+          "rank": 1374,
+          "name_zh": "Yasseen Mansour",
+          "name_en": "Yasseen Mansour",
+          "wealth_cny_100m": 240,
+          "wealth_usd_billion": 3,
+          "company_zh": "MansourGroup",
+          "company_en": "Mansour Group",
+          "residence_zh_raw": [
+            "埃及-开罗"
+          ],
+          "iso3": "EGY"
+        },
+        {
+          "rank": 1374,
+          "name_zh": "Rawya Mansour",
+          "name_en": "Rawya Mansour",
+          "wealth_cny_100m": 240,
+          "wealth_usd_billion": 3,
+          "company_zh": "MansourGroup",
+          "company_en": "Mansour Group",
+          "residence_zh_raw": [
+            "埃及-开罗"
+          ],
+          "iso3": "EGY"
+        },
+        {
+          "rank": 406,
+          "name_zh": "马希米丽亚娜·兰迪尼·阿利欧帝家族",
+          "name_en": "Massimiliana Landini Aleotti & family",
+          "wealth_cny_100m": 650,
+          "wealth_usd_billion": 9,
+          "company_zh": "美纳里尼",
+          "company_en": "Menarini",
+          "residence_zh_raw": [
+            "意大利-米兰"
+          ],
+          "iso3": "ITA"
+        },
+        {
+          "rank": 441,
+          "name_zh": "Francesco Gaetano Caltagirone",
+          "name_en": "Francesco Gaetano Caltagirone",
+          "wealth_cny_100m": 625,
+          "wealth_usd_billion": 9,
+          "company_zh": "AssicurazioniGenerali",
+          "company_en": "Assicurazioni Generali",
+          "residence_zh_raw": [
+            "意大利-罗马"
+          ],
+          "iso3": "ITA"
+        },
+        {
+          "rank": 458,
+          "name_zh": "Luca del Vecchio",
+          "name_en": "Luca del Vecchio",
+          "wealth_cny_100m": 610,
+          "wealth_usd_billion": 9,
+          "company_zh": "EssilorLuxottica",
+          "company_en": "EssilorLuxottica",
+          "residence_zh_raw": [
+            "意大利-米兰"
+          ],
+          "iso3": "ITA"
+        },
+        {
+          "rank": 458,
+          "name_zh": "Paola del Vecchio",
+          "name_en": "Paola del Vecchio",
+          "wealth_cny_100m": 610,
+          "wealth_usd_billion": 9,
+          "company_zh": "EssilorLuxottica",
+          "company_en": "EssilorLuxottica",
+          "residence_zh_raw": [
+            "意大利-米兰"
+          ],
+          "iso3": "ITA"
+        },
+        {
+          "rank": 458,
+          "name_zh": "Marisa del Vecchio",
+          "name_en": "Marisa del Vecchio",
+          "wealth_cny_100m": 610,
+          "wealth_usd_billion": 9,
+          "company_zh": "EssilorLuxottica",
+          "company_en": "EssilorLuxottica",
+          "residence_zh_raw": [
+            "意大利-米兰"
+          ],
+          "iso3": "ITA"
+        },
+        {
+          "rank": 458,
+          "name_zh": "Clemente del Vecchio",
+          "name_en": "Clemente del Vecchio",
+          "wealth_cny_100m": 610,
+          "wealth_usd_billion": 9,
+          "company_zh": "EssilorLuxottica",
+          "company_en": "EssilorLuxottica",
+          "residence_zh_raw": [
+            "意大利-米兰"
+          ],
+          "iso3": "ITA"
+        },
+        {
+          "rank": 458,
+          "name_zh": "Leonardo Maria del Vecchio",
+          "name_en": "Leonardo Maria del Vecchio",
+          "wealth_cny_100m": 610,
+          "wealth_usd_billion": 9,
+          "company_zh": "EssilorLuxottica",
+          "company_en": "EssilorLuxottica",
+          "residence_zh_raw": [
+            "意大利-米兰"
+          ],
+          "iso3": "ITA"
+        },
+        {
+          "rank": 458,
+          "name_zh": "Nicoletta Zampillo",
+          "name_en": "Nicoletta Zampillo",
+          "wealth_cny_100m": 610,
+          "wealth_usd_billion": 9,
+          "company_zh": "EssilorLuxottica",
+          "company_en": "EssilorLuxottica",
+          "residence_zh_raw": [
+            "意大利-米兰"
+          ],
+          "iso3": "ITA"
+        },
+        {
+          "rank": 458,
+          "name_zh": "Claudio Del Vecchio",
+          "name_en": "Claudio Del Vecchio",
+          "wealth_cny_100m": 610,
+          "wealth_usd_billion": 9,
+          "company_zh": "EssilorLuxottica",
+          "company_en": "EssilorLuxottica",
+          "residence_zh_raw": [
+            "意大利-米兰"
+          ],
+          "iso3": "ITA"
+        },
+        {
+          "rank": 449,
+          "name_zh": "Ramzi Musallam",
+          "name_en": "Ramzi Musallam",
+          "wealth_cny_100m": 615,
+          "wealth_usd_billion": 9,
+          "company_zh": "VeritasCapital",
+          "company_en": "Veritas Capital",
+          "residence_zh_raw": [
+            "挪威-纽约"
+          ],
+          "iso3": "NOR"
+        },
+        {
+          "rank": 579,
+          "name_zh": "Odd Reitan",
+          "name_en": "Odd Reitan",
+          "wealth_cny_100m": 505,
+          "wealth_usd_billion": 7,
+          "company_zh": "ReitanGroup",
+          "company_en": "Reitan Group",
+          "residence_zh_raw": [
+            "挪威-特隆赫姆"
+          ],
+          "iso3": "NOR"
+        },
+        {
+          "rank": 845,
+          "name_zh": "Kjell Inge Rokke",
+          "name_en": "Kjell Inge Rokke",
+          "wealth_cny_100m": 370,
+          "wealth_usd_billion": 5,
+          "company_zh": "Aker",
+          "company_en": "Aker",
+          "residence_zh_raw": [
+            "挪威-福内布"
+          ],
+          "iso3": "NOR"
+        },
+        {
+          "rank": 1166,
+          "name_zh": "Stein Erik Hagen & family",
+          "name_en": "Stein Erik Hagen & family",
+          "wealth_cny_100m": 280,
+          "wealth_usd_billion": 4,
+          "company_zh": "Orkla",
+          "company_en": "Orkla",
+          "residence_zh_raw": [
+            "挪威-奥斯陆"
+          ],
+          "iso3": "NOR"
+        },
+        {
+          "rank": 1166,
+          "name_zh": "Ivar Tollefsen",
+          "name_en": "Ivar Tollefsen",
+          "wealth_cny_100m": 280,
+          "wealth_usd_billion": 4,
+          "company_zh": "Fredensborg",
+          "company_en": "Fredensborg",
+          "residence_zh_raw": [
+            "挪威-奥斯陆"
+          ],
+          "iso3": "NOR"
+        },
+        {
+          "rank": 499,
+          "name_zh": "郭令灿家族",
+          "name_en": "Quek Leng Chan & family",
+          "wealth_cny_100m": 565,
+          "wealth_usd_billion": 8,
+          "company_zh": "丰隆银行",
+          "company_en": "Hong Leong",
+          "residence_zh_raw": [
+            "马来西亚-雪兰州-吉隆坡"
+          ],
+          "iso3": "MYS"
+        },
+        {
+          "rank": 597,
+          "name_zh": "Lee Thiam Wah",
+          "name_en": "Lee Thiam Wah",
+          "wealth_cny_100m": 495,
+          "wealth_usd_billion": 7,
+          "company_zh": "99 Speed Mart Retail",
+          "company_en": "99 Speed Mart Retail",
+          "residence_zh_raw": [
+            "马来西亚-Petaling Jaya"
+          ],
+          "iso3": "MYS"
+        },
+        {
+          "rank": 723,
+          "name_zh": "Jeffrey Cheah",
+          "name_en": "Jeffrey Cheah",
+          "wealth_cny_100m": 435,
+          "wealth_usd_billion": 6,
+          "company_zh": "Sunway",
+          "company_en": "Sunway",
+          "residence_zh_raw": [
+            "马来西亚-吉隆坡"
+          ],
+          "iso3": "MYS"
+        },
+        {
+          "rank": 809,
+          "name_zh": "Koon Poh Keong & family",
+          "name_en": "Koon Poh Keong & family",
+          "wealth_cny_100m": 385,
+          "wealth_usd_billion": 6,
+          "company_zh": "PressMetalAluminiumHoldings",
+          "company_en": "Press Metal Aluminium Holdings",
+          "residence_zh_raw": [
+            "马来西亚-雪兰莪"
+          ],
+          "iso3": "MYS"
+        },
+        {
+          "rank": 1419,
+          "name_zh": "Lee Yeow Chor",
+          "name_en": "Lee Yeow Chor",
+          "wealth_cny_100m": 230,
+          "wealth_usd_billion": 3,
+          "company_zh": "IOIGroup",
+          "company_en": "IOI Group",
+          "residence_zh_raw": [
+            "马来西亚-耶然"
+          ],
+          "iso3": "MYS"
+        },
+        {
+          "rank": 545,
+          "name_zh": "Bidzina Ivanishvili",
+          "name_en": "Bidzina Ivanishvili",
+          "wealth_cny_100m": 525,
+          "wealth_usd_billion": 8,
+          "company_zh": "RossiyskiyKreditBank",
+          "company_en": "Rossiyskiy Kredit Bank",
+          "residence_zh_raw": [
+            "格鲁吉亚-乔维拉"
+          ],
+          "iso3": "GEO"
+        },
+        {
+          "rank": 553,
+          "name_zh": "Joe Lewis",
+          "name_en": "Joe Lewis",
+          "wealth_cny_100m": 520,
+          "wealth_usd_billion": 7,
+          "company_zh": "Tavistock",
+          "company_en": "Tavistock",
+          "residence_zh_raw": [
+            "巴哈马-新普罗维登斯"
+          ],
+          "iso3": "BHS"
+        },
+        {
+          "rank": 1419,
+          "name_zh": "Brett Blundy",
+          "name_en": "Brett Blundy",
+          "wealth_cny_100m": 230,
+          "wealth_usd_billion": 3,
+          "company_zh": "BBRetail",
+          "company_en": "BB Retail",
+          "residence_zh_raw": [
+            "巴哈马-天堂岛"
+          ],
+          "iso3": "BHS"
+        },
+        {
+          "rank": 571,
+          "name_zh": "Vladimir Kim",
+          "name_en": "Vladimir Kim",
+          "wealth_cny_100m": 510,
+          "wealth_usd_billion": 7,
+          "company_zh": "Kazakhmys",
+          "company_en": "Kazakhmys",
+          "residence_zh_raw": [
+            "哈萨克斯坦-阿尔马提"
+          ],
+          "iso3": "KAZ"
+        },
+        {
+          "rank": 707,
+          "name_zh": "Timur Turlov",
+          "name_en": "Timur Turlov",
+          "wealth_cny_100m": 440,
+          "wealth_usd_billion": 6,
+          "company_zh": "FreedomHolding",
+          "company_en": "Freedom Holding",
+          "residence_zh_raw": [
+            "哈萨克斯坦-阿拉木图"
+          ],
+          "iso3": "KAZ"
+        },
+        {
+          "rank": 723,
+          "name_zh": "Timur Kulibayev & Dinara Kulibayeva",
+          "name_en": "Timur Kulibayev & Dinara Kulibayeva",
+          "wealth_cny_100m": 435,
+          "wealth_usd_billion": 6,
+          "company_zh": "HalykBank",
+          "company_en": "Halyk Bank",
+          "residence_zh_raw": [
+            "哈萨克斯坦-阿尔马提",
+            "哈萨克斯坦-阿拉木图"
+          ],
+          "iso3": "KAZ"
+        },
+        {
+          "rank": 992,
+          "name_zh": "Bulat Utemuratov",
+          "name_en": "Bulat Utemuratov",
+          "wealth_cny_100m": 320,
+          "wealth_usd_billion": 5,
+          "company_zh": "VernyCapital",
+          "company_en": "Verny Capital",
+          "residence_zh_raw": [
+            "哈萨克斯坦-阿克莫拉-阿斯塔纳"
+          ],
+          "iso3": "KAZ"
+        },
+        {
+          "rank": 1254,
+          "name_zh": "Kim Vyacheslav",
+          "name_en": "Kim Vyacheslav",
+          "wealth_cny_100m": 260,
+          "wealth_usd_billion": 4,
+          "company_zh": "KaspiBank",
+          "company_en": "Kaspi Bank",
+          "residence_zh_raw": [
+            "哈萨克斯坦-阿拉木图"
+          ],
+          "iso3": "KAZ"
+        },
+        {
+          "rank": 1254,
+          "name_zh": "Mikheil Lomtadze",
+          "name_en": "Mikheil Lomtadze",
+          "wealth_cny_100m": 260,
+          "wealth_usd_billion": 4,
+          "company_zh": "KaspiBank",
+          "company_en": "Kaspi Bank",
+          "residence_zh_raw": [
+            "哈萨克斯坦-阿拉木图"
+          ],
+          "iso3": "KAZ"
+        },
+        {
+          "rank": 707,
+          "name_zh": "Rinat Akhmetov",
+          "name_en": "Rinat Akhmetov",
+          "wealth_cny_100m": 440,
+          "wealth_usd_billion": 6,
+          "company_zh": "Metinvest",
+          "company_en": "Metinvest",
+          "residence_zh_raw": [
+            "乌克兰-顿涅茨克"
+          ],
+          "iso3": "UKR"
+        },
+        {
+          "rank": 2559,
+          "name_zh": "Andriy Verevskyi",
+          "name_en": "Andriy Verevskyi",
+          "wealth_cny_100m": 125,
+          "wealth_usd_billion": 2,
+          "company_zh": "Kernel Holding",
+          "company_en": "Kernel Holding",
+          "residence_zh_raw": [
+            "乌克兰-基辅"
+          ],
+          "iso3": "UKR"
+        },
+        {
+          "rank": 2690,
+          "name_zh": "Victor Pinchuk",
+          "name_en": "Victor Pinchuk",
+          "wealth_cny_100m": 120,
+          "wealth_usd_billion": 2,
+          "company_zh": "Interpipe",
+          "company_en": "Interpipe",
+          "residence_zh_raw": [
+            "乌克兰-基辅"
+          ],
+          "iso3": "UKR"
+        },
+        {
+          "rank": 2690,
+          "name_zh": "Petro Porshenko",
+          "name_en": "Petro Porshenko",
+          "wealth_cny_100m": 120,
+          "wealth_usd_billion": 2,
+          "company_zh": "Roshen",
+          "company_en": "Roshen",
+          "residence_zh_raw": [
+            "乌克兰-基辅"
+          ],
+          "iso3": "UKR"
+        },
+        {
+          "rank": 2816,
+          "name_zh": "Vadim Novinsky",
+          "name_en": "Vadim Novinsky",
+          "wealth_cny_100m": 110,
+          "wealth_usd_billion": 2,
+          "company_zh": "Metinvest",
+          "company_en": "Metinvest",
+          "residence_zh_raw": [
+            "乌克兰-基辅"
+          ],
+          "iso3": "UKR"
+        },
+        {
+          "rank": 2816,
+          "name_zh": "Anton Osika",
+          "name_en": "Anton Osika",
+          "wealth_cny_100m": 110,
+          "wealth_usd_billion": 2,
+          "company_zh": "Lovable",
+          "company_en": "Lovable",
+          "residence_zh_raw": [
+            "乌克兰-基辅"
+          ],
+          "iso3": "UKR"
+        },
+        {
+          "rank": 742,
+          "name_zh": "Carlos Rodriguez Pastor",
+          "name_en": "Carlos Rodriguez Pastor",
+          "wealth_cny_100m": 420,
+          "wealth_usd_billion": 6,
+          "company_zh": "BancoInternacionalDelPeru",
+          "company_en": "Banco Internacional Del Peru",
+          "residence_zh_raw": [
+            "秘鲁-利马"
+          ],
+          "iso3": "PER"
+        },
+        {
+          "rank": 894,
+          "name_zh": "Dionisiio Romero Paoletti & Family",
+          "name_en": "Dionisiio Romero Paoletti & Family",
+          "wealth_cny_100m": 350,
+          "wealth_usd_billion": 5,
+          "company_zh": "Grupo Romero",
+          "company_en": "Grupo Romero",
+          "residence_zh_raw": [
+            "秘鲁-利马"
+          ],
+          "iso3": "PER"
+        },
+        {
+          "rank": 1689,
+          "name_zh": "Eduardo Hochschild",
+          "name_en": "Eduardo Hochschild",
+          "wealth_cny_100m": 195,
+          "wealth_usd_billion": 3,
+          "company_zh": "HochschildMiningPLC",
+          "company_en": "Hochschild Mining PLC",
+          "residence_zh_raw": [
+            "秘鲁-利马"
+          ],
+          "iso3": "PER"
+        },
+        {
+          "rank": 3635,
+          "name_zh": "Ana Maria Brescia Cafferata",
+          "name_en": "Ana Maria Brescia Cafferata",
+          "wealth_cny_100m": 75,
+          "wealth_usd_billion": 1,
+          "company_zh": "GrupoBreca",
+          "company_en": "Grupo Breca",
+          "residence_zh_raw": [
+            "秘鲁-利马"
+          ],
+          "iso3": "PER"
+        },
+        {
+          "rank": 3635,
+          "name_zh": "Jorge Rodriguez",
+          "name_en": "Jorge Rodriguez",
+          "wealth_cny_100m": 75,
+          "wealth_usd_billion": 1,
+          "company_zh": "Gloria",
+          "company_en": "Gloria",
+          "residence_zh_raw": [
+            "秘鲁-利马"
+          ],
+          "iso3": "PER"
+        },
+        {
+          "rank": 751,
+          "name_zh": "Tomasz Biernacki",
+          "name_en": "Tomasz Biernacki",
+          "wealth_cny_100m": 415,
+          "wealth_usd_billion": 6,
+          "company_zh": "DinoPolska",
+          "company_en": "Dino Polska",
+          "residence_zh_raw": [
+            "波兰-克罗托辛"
+          ],
+          "iso3": "POL"
+        },
+        {
+          "rank": 1297,
+          "name_zh": "Jerzy Starak",
+          "name_en": "Jerzy Starak",
+          "wealth_cny_100m": 250,
+          "wealth_usd_billion": 4,
+          "company_zh": "Polpharma",
+          "company_en": "Polpharma",
+          "residence_zh_raw": [
+            "波兰-康斯坦青"
+          ],
+          "iso3": "POL"
+        },
+        {
+          "rank": 1464,
+          "name_zh": "Dominika Kulczyk",
+          "name_en": "Dominika Kulczyk",
+          "wealth_cny_100m": 225,
+          "wealth_usd_billion": 3,
+          "company_zh": "英国南非米勒酿酒公司",
+          "company_en": "SABMiller",
+          "residence_zh_raw": [
+            "波兰-华沙"
+          ],
+          "iso3": "POL"
+        },
+        {
+          "rank": 1625,
+          "name_zh": "Michal Solowow",
+          "name_en": "Michal Solowow",
+          "wealth_cny_100m": 205,
+          "wealth_usd_billion": 3,
+          "company_zh": "Synthos",
+          "company_en": "Synthos",
+          "residence_zh_raw": [
+            "波兰-基尔采"
+          ],
+          "iso3": "POL"
+        },
+        {
+          "rank": 1739,
+          "name_zh": "Sebastian Kulczyk",
+          "name_en": "Sebastian Kulczyk",
+          "wealth_cny_100m": 190,
+          "wealth_usd_billion": 3,
+          "company_zh": "英国南非米勒酿酒公司",
+          "company_en": "SABMiller",
+          "residence_zh_raw": [
+            "波兰-波兹南"
+          ],
+          "iso3": "POL"
+        },
+        {
+          "rank": 767,
+          "name_zh": "Maria Angelicoussis",
+          "name_en": "Maria Angelicoussis",
+          "wealth_cny_100m": 405,
+          "wealth_usd_billion": 6,
+          "company_zh": "AngelicoussisGroup",
+          "company_en": "Angelicoussis Group",
+          "residence_zh_raw": [
+            "希腊-雅典"
+          ],
+          "iso3": "GRC"
+        },
+        {
+          "rank": 1567,
+          "name_zh": "Marianna Latsis & family",
+          "name_en": "Marianna Latsis & family",
+          "wealth_cny_100m": 210,
+          "wealth_usd_billion": 3,
+          "company_zh": "HellenicPetroleum",
+          "company_en": "Hellenic Petroleum",
+          "residence_zh_raw": [
+            "希腊-雅典"
+          ],
+          "iso3": "GRC"
+        },
+        {
+          "rank": 1625,
+          "name_zh": "Anna Angelicoussis",
+          "name_en": "Anna Angelicoussis",
+          "wealth_cny_100m": 205,
+          "wealth_usd_billion": 3,
+          "company_zh": "Anna Angelicoussis Group",
+          "company_en": "Anna Angelicoussis Group",
+          "residence_zh_raw": [
+            "希腊-雅典"
+          ],
+          "iso3": "GRC"
+        },
+        {
+          "rank": 785,
+          "name_zh": "Murat Ulker & family",
+          "name_en": "Murat Ulker & family",
+          "wealth_cny_100m": 400,
+          "wealth_usd_billion": 6,
+          "company_zh": "YildizHolding",
+          "company_en": "Yildiz Holding",
+          "residence_zh_raw": [
+            "土耳其-伊斯坦布尔"
+          ],
+          "iso3": "TUR"
+        },
+        {
+          "rank": 963,
+          "name_zh": "Saban Cemil Kazanci",
+          "name_en": "Saban Cemil Kazanci",
+          "wealth_cny_100m": 330,
+          "wealth_usd_billion": 5,
+          "company_zh": "KazancıHolding",
+          "company_en": "Kazancı Holding",
+          "residence_zh_raw": [
+            "土耳其-伊斯坦布尔"
+          ],
+          "iso3": "TUR"
+        },
+        {
+          "rank": 1025,
+          "name_zh": "Feridun Gecgel",
+          "name_en": "Feridun Gecgel",
+          "wealth_cny_100m": 315,
+          "wealth_usd_billion": 5,
+          "company_zh": "Astor Enerji",
+          "company_en": "Astor Enerji",
+          "residence_zh_raw": [
+            "土耳其-安卡拉"
+          ],
+          "iso3": "TUR"
+        },
+        {
+          "rank": 1464,
+          "name_zh": "Mehmet Sinan Tara & family",
+          "name_en": "Mehmet Sinan Tara & family",
+          "wealth_cny_100m": 225,
+          "wealth_usd_billion": 3,
+          "company_zh": "ENKA",
+          "company_en": "ENKA",
+          "residence_zh_raw": [
+            "土耳其-伊斯坦布尔"
+          ],
+          "iso3": "TUR"
+        },
+        {
+          "rank": 1464,
+          "name_zh": "Vildan Gülcelik & Family",
+          "name_en": "Vildan Gülcelik & family",
+          "wealth_cny_100m": 225,
+          "wealth_usd_billion": 3,
+          "company_zh": "ENKA",
+          "company_en": "ENKA",
+          "residence_zh_raw": [
+            "土耳其-伊斯坦布尔"
+          ],
+          "iso3": "TUR"
+        },
+        {
+          "rank": 822,
+          "name_zh": "Antti Herlin",
+          "name_en": "Antti Herlin",
+          "wealth_cny_100m": 380,
+          "wealth_usd_billion": 5,
+          "company_zh": "KONE",
+          "company_en": "KONE",
+          "residence_zh_raw": [
+            "芬兰-基尔科努米"
+          ],
+          "iso3": "FIN"
+        },
+        {
+          "rank": 1862,
+          "name_zh": "Mika Anttonen",
+          "name_en": "Mika Anttonen",
+          "wealth_cny_100m": 175,
+          "wealth_usd_billion": 3,
+          "company_zh": "St1Group",
+          "company_en": "St1 Group",
+          "residence_zh_raw": [
+            "芬兰-赫尔辛基"
+          ],
+          "iso3": "FIN"
+        },
+        {
+          "rank": 2207,
+          "name_zh": "Ilkka Herlin",
+          "name_en": "Ilkka Herlin",
+          "wealth_cny_100m": 145,
+          "wealth_usd_billion": 2,
+          "company_zh": "KONE",
+          "company_en": "KONE",
+          "residence_zh_raw": [
+            "芬兰-埃斯波"
+          ],
+          "iso3": "FIN"
+        },
+        {
+          "rank": 2311,
+          "name_zh": "Ilona Herlin",
+          "name_en": "Ilona Herlin",
+          "wealth_cny_100m": 140,
+          "wealth_usd_billion": 2,
+          "company_zh": "KONE",
+          "company_en": "KONE",
+          "residence_zh_raw": [
+            "芬兰-埃斯波"
+          ],
+          "iso3": "FIN"
+        },
+        {
+          "rank": 2420,
+          "name_zh": "Antti Aarnio-Wihuri",
+          "name_en": "Antti Aarnio-Wihuri",
+          "wealth_cny_100m": 130,
+          "wealth_usd_billion": 2,
+          "company_zh": "WihuriGroup",
+          "company_en": "Wihuri Group",
+          "residence_zh_raw": [
+            "芬兰-赫尔辛基"
+          ],
+          "iso3": "FIN"
+        },
+        {
+          "rank": 863,
+          "name_zh": "Maria Fernanda Amorim & family",
+          "name_en": "Maria Fernanda Amorim & family",
+          "wealth_cny_100m": 365,
+          "wealth_usd_billion": 5,
+          "company_zh": "GalpEnergia",
+          "company_en": "Galp Energia",
+          "residence_zh_raw": [
+            "葡萄牙-基里约"
+          ],
+          "iso3": "PRT"
+        },
+        {
+          "rank": 871,
+          "name_zh": "Hamad Bin Jassim Bin Jaber Al Thani",
+          "name_en": "Hamad Bin Jassim Bin Jaber Al Thani",
+          "wealth_cny_100m": 355,
+          "wealth_usd_billion": 5,
+          "company_zh": "DeutscheBank",
+          "company_en": "Deutsche Bank",
+          "residence_zh_raw": [
+            "卡塔尔-多哈"
+          ],
+          "iso3": "QAT"
+        },
+        {
+          "rank": 3475,
+          "name_zh": "Faisal Bin Qassim Al Thani",
+          "name_en": "Faisal Bin Qassim Al Thani",
+          "wealth_cny_100m": 85,
+          "wealth_usd_billion": 1,
+          "company_zh": "AamalCo",
+          "company_en": "Aamal Co",
+          "residence_zh_raw": [
+            "卡塔尔-多哈"
+          ],
+          "iso3": "QAT"
+        },
+        {
+          "rank": 1195,
+          "name_zh": "Kommer Damen",
+          "name_en": "Kommer Damen",
+          "wealth_cny_100m": 275,
+          "wealth_usd_billion": 4,
+          "company_zh": "DamenShipyards",
+          "company_en": "Damen Shipyards",
+          "residence_zh_raw": [
+            "荷兰-荷兰-戈林切姆"
+          ],
+          "iso3": "NLD"
+        },
+        {
+          "rank": 1419,
+          "name_zh": "Arnout Schuijff",
+          "name_en": "Arnout Schuijff",
+          "wealth_cny_100m": 230,
+          "wealth_usd_billion": 3,
+          "company_zh": "Adyen",
+          "company_en": "Adyen",
+          "residence_zh_raw": [
+            "尼德兰-加德满都"
+          ],
+          "iso3": "NLD"
+        },
+        {
+          "rank": 1739,
+          "name_zh": "John de Mol",
+          "name_en": "John De Mol",
+          "wealth_cny_100m": 190,
+          "wealth_usd_billion": 3,
+          "company_zh": "Endemol",
+          "company_en": "Endemol",
+          "residence_zh_raw": [
+            "荷兰-布拉里库姆"
+          ],
+          "iso3": "NLD"
+        },
+        {
+          "rank": 1862,
+          "name_zh": "Robert Defares",
+          "name_en": "Robert Defares",
+          "wealth_cny_100m": 175,
+          "wealth_usd_billion": 3,
+          "company_zh": "IMC",
+          "company_en": "IMC",
+          "residence_zh_raw": [
+            "荷兰-阿姆斯特丹"
+          ],
+          "iso3": "NLD"
+        },
+        {
+          "rank": 1862,
+          "name_zh": "Lesley Bamberger",
+          "name_en": "Lesley Bamberger",
+          "wealth_cny_100m": 175,
+          "wealth_usd_billion": 3,
+          "company_zh": "KroonenbergGroep",
+          "company_en": "Kroonenberg Groep",
+          "residence_zh_raw": [
+            "尼德兰-加德满都"
+          ],
+          "iso3": "NLD"
+        },
+        {
+          "rank": 1254,
+          "name_zh": "Issad Rebrab",
+          "name_en": "Issad Rebrab",
+          "wealth_cny_100m": 260,
+          "wealth_usd_billion": 4,
+          "company_zh": "Cevital",
+          "company_en": "Cevital",
+          "residence_zh_raw": [
+            "阿尔及利亚 卡比利安-贝贾亚"
+          ],
+          "iso3": "DZA"
+        },
+        {
+          "rank": 1514,
+          "name_zh": "Najib Mikati",
+          "name_en": "Najib Mikati",
+          "wealth_cny_100m": 215,
+          "wealth_usd_billion": 3,
+          "company_zh": "MTN",
+          "company_en": "MTN",
+          "residence_zh_raw": [
+            "黎巴嫩-贝鲁特"
+          ],
+          "iso3": "LBN"
+        },
+        {
+          "rank": 1514,
+          "name_zh": "Taha Mikati",
+          "name_en": "Taha Mikati",
+          "wealth_cny_100m": 215,
+          "wealth_usd_billion": 3,
+          "company_zh": "MTN",
+          "company_en": "MTN",
+          "residence_zh_raw": [
+            "黎巴嫩-贝鲁特"
+          ],
+          "iso3": "LBN"
+        },
+        {
+          "rank": 1514,
+          "name_zh": "Kiril Domuschiev",
+          "name_en": "Kiril Domuschiev",
+          "wealth_cny_100m": 215,
+          "wealth_usd_billion": 3,
+          "company_zh": "AdvanceProperties",
+          "company_en": "Advance Properties",
+          "residence_zh_raw": [
+            "保加利亚-索菲亚"
+          ],
+          "iso3": "BGR"
+        },
+        {
+          "rank": 1514,
+          "name_zh": "Sergey Dmitriev",
+          "name_en": "Sergey Dmitriev",
+          "wealth_cny_100m": 215,
+          "wealth_usd_billion": 3,
+          "company_zh": "JetBrains",
+          "company_en": "JetBrains",
+          "residence_zh_raw": [
+            "塞浦路斯-Paralimni"
+          ],
+          "iso3": "CYP"
+        },
+        {
+          "rank": 2559,
+          "name_zh": "Valentin Kipyatkov",
+          "name_en": "Valentin Kipyatkov",
+          "wealth_cny_100m": 125,
+          "wealth_usd_billion": 2,
+          "company_zh": "JetBrains",
+          "company_en": "JetBrains",
+          "residence_zh_raw": [
+            "塞浦路斯-Peyia"
+          ],
+          "iso3": "CYP"
+        },
+        {
+          "rank": 1625,
+          "name_zh": "Dermot Desmond",
+          "name_en": "Dermot Desmond",
+          "wealth_cny_100m": 205,
+          "wealth_usd_billion": 3,
+          "company_zh": "InternationalInvestment&Underwriting",
+          "company_en": "International Investment & Underwriting",
+          "residence_zh_raw": [
+            "爱尔兰-都柏林"
+          ],
+          "iso3": "IRL"
+        },
+        {
+          "rank": 1689,
+          "name_zh": "Denis O'Brien",
+          "name_en": "Denis O'Brien",
+          "wealth_cny_100m": 195,
+          "wealth_usd_billion": 3,
+          "company_zh": "Digicel",
+          "company_en": "Digicel",
+          "residence_zh_raw": [
+            "爱尔兰-都柏林"
+          ],
+          "iso3": "IRL"
+        },
+        {
+          "rank": 1689,
+          "name_zh": "John Magnier",
+          "name_en": "John Magnier",
+          "wealth_cny_100m": 195,
+          "wealth_usd_billion": 3,
+          "company_zh": "BarchesterHealthcare",
+          "company_en": "Barchester Healthcare",
+          "residence_zh_raw": [
+            "爱尔兰-县蒂佩里-费特哈德"
+          ],
+          "iso3": "IRL"
+        },
+        {
+          "rank": 1862,
+          "name_zh": "John Dorrance III",
+          "name_en": "John Dorrance III",
+          "wealth_cny_100m": 175,
+          "wealth_usd_billion": 3,
+          "company_zh": "CampbellSoup",
+          "company_en": "Campbell Soup",
+          "residence_zh_raw": [
+            "爱尔兰-都柏林"
+          ],
+          "iso3": "IRL"
+        },
+        {
+          "rank": 1862,
+          "name_zh": "Eugene Murtagh",
+          "name_en": "Eugene Murtagh",
+          "wealth_cny_100m": 175,
+          "wealth_usd_billion": 3,
+          "company_zh": "Kingspan",
+          "company_en": "Kingspan",
+          "residence_zh_raw": [
+            "爱尔兰-都柏林"
+          ],
+          "iso3": "IRL"
+        },
+        {
+          "rank": 1689,
+          "name_zh": "Dragos Paval",
+          "name_en": "Dragos Paval",
+          "wealth_cny_100m": 195,
+          "wealth_usd_billion": 3,
+          "company_zh": "Dedeman",
+          "company_en": "Dedeman",
+          "residence_zh_raw": [
+            "罗马尼亚-巴克乌"
+          ],
+          "iso3": "ROU"
+        },
+        {
+          "rank": 2559,
+          "name_zh": "Adrian Paval",
+          "name_en": "Adrian Paval",
+          "wealth_cny_100m": 125,
+          "wealth_usd_billion": 2,
+          "company_zh": "Dedeman",
+          "company_en": "Dedeman",
+          "residence_zh_raw": [
+            "罗马尼亚-巴克乌"
+          ],
+          "iso3": "ROU"
+        },
+        {
+          "rank": 2559,
+          "name_zh": "Ion Tiriac",
+          "name_en": "Ion Tiriac",
+          "wealth_cny_100m": 125,
+          "wealth_usd_billion": 2,
+          "company_zh": "UniCreditTiraicBank",
+          "company_en": "UniCredit Tiraic Bank",
+          "residence_zh_raw": [
+            "罗马尼亚-布查布加勒斯特"
+          ],
+          "iso3": "ROU"
+        },
+        {
+          "rank": 1952,
+          "name_zh": "Mohammed Dewji",
+          "name_en": "Mohammed Dewji",
+          "wealth_cny_100m": 170,
+          "wealth_usd_billion": 2,
+          "company_zh": "METL",
+          "company_en": "METL",
+          "residence_zh_raw": [
+            "坦桑尼亚-达累斯萨拉姆"
+          ],
+          "iso3": "TZA"
+        },
+        {
+          "rank": 2134,
+          "name_zh": "Patrik Tkac",
+          "name_en": "Patrik Tkac",
+          "wealth_cny_100m": 155,
+          "wealth_usd_billion": 2,
+          "company_zh": "EPH",
+          "company_en": "EPH",
+          "residence_zh_raw": [
+            "斯洛伐克-布拉迪斯拉发"
+          ],
+          "iso3": "SVK"
+        },
+        {
+          "rank": 2311,
+          "name_zh": "Jaroslav Hascak",
+          "name_en": "Jaroslav Hascak",
+          "wealth_cny_100m": 140,
+          "wealth_usd_billion": 2,
+          "company_zh": "PentaInvestments",
+          "company_en": "Penta Investments",
+          "residence_zh_raw": [
+            "斯洛伐克-布拉迪斯拉发"
+          ],
+          "iso3": "SVK"
+        },
+        {
+          "rank": 3635,
+          "name_zh": "Ivan Chrenko",
+          "name_en": "Ivan Chrenko",
+          "wealth_cny_100m": 75,
+          "wealth_usd_billion": 1,
+          "company_zh": "HBReavis",
+          "company_en": "HB Reavis",
+          "residence_zh_raw": [
+            "斯洛伐克-布拉迪斯拉发"
+          ],
+          "iso3": "SVK"
+        },
+        {
+          "rank": 2311,
+          "name_zh": "Sandor Csanyi",
+          "name_en": "Sandor Csanyi",
+          "wealth_cny_100m": 140,
+          "wealth_usd_billion": 2,
+          "company_zh": "OTPBank",
+          "company_en": "OTP Bank",
+          "residence_zh_raw": [
+            "匈牙利-布达佩斯"
+          ],
+          "iso3": "HUN"
+        },
+        {
+          "rank": 2420,
+          "name_zh": "Tibor Veres",
+          "name_en": "Tibor Veres",
+          "wealth_cny_100m": 130,
+          "wealth_usd_billion": 2,
+          "company_zh": "Wallis Group",
+          "company_en": "Wallis Group",
+          "residence_zh_raw": [
+            "匈牙利-布达佩斯"
+          ],
+          "iso3": "HUN"
+        },
+        {
+          "rank": 2690,
+          "name_zh": "Zsolt Felcsuti",
+          "name_en": "Zsolt Felcsuti",
+          "wealth_cny_100m": 120,
+          "wealth_usd_billion": 2,
+          "company_zh": "MPFIndustry",
+          "company_en": "MPF Industry",
+          "residence_zh_raw": [
+            "匈牙利-布达佩斯"
+          ],
+          "iso3": "HUN"
+        },
+        {
+          "rank": 2311,
+          "name_zh": "Binod Chaudhary",
+          "name_en": "Binod Chaudhary",
+          "wealth_cny_100m": 140,
+          "wealth_usd_billion": 2,
+          "company_zh": "ChaudharyGroup",
+          "company_en": "Chaudhary Group",
+          "residence_zh_raw": [
+            "尼泊尔-加德满都"
+          ],
+          "iso3": "NPL"
+        },
+        {
+          "rank": 2559,
+          "name_zh": "Ruben Vardanyan",
+          "name_en": "Ruben Vardanyan",
+          "wealth_cny_100m": 125,
+          "wealth_usd_billion": 2,
+          "company_zh": "Investments",
+          "company_en": "Investments",
+          "residence_zh_raw": [
+            "亚美尼亚-Goris"
+          ],
+          "iso3": "ARM"
+        },
+        {
+          "rank": 2816,
+          "name_zh": "Othman Benjelloun",
+          "name_en": "Othman Benjelloun",
+          "wealth_cny_100m": 110,
+          "wealth_usd_billion": 2,
+          "company_zh": "BMCEBank",
+          "company_en": "BMCE Bank",
+          "residence_zh_raw": [
+            "摩洛哥-卡萨布兰卡"
+          ],
+          "iso3": "MAR"
+        },
+        {
+          "rank": 3138,
+          "name_zh": "Aziz Akhannouch",
+          "name_en": "Aziz Akhannouch",
+          "wealth_cny_100m": 100,
+          "wealth_usd_billion": 1,
+          "company_zh": "AkwaGroup",
+          "company_en": "Akwa Group",
+          "residence_zh_raw": [
+            "摩洛哥-卡萨布兰卡"
+          ],
+          "iso3": "MAR"
+        },
+        {
+          "rank": 2988,
+          "name_zh": "Stanley Motta",
+          "name_en": "Stanley Motta",
+          "wealth_cny_100m": 105,
+          "wealth_usd_billion": 2,
+          "company_zh": "Copa Holdings",
+          "company_en": "Copa Holdings",
+          "residence_zh_raw": [
+            "巴拿马-巴拿马城"
+          ],
+          "iso3": "PAN"
+        },
+        {
+          "rank": 2988,
+          "name_zh": "Samir Mane",
+          "name_en": "Samir Mane",
+          "wealth_cny_100m": 105,
+          "wealth_usd_billion": 2,
+          "company_zh": "Balfin Group",
+          "company_en": "Balfin Group",
+          "residence_zh_raw": [
+            "阿尔巴尼亚-地拉那"
+          ],
+          "iso3": "ALB"
+        },
+        {
+          "rank": 3138,
+          "name_zh": "Christoph Zeller",
+          "name_en": "Christoph Zeller",
+          "wealth_cny_100m": 100,
+          "wealth_usd_billion": 1,
+          "company_zh": "IvoclarVivadent",
+          "company_en": "Ivoclar Vivadent",
+          "residence_zh_raw": [
+            "列支敦士登-瓦杜兹"
+          ],
+          "iso3": "LIE"
+        },
+        {
+          "rank": 3872,
+          "name_zh": "Kutayba Alghanim",
+          "name_en": "Kutayba Alghanim",
+          "wealth_cny_100m": 70,
+          "wealth_usd_billion": 1,
+          "company_zh": "AlghanimIndustries",
+          "company_en": "Alghanim Industries",
+          "residence_zh_raw": [
+            "科威特-科威特城"
+          ],
+          "iso3": "KWT"
         }
       ]
     }

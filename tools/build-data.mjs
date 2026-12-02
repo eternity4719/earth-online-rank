@@ -1,6 +1,9 @@
-// 把 data/raw 下整理好的 JSON 压成网页用的一份 site/data.json。
+// 把 data/raw 下整理好的 JSON 压成网页用的文件：
+//   site/data.json     全世界、中国各省、国家列表、全球富豪榜
+//   site/c/<ISO3>.json 每个可选国家一份：收入和财富分布、生命表、本国富豪榜，网页选到哪国才加载
+//   site/globe.json    首屏点阵地球的陆地光点
 // 只读 data/raw 里入库的派生文件，不联网。跑法：node tools/build-data.mjs
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -8,6 +11,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const raw = (p) => JSON.parse(readFileSync(join(root, 'data/raw', p), 'utf8'));
 
 const wid = raw('income-wealth/wid-thresholds.json');
+const widC = raw('countries/wid-countries.json').countries;
+const wppC = raw('countries/wpp-countries.json').countries;
 const nbs = raw('income-wealth/nbs-income-2025.json');
 const cohort = raw('life-population/un_wpp_cohort_survival_to_2026.json');
 const period = raw('life-population/un_wpp_period_life_tables_single_age.json');
@@ -19,47 +24,51 @@ const wbGni = raw('worldbank/NY.GNP.PCAP.PP.CD.json');
 const wbPop = raw('worldbank/SP.POP.TOTL.json');
 const wbCountries = raw('worldbank/countries.json');
 
-// ---------- 收入、财富分位门槛 ----------
-const thresholds = (region, variable, year) => {
+const BIRTH0 = 1926; // 存活率数组从这一年出生算起，到 2008 年
+const AGE0 = 18;     // 剩余寿命数组从 18 岁算起，到 100 岁
+
+// ---------- 全世界的分布 ----------
+const th = (region, variable, year) => {
   const s = wid.series[region][variable][year];
   if (!s) throw new Error(`WID 缺 ${region} ${variable} ${year}`);
-  return s.thresholds.map(([p, v]) => [p, Math.round(v * 100) / 100]);
+  return s.thresholds.map(([p, v]) => [p, Number(v.toPrecision(5))]);
 };
-const dist = {
-  income: {
-    variable: 'tdiinc992j', year: 2024,
-    CN: thresholds('CN', 'tdiinc992j', '2024'),
-    'WO-PPP': thresholds('WO-PPP', 'tdiinc992j', '2024'),
-    'WO-MER': thresholds('WO-MER', 'tdiinc992j', '2024'),
-  },
-  wealth: {
-    variable: 'thweal992j', year: 2024,
-    CN: thresholds('CN', 'thweal992j', '2024'),
-    'WO-PPP': thresholds('WO-PPP', 'thweal992j', '2024'),
-    'WO-MER': thresholds('WO-MER', 'thweal992j', '2024'),
-  },
-  priceYear: 2025,
-  // 1 美元折多少元，2025 年
-  cnyPerUsd: { PPP: wid.conversion.xlcusp999i['2025'], MER: wid.conversion.xlcusx999i['2025'] },
-  // WID 的 20 岁以上成年人数，2025 年
-  adults: { CN: wid.aggregates.CN.npopul992i['2025'], WO: wid.aggregates['WO-PPP'].npopul992i['2025'] },
+const cohortArr = (reg, sex) => Array.from({ length: 2008 - BIRTH0 + 1 }, (_, i) => cohort.data[reg][sex][BIRTH0 + i].survival);
+const exArr = (reg, sex) => period.data[reg][sex]['2026'].ex.slice(AGE0).map((x) => Math.round(x * 10) / 10);
+const SEXES = ['male', 'female', 'both'];
+const world = {
+  pretax: { PPP: th('WO-PPP', 'tptinc992j', '2025'), MER: th('WO-MER', 'tptinc992j', '2025') },
+  wealth: { PPP: th('WO-PPP', 'thweal992j', '2024'), MER: th('WO-MER', 'thweal992j', '2024') },
+  adults: wid.aggregates['WO-PPP'].npopul992i['2025'],
+  surv: Object.fromEntries(SEXES.map((s) => [s, cohortArr('WORLD', s)])),
+  ex: Object.fromEntries(SEXES.map((s) => [s, exArr('WORLD', s)])),
 };
 
-// ---------- 省份 ----------
-// 方块图坐标 [列, 行]，按大致地理位置排；台港澳没有统计局分省数据，只放方块和首富
+// ---------- 富豪条目 ----------
+const richOf = (e) => ({
+  zh: e.name_zh, en: e.name_en ?? e.name_zh,
+  cny: e.wealth_cny_100m * 1e8,
+  usd: e.wealth_usd_billion != null ? e.wealth_usd_billion * 1e9 : e.wealth_usd_million * 1e6,
+  coZh: e.company_zh ?? '', coEn: e.company_en ?? e.company_zh ?? '',
+});
+
+// ---------- 中国各省 ----------
+// [简称, 英文名, 方块列, 方块行]；台港澳没有统计局分省数据，只放方块和首富
 const PROV = {
-  '110000': ['北京', 6, 2], '120000': ['天津', 6, 3], '130000': ['河北', 5, 3], '140000': ['山西', 5, 2],
-  '150000': ['内蒙古', 5, 1], '210000': ['辽宁', 7, 2], '220000': ['吉林', 7, 1], '230000': ['黑龙江', 8, 0],
-  '310000': ['上海', 8, 6], '320000': ['江苏', 7, 5], '330000': ['浙江', 7, 6], '340000': ['安徽', 6, 5],
-  '350000': ['福建', 6, 7], '360000': ['江西', 6, 6], '370000': ['山东', 6, 4], '410000': ['河南', 5, 4],
-  '420000': ['湖北', 5, 5], '430000': ['湖南', 5, 6], '440000': ['广东', 5, 7], '450000': ['广西', 4, 6],
-  '460000': ['海南', 4, 8], '500000': ['重庆', 4, 4], '510000': ['四川', 3, 4], '520000': ['贵州', 4, 5],
-  '530000': ['云南', 3, 5], '540000': ['西藏', 1, 3], '610000': ['陕西', 4, 3], '620000': ['甘肃', 3, 2],
-  '630000': ['青海', 2, 3], '640000': ['宁夏', 4, 2], '650000': ['新疆', 2, 2],
-  '710000': ['台湾', 7, 7], '810000': ['香港', 6, 8], '820000': ['澳门', 5, 8],
+  '110000': ['北京', 'Beijing', 6, 2], '120000': ['天津', 'Tianjin', 6, 3], '130000': ['河北', 'Hebei', 5, 3],
+  '140000': ['山西', 'Shanxi', 5, 2], '150000': ['内蒙古', 'Inner Mongolia', 5, 1], '210000': ['辽宁', 'Liaoning', 7, 2],
+  '220000': ['吉林', 'Jilin', 7, 1], '230000': ['黑龙江', 'Heilongjiang', 8, 0], '310000': ['上海', 'Shanghai', 8, 6],
+  '320000': ['江苏', 'Jiangsu', 7, 5], '330000': ['浙江', 'Zhejiang', 7, 6], '340000': ['安徽', 'Anhui', 6, 5],
+  '350000': ['福建', 'Fujian', 6, 7], '360000': ['江西', 'Jiangxi', 6, 6], '370000': ['山东', 'Shandong', 6, 4],
+  '410000': ['河南', 'Henan', 5, 4], '420000': ['湖北', 'Hubei', 5, 5], '430000': ['湖南', 'Hunan', 5, 6],
+  '440000': ['广东', 'Guangdong', 5, 7], '450000': ['广西', 'Guangxi', 4, 6], '460000': ['海南', 'Hainan', 4, 8],
+  '500000': ['重庆', 'Chongqing', 4, 4], '510000': ['四川', 'Sichuan', 3, 4], '520000': ['贵州', 'Guizhou', 4, 5],
+  '530000': ['云南', 'Yunnan', 3, 5], '540000': ['西藏', 'Xizang', 1, 3], '610000': ['陕西', 'Shaanxi', 4, 3],
+  '620000': ['甘肃', 'Gansu', 3, 2], '630000': ['青海', 'Qinghai', 2, 3], '640000': ['宁夏', 'Ningxia', 4, 2],
+  '650000': ['新疆', 'Xinjiang', 2, 2], '710000': ['台湾', 'Taiwan', 7, 7], '810000': ['香港', 'Hong Kong', 6, 8],
+  '820000': ['澳门', 'Macao', 5, 8],
 };
-
-// 省会（首府）的大致经纬度 [纬度, 经度]，只用来让地球转过去、打锁定标记
+// 省会（首府）的大致经纬度，只用来让地球转过去、打锁定标记
 const CAPITAL = {
   '110000': [39.9, 116.4], '120000': [39.1, 117.2], '130000': [38.0, 114.5], '140000': [37.9, 112.5],
   '150000': [40.8, 111.7], '210000': [41.8, 123.4], '220000': [43.9, 125.3], '230000': [45.8, 126.6],
@@ -71,49 +80,27 @@ const CAPITAL = {
   '630000': [36.6, 101.8], '640000': [38.5, 106.3], '650000': [43.8, 87.6],
   '710000': [25.0, 121.5], '810000': [22.3, 114.2], '820000': [22.2, 113.5],
 };
-
 const natMean = nbs.national_2025.mean.all;
 const popByCode = Object.fromEntries(provPop.provinces.map((p) => [p.region_code.slice(0, 6), p]));
 const lifeByCode = Object.fromEntries(provLife.provinces.map((p) => [p.region_code.slice(0, 6), p]));
-
 const richProv = {};
-for (const e of rich.hurun_china_2026_province_top.entries) {
-  (richProv[e.province] ??= []).push(e);
-}
-const richEntry = (e) => ({
-  name: e.name_zh, wealth: e.wealth_cny_100m * 1e8, rank: e.rank,
-  company: e.company_zh, residence: (e.residence_zh_raw ?? [e.residence_zh]).filter(Boolean)[0] ?? '',
-});
+for (const e of rich.hurun_china_2026_province_top.entries) (richProv[e.province] ??= []).push(richOf(e));
 
-const provinces = Object.entries(PROV).map(([code, [short, col, row]]) => {
+const provinces = Object.entries(PROV).map(([code, [zh, en, col, row]]) => {
   const inc = nbs.provinces.find((p) => p.code === code);
   const pop = popByCode[code];
-  const life = lifeByCode[code];
   return {
-    code, short, col, row, lat: CAPITAL[code][0], lon: CAPITAL[code][1],
-    name: inc?.name ?? pop?.region ?? short,
+    code, zh, en, col, row, lat: CAPITAL[code][0], lon: CAPITAL[code][1],
     incomeMean: inc ? inc['2025'].all : null,
     incomeRatio: inc ? Math.round((inc['2025'].all / natMean) * 10000) / 10000 : null,
     pop: pop ? pop.year_end_resident_population_10k['2025'] * 1e4 : null,
     adults: pop ? Math.round(pop.adult18plus_2025_est_10k * 1e4) : null,
-    lifeExp2020: life?.['2020']?.both ?? null,
-    richest: (richProv[short] ?? []).map(richEntry),
+    lifeExp2020: lifeByCode[code]?.['2020']?.both ?? null,
+    richest: richProv[zh] ?? [],
   };
 });
-const missingRich = provinces.filter((p) => !p.richest.length).map((p) => p.short);
 
-// ---------- 存活与预期寿命 ----------
-const surv = {};
-const ex = {};
-for (const reg of ['WORLD', 'CHN']) {
-  for (const sex of ['male', 'female', 'both']) {
-    surv[`${reg}.${sex}`] = Object.fromEntries(
-      Object.entries(cohort.data[reg][sex]).map(([y, v]) => [y, v.survival]));
-    ex[`${reg}.${sex}`] = period.data[reg][sex]['2026'].ex.map((x) => Math.round(x * 10) / 10);
-  }
-}
-
-// ---------- 世界各国 ----------
+// ---------- 国家列表 ----------
 const latest = (j) => {
   const by = {};
   for (const r of j[1]) {
@@ -125,43 +112,86 @@ const latest = (j) => {
 };
 const gni = latest(wbGni);
 const popW = latest(wbPop);
-const countries = wbCountries[1]
-  .filter((c) => c.region.id && c.region.id !== 'NA' && c.latitude && c.longitude)
-  .map((c) => ({
-    iso3: c.id, name: c.name, region: c.region.id,
-    lat: +c.latitude, lon: +c.longitude,
-    gni: gni[c.id]?.value ?? null, gniYear: gni[c.id]?.year ?? null,
-    pop: popW[c.id]?.value ?? null,
-  }));
-const regionNames =Object.fromEntries(wbCountries[1].filter((c) => c.region.id && c.region.id !== 'NA').map((c) => [c.region.id, c.region.value]));
-
-// ---------- 首富 ----------
-const richOut = {
-  world: rich.hurun_global_2026.entries.slice(0, 10).map(richEntry),
-  china: rich.hurun_china_2026_mainland_residence_top10.entries.map(richEntry),
-  source: {
-    world: { title: rich.hurun_global_2026.title, url: 'https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=global' },
-    china: { title: rich.hurun_china_2026_mainland_residence_top10.title, url: 'https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich' },
-    province: { title: rich.hurun_china_2026_province_top.title, url: 'https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=rich' },
-  },
+const wb = Object.fromEntries(wbCountries[1].filter((c) => c.region.id && c.region.id !== 'NA').map((c) => [c.id, c]));
+// 世界银行国家表里没有的几处，补中文名、首府坐标（只用于地球定位）
+const EXTRA = {
+  TWN: { zh: '中国台湾', lat: 25.03, lon: 121.56, region: 'EAS' },
+  AIA: { zh: '安圭拉', lat: 18.22, lon: -63.05, region: 'LCN' },
+  BES: { zh: '荷兰加勒比区', lat: 12.15, lon: -68.27, region: 'LCN' },
+  GGY: { zh: '根西', lat: 49.45, lon: -2.54, region: 'ECS' },
+  JEY: { zh: '泽西', lat: 49.19, lon: -2.11, region: 'ECS' },
+  MSR: { zh: '蒙特塞拉特', lat: 16.74, lon: -62.19, region: 'LCN' },
 };
+const REGION_EN = {
+  EAS: 'East Asia & Pacific', ECS: 'Europe & Central Asia', LCN: 'Latin America & Caribbean',
+  MEA: 'Middle East, North Africa, Afghanistan & Pakistan', NAC: 'North America', SAS: 'South Asia', SSF: 'Sub-Saharan Africa',
+};
+const regions = Object.fromEntries(Object.entries(REGION_EN).map(([id, en]) => [id, { en, zh: Object.values(wb).find((c) => c.region.id === id)?.region.value ?? en }]));
+
+// WID 的英文国名有些是统计口径的写法，换成常用叫法
+const EN_FIX = {
+  USA: 'United States', SWZ: 'Eswatini', KOR: 'South Korea', PRK: 'North Korea', LAO: 'Laos', VNM: 'Vietnam',
+  RUS: 'Russia', SYR: 'Syria', BRN: 'Brunei', CIV: "Côte d'Ivoire", COG: 'Congo (Brazzaville)', COD: 'DR Congo',
+  IRN: 'Iran', TUR: 'Türkiye', CZE: 'Czechia', MAC: 'Macao', HKG: 'Hong Kong',
+};
+const isos = new Set([...Object.keys(wb), ...Object.keys(widC)]);
+const countries = [...isos].map((iso) => {
+  const w = wb[iso];
+  const x = EXTRA[iso] ?? {};
+  return {
+    iso3: iso, iso2: w?.iso2Code ?? widC[iso]?.iso2 ?? null,
+    zh: w?.name ?? x.zh ?? widC[iso]?.name_en ?? iso,
+    en: EN_FIX[iso] ?? widC[iso]?.name_en ?? wppC[iso]?.name_en ?? w?.name ?? iso,
+    region: w?.region.id ?? x.region ?? null,
+    lat: w?.latitude ? +w.latitude : x.lat ?? null,
+    lon: w?.longitude ? +w.longitude : x.lon ?? null,
+    gni: gni[iso]?.value ?? null, gniYear: gni[iso]?.year ?? null,
+    pop: popW[iso]?.value ?? null,
+    // 可选作「国服」：WID 有收入财富分布、WPP 有生命表
+    sel: Boolean(widC[iso] && wppC[iso]),
+  };
+}).filter((c) => c.lat != null);
+const noZh = countries.filter((c) => c.sel && c.zh === c.en).map((c) => c.iso3);
+
+// ---------- 每个国家一份 ----------
+const byCountryRich = {};
+for (const e of rich.hurun_global_2026_by_country.entries) (byCountryRich[e.iso3] ??= []).push(richOf(e));
+byCountryRich.CHN = rich.hurun_china_2026_mainland_residence_top10.entries.map(richOf);
+
+rmSync(join(root, 'site/c'), { recursive: true, force: true });
+mkdirSync(join(root, 'site/c'));
+let written = 0;
+let bytes = 0;
+for (const c of countries.filter((x) => x.sel)) {
+  const w = widC[c.iso3];
+  const p = wppC[c.iso3];
+  const file = {
+    iso3: c.iso3, cur: w.currency, ppp: w.ppp, mer: w.mer, adults: w.adults,
+    pretax: w.pretax.th, pretaxYear: w.pretax.year,
+    wealth: w.wealth?.th ?? null, wealthYear: w.wealth?.year ?? null,
+    surv: p.surv, ex: p.ex2026,
+    rich: byCountryRich[c.iso3] ?? [],
+    richSource: c.iso3 === 'CHN' ? 'hurun-china' : 'hurun-global',
+  };
+  const s = JSON.stringify(file);
+  writeFileSync(join(root, `site/c/${c.iso3}.json`), s);
+  written++;
+  bytes += s.length;
+}
 
 const out = {
   built: new Date().toISOString().slice(0, 10),
-  dist,
+  priceYear: 2025, birth0: BIRTH0, age0: AGE0, lifeYear: 2026,
+  world,
   nbs: { natMean, natMedian: nbs.national_2025.median.all, year: 2025 },
-  provinces,
-  life: { surv, ex, year: 2026 },
+  provinces, countries, regions,
+  rich: { world: rich.hurun_global_2026.entries.map(richOf) },
   population: {
     // 页头在线人数按这两个年中值匀速推算
     worldMid2026: wpp.total_population_july1.WORLD['2026'].total,
     worldMid2027: wpp.total_population_july1.WORLD['2027'].total,
-    chinaTotal: provPop.national.year_end_total_population_10k['2025']['年末总人口 (万人)'] * 1e4,
   },
-  countries, regionNames,
-  rich: richOut,
 };
-
 writeFileSync(join(root, 'site/data.json'), JSON.stringify(out));
 
 // ---------- 点阵地球 ----------
@@ -201,9 +231,11 @@ for (let i = 0; i < N; i++) {
   if (onLand(lon, lat)) pts.push(Math.round(lat * 10), Math.round(lon * 10));
 }
 writeFileSync(join(root, 'site/globe.json'), JSON.stringify(pts));
-console.log(`site/globe.json ${(readFileSync(join(root, 'site/globe.json')).length / 1024).toFixed(0)} KB：${pts.length / 2} 个陆地光点`);
-const kb = (readFileSync(join(root, 'site/data.json')).length / 1024).toFixed(0);
-console.log(`site/data.json ${kb} KB：${provinces.length} 个省级方块，${countries.length} 个国家和地区`);
-console.log(`有 GNI 的国家 ${countries.filter((c) => c.gni).length} 个；没有首富的省份：${missingRich.join('、') || '无'}`);
-const noLife = provinces.filter((p) => p.incomeMean && p.lifeExp2020 == null).map((p) => p.short);
-if (noLife.length) console.log(`没取到 2020 年预期寿命：${noLife.join('、')}`);
+
+const kb = (f) => (readFileSync(join(root, f)).length / 1024).toFixed(0);
+console.log(`site/data.json ${kb('site/data.json')} KB：${provinces.length} 个省级方块，${countries.length} 个国家和地区（${countries.filter((c) => c.gni).length} 个有 GNI）`);
+console.log(`site/c/ ${written} 个国家文件，平均 ${(bytes / written / 1024).toFixed(1)} KB；有本国富豪榜的 ${Object.keys(byCountryRich).length} 个`);
+console.log(`site/globe.json ${kb('site/globe.json')} KB：${pts.length / 2} 个陆地光点`);
+if (noZh.length) console.log(`没有中文名、显示成英文的国家：${noZh.join(' ')}`);
+const noRichProv = provinces.filter((p) => !p.richest.length).map((p) => p.zh);
+console.log(`没有人上榜的省份：${noRichProv.join('、') || '无'}`);

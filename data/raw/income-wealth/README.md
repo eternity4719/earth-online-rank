@@ -37,7 +37,7 @@
 
 - **变量**
   - `tptinc992j`：税前国民收入（pre-tax national income）。这是国民账户口径，把企业留存利润、自有住房的虚拟租金等都分摊到个人头上，所以比「工资条上的数」宽很多。养老金按领取算。
-  - `tdiinc992j`：税后可支配收入（post-tax disposable income），扣税、加转移支付后的口径。
+  - `tdiinc992j`：税后国民收入（post-tax national income），扣税、加现金转移，**还把政府的教育医疗等公共支出摊到个人头上**。WID 变量说明：「diinc (=) post-tax national income」，真正的税后可支配收入是 `cainc`。2026-12-02 更正：这里原来误写成「税后可支配收入」，网站也因此改用税前收入 `tptinc992j` 来比，见 `data/raw/countries/README.md`。
   - `thweal992j`：个人净财富（net personal wealth），等于房产土地等非金融资产加存款股票等金融资产，减去负债。
   - 首字母 `t` = 分位门槛（threshold）。`992` = 20 岁以上成年人。`j` = 夫妻平分（equal-split），夫妻俩的收入或财富相加后各算一半。
 - **分位**：127 个广义分位 p0…p99、p99.1…p99.9、p99.91…p99.99、p99.991…p99.999。批量文件里写成 `pXpY` 形式（比如 `p50p51`、`p99.9p99.91`），门槛值只看下界 X：它是进入「前 (100-X)%」所需的最低值。WID README 原文：「the g-percentile threshold at g-percentile pX corresponds to the threshold of the top (100-X)% group」。

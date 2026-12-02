@@ -66,11 +66,19 @@ a { color: var(--cyan); }
 .logo { display: flex; align-items: center; gap: 6px; color: var(--ink); text-decoration: none; font-weight: 700; white-space: nowrap; font-size: 15px; }
 .logo i { width: 10px; height: 10px; border: 1px solid var(--cyan); border-radius: 50%; box-shadow: 0 0 8px var(--cyan); }
 .logo b { font-family: var(--mono); color: var(--cyan); letter-spacing: 2px; font-weight: 700; }
-.logo span { font-family: var(--mono); font-weight: 400; color: var(--mute); font-size: 12px; margin-left: 6px; }
+.logo .sub { font-family: var(--mono); font-weight: 400; color: var(--mute); font-size: 12px; margin-left: 6px; }
+.lang { font-size: 12px; color: var(--cyan); background: none; border: 1px solid var(--line-2); padding: 3px 10px; cursor: pointer; letter-spacing: 1px; }
+.lang:hover { border-color: var(--cyan); }
+/* 中英文各一份的长段落，只显示当前语言那份 */
+html[lang="en"] [data-lang="zh"], html:not([lang="en"]) [data-lang="en"] { display: none; }
+html[lang="en"] .zh-only { display: none; }
+.hud-title em { font-style: normal; }
+.f .cur { font-family: var(--mono); font-weight: 400; color: var(--dim); font-size: 11px; }
 .bar nav { display: flex; gap: 22px; font-size: 13px; }
 .bar nav a { color: var(--mute); text-decoration: none; }
 .bar nav a:hover { color: var(--cyan); }
 .clock { margin-left: auto; color: var(--mute); font-size: 12px; white-space: nowrap; }
+@media (max-width: 420px) { .lang { margin-left: auto; } }
 @media (max-width: 760px) { .bar nav { display: none; } }
 @media (max-width: 420px) { .clock { display: none; } }
 
@@ -102,8 +110,8 @@ h1 { font-size: 44px; line-height: 1.18; margin: 0 0 14px; font-weight: 800; let
 .save { padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 12px; }
 .save .hud-title { margin-bottom: 2px; }
 .f { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.f > span { font-size: 12px; color: var(--mute); display: flex; justify-content: space-between; gap: 8px; }
-.f em { font-style: normal; font-family: var(--mono); color: var(--amber); }
+.f > span { font-size: 12px; color: var(--mute); display: flex; align-items: baseline; gap: 6px; }
+.f em { font-style: normal; font-family: var(--mono); color: var(--amber); margin-left: auto; }
 .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 input[type="number"], input[type="text"], select {
   font: inherit; font-family: var(--mono), sans-serif; font-size: 14px; color: var(--ink); background: rgba(2, 8, 12, .8);
@@ -227,11 +235,11 @@ input:focus, select:focus { outline: none; border-color: var(--cyan); box-shadow
 #world-svg .axis text.cap.end { text-anchor: end; }
 #world-svg circle { fill: var(--cyan); stroke: none; cursor: pointer; }
 #world-svg circle:hover { stroke: var(--ink); stroke-width: 1.5; }
-#world-svg circle.cn { fill: var(--amber); fill-opacity: 1 !important; filter: drop-shadow(0 0 6px rgba(240, 166, 60, .8)); }
+#world-svg circle.me { fill: var(--amber); fill-opacity: 1 !important; filter: drop-shadow(0 0 6px rgba(240, 166, 60, .8)); }
 #world-svg circle:focus { outline: none; }
 #world-svg circle.sel, #world-svg circle:focus-visible { stroke: #fff; stroke-width: 2.5; }
 #world-svg .labels text { fill: var(--ink); font-size: 12px; text-anchor: middle; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; pointer-events: none; }
-#world-svg .labels text.cn { fill: var(--amber); font-weight: 700; font-size: 13px; }
+#world-svg .labels text.me { fill: var(--amber); font-weight: 700; font-size: 13px; }
 #world-svg line.you { stroke: var(--amber); stroke-width: 1.5; stroke-dasharray: 4 3; }
 #world-svg text.you { fill: var(--amber); font-size: 12px; font-weight: 700; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
 .world-pick { display: flex; align-items: center; gap: 12px; margin: 14px 0 0; font-size: 12px; color: var(--mute); }
@@ -252,3 +260,6 @@ input:focus, select:focus { outline: none; border-color: var(--cyan); box-shadow
 .foot { margin-top: 80px; border-top: 1px solid var(--line); color: var(--dim); font-size: 11px; text-align: center; padding: 22px 20px 36px; letter-spacing: .5px; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+.tiles.en .tile { font-size: 10px; font-weight: 600; line-height: 1.15; word-break: break-word; }
+
+[hidden] { display: none !important; }
