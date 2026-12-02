@@ -101,7 +101,6 @@ const binOf = (v, cuts) => (v == null ? -1 : cuts.filter((c) => v >= c).length);
 const fillOf = (b) => (b < 0 ? 'var(--nodata)' : `var(--s${b})`);
 const inkOf = (b) => (b < 0 ? 'var(--dim)' : b >= 4 ? '#02060a' : 'var(--ink)');
 const PROV_CUTS = [30000, 40000, 50000, 60000, 75000];
-const GNI_CUTS = [2500, 6000, 15000, 30000, 60000];
 
 function legend(el, cuts, fmt, nodata, prefix) {
   const items = [`<span>${prefix}</span>`];
@@ -387,6 +386,7 @@ function compute(e) {
   lockOn(r.lock.lat, r.lock.lon, r.lock.label1, r.lock.label2);
   if (prov) selectProv(prov.code);
   markMine();
+  updateWorldYou();
   if (state.selCountry) showCountry(state.selCountry);
   countUp();
 }
@@ -685,33 +685,77 @@ function selectProv(code) {
   });
 }
 
-// ---------- 世界服 ----------
-const CELL = 12;
-const GAP = 1.5;
+// ---------- 世界服：收入分布带 ----------
+// 横轴是人均国民收入的对数，每个国家一个点，撞在一起的上下错开
+const SW = { w: 1000, h: 252, x0: 40, x1: 975, lo: 700, hi: 160000, cy: 112, r: 6, gap: 12.6, axisY: 214 };
+const swX = (v) => SW.x0 + ((Math.log(Math.min(SW.hi, Math.max(SW.lo, v))) - Math.log(SW.lo)) / (Math.log(SW.hi) - Math.log(SW.lo))) * (SW.x1 - SW.x0);
+const LABELED = new Set(['CHN', 'USA', 'IND', 'JPN', 'NGA', 'DEU', 'BRA']);
 function renderWorld() {
-  const cs = D.countries;
-  const W = Math.max(...cs.map((c) => c.col)) + 1;
-  const H = Math.max(...cs.map((c) => c.row)) + 1;
+  const cs = D.countries.filter((c) => c.gni).sort((a, b) => a.gni - b.gni);
+  const placed = [];
+  for (const c of cs) {
+    const x = swX(c.gni);
+    for (let k = 0; k < 40; k++) {
+      const step = k === 0 ? 0 : (k % 2 ? 1 : -1) * Math.ceil(k / 2);
+      const y = SW.cy + step * SW.gap;
+      if (placed.every((p) => Math.hypot(p.x - x, p.y - y) >= SW.gap)) { placed.push({ x, y, c }); break; }
+    }
+  }
+  const ticks = [1000, 2000, 5000, 10000, 20000, 50000, 100000];
+  const tickLabel = (v) => (v >= 1e4 ? `${v / 1e4}万` : `${v / 1e3}千`);
+  const t = (v) => (Math.log(v) - Math.log(SW.lo)) / (Math.log(SW.hi) - Math.log(SW.lo));
   const svg = $('#world-svg');
-  svg.setAttribute('viewBox', `0 0 ${W * CELL} ${H * CELL}`);
-  svg.innerHTML = cs.map((c) => {
-    const b = binOf(c.gni, GNI_CUTS);
-    const tip = `${c.name}${c.gni ? `：人均国民收入 ${Math.round(c.gni)} 国际元` : '：没有数据'}`;
-    return `<rect tabindex="0" data-iso="${c.iso3}" x="${c.col * CELL}" y="${c.row * CELL}" width="${CELL - GAP}" height="${CELL - GAP}" rx="1" fill="${fillOf(b)}"><title>${esc(tip)}</title></rect>`;
-  }).join('');
+  svg.setAttribute('viewBox', `0 0 ${SW.w} ${SW.h}`);
+  svg.innerHTML = `
+    <g class="axis">
+      <line x1="${SW.x0}" x2="${SW.x1}" y1="${SW.axisY}" y2="${SW.axisY}"/>
+      ${ticks.map((v) => `<line class="grid" x1="${swX(v)}" x2="${swX(v)}" y1="14" y2="${SW.axisY}"/><text x="${swX(v)}" y="${SW.axisY + 18}">${tickLabel(v)}</text>`).join('')}
+      <text class="cap" x="${SW.x0}" y="${SW.axisY + 34}">← 更穷</text>
+      <text class="cap end" x="${SW.x1}" y="${SW.axisY + 34}">更富 →　人均国民收入（国际元，按购买力平价）</text>
+    </g>
+    <g class="dots">${placed.map(({ x, y, c }) => `<circle tabindex="0" data-iso="${c.iso3}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${SW.r}"
+      class="${c.iso3 === 'CHN' ? 'cn' : ''}" style="fill-opacity:${(0.3 + 0.7 * t(c.gni)).toFixed(2)}"><title>${esc(c.name)}：${Math.round(c.gni)} 国际元</title></circle>`).join('')}</g>
+    <g class="labels">${placed.filter((p) => LABELED.has(p.c.iso3)).map(({ x, y, c }) => {
+      const up = y <= SW.cy;
+      return `<text class="${c.iso3 === 'CHN' ? 'cn' : ''}" x="${x.toFixed(1)}" y="${(up ? y - 11 : y + 20).toFixed(1)}">${esc(c.name.replace(/共和国|联邦$/g, ''))}</text>`;
+    }).join('')}</g>
+    <g id="you-mark"></g>`;
   const pick = (e) => {
-    const r = e.target.closest('rect');
+    const r = e.target.closest('circle');
     if (r) showCountry(r.dataset.iso);
   };
   svg.addEventListener('click', pick);
   svg.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(e); } });
-  legend($('#world-legend'), GNI_CUTS, (v) => (v >= 1e4 ? `${v / 1e4}万` : `${v}`), '无数据', '人均国民收入（国际元）');
+  const sel = $('#country-pick');
+  sel.innerHTML = `<option value="">— 选择 —</option>${[...D.countries].sort((a, b) => a.name.localeCompare(b.name, 'zh')).map((c) => `<option value="${c.iso3}">${esc(c.name)}</option>`).join('')}`;
+  sel.addEventListener('change', () => sel.value && showCountry(sel.value));
+  updateWorldYou();
+}
+// 你的到手收入折成国际元，在分布带上画一条竖线
+function updateWorldYou() {
+  const g = $('#you-mark');
+  const inc = state.result?.income;
+  const withData = D.countries.filter((c) => c.gni);
+  if (!(inc > 0)) {
+    g.innerHTML = '';
+    $('#world-verdict').innerHTML = '查询排名之后，这里会标出你的收入落在哪儿。';
+    return;
+  }
+  const usd = inc / D.dist.cnyPerUsd.PPP;
+  const x = swX(usd);
+  const below = withData.filter((c) => c.gni < usd).length;
+  const anchor = x > SW.w * 0.8 ? 'end' : 'start';
+  const tx = anchor === 'end' ? x - 8 : x + 8;
+  g.innerHTML = `<line class="you" x1="${x}" x2="${x}" y1="10" y2="${SW.axisY}"/>
+    <text class="you" x="${tx}" y="22" text-anchor="${anchor}">你 · ${Math.round(usd)} 国际元</text>`;
+  $('#world-verdict').innerHTML = `你的到手收入按购买力平价约 <b>${Math.round(usd)}</b> 国际元，高于 <b>${below}</b> 个国家和地区的人均国民收入（共 ${withData.length} 个）。<span>人均国民收入是一国总收入除以全部人口，含孩子和老人，和个人到手收入不是一回事，只能粗看。</span>`;
 }
 function showCountry(iso) {
   const c = D.countries.find((x) => x.iso3 === iso);
   if (!c) return;
   state.selCountry = iso;
-  document.querySelectorAll('#world-svg rect').forEach((r) => r.classList.toggle('sel', r.dataset.iso === iso));
+  $('#country-pick').value = iso;
+  document.querySelectorAll('#world-svg circle').forEach((r) => r.classList.toggle('sel', r.dataset.iso === iso));
   const rows = [['所属地区', esc(D.regionNames[c.region] ?? '')]];
   rows.push(['人均国民收入', c.gni ? `${Math.round(c.gni)} 国际元（${c.gniYear} 年，按购买力平价）` : '没有数据']);
   if (c.pop) rows.push(['人口', fmtCount(c.pop)]);

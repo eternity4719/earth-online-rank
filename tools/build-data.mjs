@@ -133,30 +133,6 @@ const countries = wbCountries[1]
     gni: gni[c.id]?.value ?? null, gniYear: gni[c.id]?.year ?? null,
     pop: popW[c.id]?.value ?? null,
   }));
-// 世界方块图：按首都经纬度落到 5°×5° 的格子上，撞格的往最近的空格挪。
-// 人口多的先占位，所以大国基本在原位，欧洲、加勒比这些密的地方会向外摊开。
-const CELL = 5;
-const taken = new Set();
-const ring = (c0, r0, d) => {
-  const out = [];
-  for (let dc = -d; dc <= d; dc++) for (let dr = -d; dr <= d; dr++) {
-    if (Math.max(Math.abs(dc), Math.abs(dr)) === d) out.push([c0 + dc, r0 + dr]);
-  }
-  // 同一圈里先放离原点直线距离近的，再优先左右挪（东西向比南北向更不容易让人认错位置）
-  return out.sort((a, b) => (Math.hypot(a[0] - c0, (a[1] - r0) * 1.4) - Math.hypot(b[0] - c0, (b[1] - r0) * 1.4)));
-};
-for (const c of [...countries].sort((a, b) => (b.pop ?? 0) - (a.pop ?? 0))) {
-  const c0 = Math.round((c.lon + 180) / CELL);
-  const r0 = Math.round((75 - c.lat) / CELL);
-  for (let d = 0; ; d++) {
-    const hit = ring(c0, r0, d).find(([cc, rr]) => !taken.has(`${cc},${rr}`));
-    if (hit) { taken.add(`${hit[0]},${hit[1]}`); [c.col, c.row] = hit; break; }
-  }
-}
-const minCol = Math.min(...countries.map((c) => c.col));
-const minRow = Math.min(...countries.map((c) => c.row));
-for (const c of countries) { c.col -= minCol; c.row -= minRow; }
-
 const regionNames =Object.fromEntries(wbCountries[1].filter((c) => c.region.id && c.region.id !== 'NA').map((c) => [c.region.id, c.region.value]));
 
 // ---------- 首富 ----------
