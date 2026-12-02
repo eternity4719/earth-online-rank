@@ -59,6 +59,19 @@ const PROV = {
   '710000': ['台湾', 7, 7], '810000': ['香港', 6, 8], '820000': ['澳门', 5, 8],
 };
 
+// 省会（首府）的大致经纬度 [纬度, 经度]，只用来让地球转过去、打锁定标记
+const CAPITAL = {
+  '110000': [39.9, 116.4], '120000': [39.1, 117.2], '130000': [38.0, 114.5], '140000': [37.9, 112.5],
+  '150000': [40.8, 111.7], '210000': [41.8, 123.4], '220000': [43.9, 125.3], '230000': [45.8, 126.6],
+  '310000': [31.2, 121.5], '320000': [32.1, 118.8], '330000': [30.3, 120.2], '340000': [31.8, 117.3],
+  '350000': [26.1, 119.3], '360000': [28.7, 115.9], '370000': [36.7, 117.0], '410000': [34.8, 113.7],
+  '420000': [30.6, 114.3], '430000': [28.2, 112.9], '440000': [23.1, 113.3], '450000': [22.8, 108.4],
+  '460000': [20.0, 110.3], '500000': [29.6, 106.5], '510000': [30.7, 104.1], '520000': [26.6, 106.7],
+  '530000': [25.0, 102.7], '540000': [29.7, 91.1], '610000': [34.3, 108.9], '620000': [36.1, 103.8],
+  '630000': [36.6, 101.8], '640000': [38.5, 106.3], '650000': [43.8, 87.6],
+  '710000': [25.0, 121.5], '810000': [22.3, 114.2], '820000': [22.2, 113.5],
+};
+
 const natMean = nbs.national_2025.mean.all;
 const popByCode = Object.fromEntries(provPop.provinces.map((p) => [p.region_code.slice(0, 6), p]));
 const lifeByCode = Object.fromEntries(provLife.provinces.map((p) => [p.region_code.slice(0, 6), p]));
@@ -77,7 +90,7 @@ const provinces = Object.entries(PROV).map(([code, [short, col, row]]) => {
   const pop = popByCode[code];
   const life = lifeByCode[code];
   return {
-    code, short, col, row,
+    code, short, col, row, lat: CAPITAL[code][0], lon: CAPITAL[code][1],
     name: inc?.name ?? pop?.region ?? short,
     incomeMean: inc ? inc['2025'].all : null,
     incomeRatio: inc ? Math.round((inc['2025'].all / natMean) * 10000) / 10000 : null,
@@ -142,7 +155,7 @@ for (const c of [...countries].sort((a, b) => (b.pop ?? 0) - (a.pop ?? 0))) {
 }
 const minCol = Math.min(...countries.map((c) => c.col));
 const minRow = Math.min(...countries.map((c) => c.row));
-for (const c of countries) { c.col -= minCol; c.row -= minRow; delete c.lat; delete c.lon; }
+for (const c of countries) { c.col -= minCol; c.row -= minRow; }
 
 const regionNames =Object.fromEntries(wbCountries[1].filter((c) => c.region.id && c.region.id !== 'NA').map((c) => [c.region.id, c.region.value]));
 
@@ -174,6 +187,45 @@ const out = {
 };
 
 writeFileSync(join(root, 'site/data.json'), JSON.stringify(out));
+
+// ---------- 点阵地球 ----------
+// 在球面上按斐波那契螺旋均匀撒点，落在陆地上的留下。只用陆地轮廓（Natural Earth 1:50m land），
+// 不含任何国界，所以画出来是一团光点，不是政区图。
+const land = JSON.parse(readFileSync(join(root, 'data/raw/globe/ne_50m_land.geojson'), 'utf8'));
+const rings = [];
+for (const f of land.features) {
+  const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+  for (const poly of polys) {
+    const outer = poly[0];
+    let [x0, y0, x1, y1] = [180, 90, -180, -90];
+    for (const [x, y] of outer) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+    rings.push({ box: [x0, y0, x1, y1], poly });
+  }
+}
+const inRing = (ring, x, y) => {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i];
+    const [xj, yj] = ring[j];
+    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+};
+const onLand = (lon, lat) => rings.some(({ box, poly }) =>
+  lon >= box[0] && lon <= box[2] && lat >= box[1] && lat <= box[3]
+  && inRing(poly[0], lon, lat) && !poly.slice(1).some((hole) => inRing(hole, lon, lat)));
+const N = 30000;
+const pts = [];
+const golden = Math.PI * (3 - Math.sqrt(5));
+for (let i = 0; i < N; i++) {
+  const y = 1 - (2 * (i + 0.5)) / N;
+  const lat = (Math.asin(y) * 180) / Math.PI;
+  const lon = ((((i * golden * 180) / Math.PI) % 360) + 540) % 360 - 180;
+  if (lat < -60) continue; // 南极洲不画，省点数
+  if (onLand(lon, lat)) pts.push(Math.round(lat * 10), Math.round(lon * 10));
+}
+writeFileSync(join(root, 'site/globe.json'), JSON.stringify(pts));
+console.log(`site/globe.json ${(readFileSync(join(root, 'site/globe.json')).length / 1024).toFixed(0)} KB：${pts.length / 2} 个陆地光点`);
 const kb = (readFileSync(join(root, 'site/data.json')).length / 1024).toFixed(0);
 console.log(`site/data.json ${kb} KB：${provinces.length} 个省级方块，${countries.length} 个国家和地区`);
 console.log(`有 GNI 的国家 ${countries.filter((c) => c.gni).length} 个；没有首富的省份：${missingRich.join('、') || '无'}`);

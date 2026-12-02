@@ -5,71 +5,82 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>地球Online全服排名</title>
 <meta name="description" content="输入年龄、收入和净资产，查看你在全世界、全国和本省的排名。数据来自 WID、联合国人口司、国家统计局和胡润，所有计算在浏览器里完成。">
-<meta name="theme-color" content="#0b1026">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%234c7dff'/%3E%3Cpath d='M4 20c6-3 18-3 24 0' stroke='%23ffc857' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#02060a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%234fe3ff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23f0a63c'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/oxanium-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="bar">
-  <a class="logo" href="#top"><b>地球</b><span>Online</span><em>全服排名</em></a>
+  <a class="logo" href="#top"><i></i>地球<b>ONLINE</b><span>// 全服排名</span></a>
   <nav>
     <a href="#rich">富豪榜</a>
     <a href="#china">区服</a>
     <a href="#world">世界服</a>
     <a href="#about">数据说明</a>
   </nav>
+  <span class="clock mono" id="clock"></span>
 </header>
 
 <main id="top">
   <section class="hero">
-    <div class="planet" aria-hidden="true"></div>
-    <div class="hero-in">
-      <p class="online"><i></i>全服在线 <span id="online" class="num">8,300,000,000</span></p>
-      <h1>你在地球Online<br>排第几？</h1>
-      <p class="lead">读取你的存档，看看你在全服、国服和区服各排第几名。<br>数字只在你的浏览器里计算，不会上传。</p>
+    <div class="hero-grid">
+      <div class="hero-left">
+        <p class="eyebrow mono">EARTH ONLINE / GLOBAL LEADERBOARD</p>
+        <h1>你在地球Online<br>排第几？</h1>
+        <p class="lead">读取你的存档，查看你在全服、国服和区服各排第几名。数字只在你的浏览器里计算，不会上传。</p>
+        <dl class="telemetry hud">
+          <div><dt class="mono">全服在线</dt><dd class="mono" id="online">—</dd></div>
+          <div><dt class="mono">每秒净增</dt><dd class="mono" id="growth">—</dd></div>
+          <div><dt class="mono">全服成年玩家</dt><dd class="mono" id="adults-wo">—</dd></div>
+          <div><dt class="mono">国服成年玩家</dt><dd class="mono" id="adults-cn">—</dd></div>
+        </dl>
+      </div>
 
-      <form id="form" class="save" autocomplete="off">
-        <div class="save-head"><span>读取存档</span><small>收入和资产已婚的填夫妻合计的一半</small></div>
-        <div class="fields">
-          <label class="f"><span>入服年份</span>
-            <input id="birth" type="number" inputmode="numeric" min="1926" max="2008" placeholder="出生年份，如 1995">
-          </label>
+      <div class="globe-wrap">
+        <canvas id="globe" aria-label="点阵地球，查询后会转到你所在的省份"></canvas>
+        <p class="globe-status mono" id="globe-status">SCANNING · 等待读取存档</p>
+      </div>
+
+      <form id="form" class="save hud" autocomplete="off">
+        <p class="hud-title mono"><span>READ SAVE</span>读取存档</p>
+        <label class="f"><span>入服年份</span>
+          <input id="birth" type="number" inputmode="numeric" min="1926" max="2008" placeholder="出生年份，如 1995">
+        </label>
+        <div class="f2">
           <label class="f"><span>性别</span>
             <select id="sex"><option value="male">男</option><option value="female">女</option><option value="both">不填</option></select>
           </label>
           <label class="f"><span>区服</span>
             <select id="prov"><option value="">不填省份</option></select>
           </label>
-          <label class="f"><span>税后年收入</span>
-            <input id="income" type="text" inputmode="decimal" placeholder="如 12万">
-            <small id="income-parsed"></small>
-          </label>
-          <label class="f"><span>净资产</span>
-            <input id="wealth" type="text" inputmode="decimal" placeholder="如 50万">
-            <small id="wealth-parsed"></small>
-          </label>
-          <button class="go" type="submit">查询排名</button>
         </div>
-        <p class="save-foot">
-          <span>收入算工资、经营、投资、养老金到手的钱；净资产是存款、房子、股票按现价加总，再减去房贷车贷。</span>
-          <span class="basis">比全服时按
-            <label><input type="radio" name="basis" value="PPP" checked>购买力</label>
-            <label><input type="radio" name="basis" value="MER">汇率</label>
-            换算</span>
-        </p>
+        <label class="f"><span>税后年收入 <em id="income-parsed"></em></span>
+          <input id="income" type="text" inputmode="decimal" placeholder="如 12万">
+        </label>
+        <label class="f"><span>净资产 <em id="wealth-parsed"></em></span>
+          <input id="wealth" type="text" inputmode="decimal" placeholder="如 50万">
+        </label>
+        <p class="hint">收入算到手的工资、经营、投资和养老金。净资产是存款、房子、股票按现价加总，再减去房贷车贷。已婚的两项都填夫妻合计的一半。</p>
+        <p class="basis">比全服时按
+          <label><input type="radio" name="basis" value="PPP" checked>购买力</label>
+          <label><input type="radio" name="basis" value="MER">汇率</label>换算</p>
+        <button class="go" type="submit">查询排名</button>
         <p class="err" id="form-msg" role="alert"></p>
+        <a class="to-results mono" id="to-results" href="#results" hidden>查看玩家档案 ↓</a>
       </form>
     </div>
   </section>
 
   <section id="results" class="results" hidden>
+    <header class="sec-head"><p class="eyebrow mono">PLAYER DOSSIER</p><h2>玩家档案</h2></header>
     <div class="results-grid">
       <div class="card-col">
-        <article class="pcard" id="pcard"></article>
+        <article class="pcard hud" id="pcard"></article>
         <div class="card-actions">
           <button type="button" class="go" id="save-img">保存成图片</button>
-          <a class="ghost" href="#top">改数据</a>
+          <a class="ghost mono" href="#top">改数据 ↑</a>
         </div>
       </div>
       <div class="breakdown" id="breakdown"></div>
@@ -77,41 +88,34 @@
   </section>
 
   <section id="rich" class="sec">
-    <header class="sec-head">
-      <h2>富豪榜</h2>
-      <p id="rich-sub"></p>
-    </header>
+    <header class="sec-head"><p class="eyebrow mono">TOP PLAYERS</p><h2>富豪榜</h2><p id="rich-sub"></p></header>
     <div class="boards">
-      <article class="board"><h3>全服 <small>全世界前 10</small></h3><ol id="rich-world"></ol></article>
-      <article class="board"><h3>国服 <small>住在大陆的前 10</small></h3><ol id="rich-china"></ol></article>
-      <article class="board"><h3 id="rich-prov-title">区服 <small>榜首</small></h3><ol id="rich-prov"></ol><p class="tip">点下面区服地图里的省份换一个区看。</p></article>
+      <article class="board hud"><p class="hud-title mono"><span>GLOBAL</span>全服 · 全世界前 10</p><ol id="rich-world"></ol></article>
+      <article class="board hud"><p class="hud-title mono"><span>CN</span>国服 · 住在大陆的前 10</p><ol id="rich-china"></ol></article>
+      <article class="board hud"><p class="hud-title mono" id="rich-prov-title"><span>REGION</span>区服榜首</p><ol id="rich-prov"></ol><p class="tip">点下面区服地图里的省份换一个区看。</p></article>
     </div>
   </section>
 
   <section id="china" class="sec">
-    <header class="sec-head">
-      <h2>区服地图</h2>
-      <p>一格一个省级行政区，按大致位置排列。颜色是 2025 年居民人均可支配收入，点一格看这个区的情况。</p>
-    </header>
+    <header class="sec-head"><p class="eyebrow mono">REGION MAP</p><h2>区服地图</h2>
+      <p>一格一个省级行政区，按大致位置排列。颜色是 2025 年居民人均可支配收入，点一格看这个区的情况。</p></header>
     <div class="map-wrap">
       <div class="tiles" id="china-tiles"></div>
-      <aside class="panel" id="china-detail"></aside>
+      <aside class="panel hud" id="china-detail"></aside>
     </div>
-    <div class="legend" id="china-legend"></div>
+    <div class="legend mono" id="china-legend"></div>
   </section>
 
   <section id="world" class="sec">
-    <header class="sec-head">
-      <h2>世界服</h2>
-      <p>一格一个国家或地区，按首都的经纬度摆放，挤不下的往旁边挪了。颜色是人均国民收入（按购买力平价），点一格看详情。</p>
-    </header>
+    <header class="sec-head"><p class="eyebrow mono">WORLD SERVER</p><h2>世界服</h2>
+      <p>一格一个国家或地区，按首都的经纬度摆放，挤不下的往旁边挪了。颜色是人均国民收入（按购买力平价），点一格看详情。</p></header>
     <div class="scroll-x"><svg id="world-svg" role="img" aria-label="世界各国人均国民收入方块图"></svg></div>
-    <div class="legend" id="world-legend"></div>
-    <div class="panel" id="world-detail"><p class="tip">点上面的方块看这个国家或地区的数据。</p></div>
+    <div class="legend mono" id="world-legend"></div>
+    <div class="panel hud" id="world-detail"><p class="tip">点上面的方块看这个国家或地区的数据。</p></div>
   </section>
 
   <section id="about" class="sec about">
-    <header class="sec-head"><h2>数据说明</h2><p>排名都是根据公开统计数据估算的，只供娱乐和参考。</p></header>
+    <header class="sec-head"><p class="eyebrow mono">DATA SOURCES</p><h2>数据说明</h2><p>排名都是根据公开统计数据估算的，只供娱乐和参考。</p></header>
     <div class="about-cols">
       <div>
         <h3>收入和净资产</h3>
@@ -130,7 +134,7 @@
         <ul>
           <li>「同期玩家仍在线」用联合国《世界人口展望 2024》（<a href="https://population.un.org/wpp/" target="_blank" rel="noopener">WPP 2024</a>）的逐年单岁生命表，沿出生年份一年一年连乘，算出同年出生的人活到 2026 年的比例。<span>不考虑迁移；2024 年以后用的是联合国的预测值；中国的数字不含港澳台。</span></li>
           <li>「剩余时长」用 WPP 2024 的 2026 年生命表，是你这个年龄的人平均还能活多少年。</li>
-          <li>页头的全服在线人数按 WPP 2024 的 2026、2027 年年中人口匀速推算，不是实时统计。</li>
+          <li>全服在线人数和每秒净增按 WPP 2024 的 2026、2027 年年中人口匀速推算，不是实时统计。<span>地球上闪的橙色光点只是装饰，按各国人口多少随机出现，不代表真实的出生地点。</span></li>
         </ul>
         <h3>富豪榜</h3>
         <ul>
@@ -138,9 +142,10 @@
           <li>国服只取居住地在大陆的人。<span>胡润百富榜原榜还收居住在境外的中国企业家，比如原榜第一张一鸣住在新加坡。</span></li>
           <li>区服榜首按胡润人物资料里的居住地归省。<span>人物资料是现在的，不一定是发榜时的居住地。</span></li>
         </ul>
-        <h3>地图</h3>
+        <h3>地球和地图</h3>
         <ul>
-          <li>两张图都是方块示意图，不是地图。<span>每格代表一个省级行政区或一个国家（地区），按大致位置排列，不表示面积，也不画边界。</span></li>
+          <li>首屏的地球是陆地上均匀撒的光点，用的是 Natural Earth 的陆地轮廓，不画国界，也不表示行政区划。</li>
+          <li>区服地图和世界服都是方块示意图，不是地图。<span>每格代表一个省级行政区或一个国家（地区），按大致位置排列，不表示面积，也不画边界。</span></li>
           <li>区服颜色来自国家统计局；台湾、香港、澳门没有可比数据，只标首富。世界服来自<a href="https://data.worldbank.org/" target="_blank" rel="noopener">世界银行</a>，各国取最近一年。</li>
         </ul>
         <h3>没做的</h3>
@@ -153,9 +158,7 @@
   </section>
 </main>
 
-<footer class="foot">
-  <p>地球Online全服排名 · 数据：WID、联合国人口司、国家统计局、世界银行、胡润 · 页面不收集你填的任何数字</p>
-</footer>
+<footer class="foot mono">EARTH ONLINE // 地球Online全服排名 · 数据：WID · 联合国人口司 · 国家统计局 · 世界银行 · 胡润 · 页面不收集你填的任何数字</footer>
 
 <script src="app.js" type="module"></script>
 </body>

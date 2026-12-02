@@ -28,6 +28,7 @@ python -m http.server 8000 -d site
 | 生命表、人口 | [联合国《世界人口展望 2024》](https://population.un.org/wpp/) | 1950–2026 年 | CC BY 3.0 IGO |
 | 各国人均国民收入、人口 | [世界银行](https://data.worldbank.org/) | 各国最近一年 | CC BY 4.0 |
 | 首富 | [胡润](https://www.hurun.net/) 全球富豪榜 2026、百富榜 2026 | 2026 年 | 只引姓名、财富和公司，注明出处 |
+| 首屏地球的陆地轮廓 | [Natural Earth](https://www.naturalearthdata.com/) 1:50m land | — | 公有领域 |
 
 每个来源的取得日期、口径、抽查过的数字和已知的坑，写在 `data/raw/*/README.md` 里。口径上要注意的几件事，网页底部「数据来源和口径」一节有通俗版。
 
@@ -35,8 +36,8 @@ python -m http.server 8000 -d site
 
 ## 为什么用方块图不用地图
 
-在国内公开展示带国界的世界地图、全国分省地图，按《地图管理条例》要送审拿审图号。两张图因此都画成方块示意图：每格一个省或一个国家，按大致位置摆放，不画边界。
+在国内公开展示带国界的世界地图、全国分省地图，按《地图管理条例》要送审拿审图号。所以区服和世界服两张图都画成方块示意图：每格一个省或一个国家，按大致位置摆放，不画边界。首屏的地球是陆地上均匀撒的光点，也不画国界和行政区划。
 
 ## 许可
 
-代码按 [MIT](LICENSE) 许可开源。数据仍归各自来源所有，见上表。数字字体 Oxanium 按 SIL Open Font License 1.1 随仓库分发（`site/fonts/OFL.txt`），放在仓库里是因为 Google Fonts 在国内打不开。
+代码按 [MIT](LICENSE) 许可开源。数据仍归各自来源所有，见上表。字体 JetBrains Mono 和 Oxanium 按 SIL Open Font License 1.1 随仓库分发（许可原文在 `site/fonts/`），放在仓库里是因为 Google Fonts 在国内打不开。
