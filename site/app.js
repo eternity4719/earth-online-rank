@@ -521,24 +521,46 @@ function lockTarget(r) {
 }
 
 // ---------- 玩家档案卡 ----------
+// 档案卡（网页上那张和存下来的图）每栏下面的排名明细，和右侧明细共用同一套行
 function statLines(r) {
   const out = [];
-  const sub = (x) => [x.nat ? t('card.rankN', { r: fmtCount(x.nat.rank) }) : null, t('card.globalTop', { p: fmtPct(x.world.top) }),
-    x.prov ? t('card.regionTop', { c: nameOf(r.prov), p: fmtPct(x.prov.top) }) : null].filter(Boolean);
   for (const [k, x] of [['card.income', r.inc], ['card.wealth', r.wea]]) {
     if (!x) continue;
     const main = x.nat ?? x.world;
     const rr = rarityOf(main.top);
-    out.push({ label: t(k), r: rr, tag: rarityName(rr), big: main.top, fmt: 'top', sub: sub(x) });
+    out.push({ label: t(k), r: rr, tag: rarityName(rr), big: main.top, fmt: 'top', rows: scopeRows(r, x).map(rankRow) });
   }
   if (r.life) {
     out.push({
       label: t('card.life'), r: 1, tag: t('card.online'), big: r.life.nat * 100, fmt: 'pct', unit: t('card.stillOnline'),
-      sub: [t('card.timeLeft', { n: r.life.exNat }), t('card.globalOnline', { p: fmtPct(r.life.wo * 100) })],
+      rows: lifeRows(r),
+      foot: t('card.timeLeft', { n: r.life.exNat }),
     });
   }
   return out;
 }
+// 一行排名明细：名字、进度条（0~1）、右边的数、下面一行小字
+const rankRow = (w) => ({
+  label: w.label, est: w.est, frac: w.s.pct / 100, col: RC_HEX[rarityOf(w.s.top)],
+  val: `TOP ${fmtPct(w.s.top)}%`, note: t('bk.note', { r: fmtCount(w.s.rank), b: fmtCount(w.s.beat) }),
+});
+const lifeRows = (r) => [[natLabelOf(r), r.life.nat], [t('sv.global'), r.life.wo]].map(([label, v]) => (
+  { label, frac: v, col: RC_HEX[1], val: `${fmtPct(v * 100)}%`, note: t('bk.offline', { p: fmtPct(100 - v * 100) }) }));
+const lvRow = (row) => `<div class="lv" style="--rc:${row.col}">
+    <span>${esc(row.label)}${row.est ? `<span class="est">${t('est')}</span>` : ''}</span>
+    <div class="meter"><i style="width:${(Math.max(0.01, Math.min(1, row.frac)) * 100).toFixed(1)}%"></i></div>
+    <span class="rk">${row.val}</span>
+    <span class="note">${row.note}</span>
+  </div>`;
+// 收入、资产各有哪几档排名：全服、国服，中国填了省份再加区服（估算）
+function scopeRows(r, x) {
+  return [
+    { label: t('sv.global'), s: x.world },
+    x.nat && { label: natLabelOf(r), s: x.nat },
+    x.prov && { label: nameOf(r.prov), s: x.prov, est: true },
+  ].filter(Boolean);
+}
+const natLabelOf = (r) => (en() ? nameOf(r.country) : `${t('sv.national')} · ${nameOf(r.country)}`);
 const bigText = (fmt, v) => (fmt === 'top' ? `TOP ${fmtPct(v)}%` : `${fmtPct(v)}%`);
 // 拿来比的首富：本国有富豪榜就用本国首富，没有就用全世界首富；身家按市场汇率折成本币
 function topRich() {
@@ -565,7 +587,8 @@ function renderCard(r) {
   const stats = statLines(r).map((s) => `<div class="st" style="--rc:${rc(s.r)}">
       <div class="st-head"><span>${s.label}</span><span class="tag">${s.tag}</span></div>
       <div class="st-main"><span class="big" data-to="${s.big}" data-fmt="${s.fmt}">${bigText(s.fmt, s.big)}</span>${s.unit ? `<span class="unit">${s.unit}</span>` : ''}</div>
-      <div class="st-sub">${s.sub.join(' ｜ ')}</div>
+      <div class="st-rows">${s.rows.map(lvRow).join('')}</div>
+      ${s.foot ? `<div class="st-sub">${s.foot}</div>` : ''}
     </div>`).join('');
   const chase = chaseLine(r);
   $('#pcard').innerHTML = `
@@ -601,35 +624,23 @@ function countUp() {
 }
 
 // ---------- 右侧明细 ----------
-function lvRow(label, s, est) {
-  const rr = rarityOf(s.top);
-  return `<div class="lv" style="--rc:${rc(rr)}">
-    <span>${label}${est ? `<span class="est">${t('est')}</span>` : ''}</span>
-    <div class="meter"><i style="width:${Math.max(1, Math.min(100, s.pct))}%"></i></div>
-    <span class="rk" style="color:${rc(rr)}">TOP ${fmtPct(s.top)}%</span>
-    <span class="note">${t('bk.note', { r: fmtCount(s.rank), b: fmtCount(s.beat) })}</span>
-  </div>`;
-}
 function renderBreakdown(r) {
   const parts = [];
   const natName = nameOf(r.country);
-  const natLabel = en() ? natName : `${t('sv.national')} · ${natName}`;
+  const rows = (x) => scopeRows(r, x).map((w) => lvRow(rankRow(w))).join('');
   if (r.inc) {
     parts.push(`<section class="bk hud"><h3>${t('bk.income')} <small>${t('bk.incomeSub', { v: fmtMoney(r.income) })}</small></h3>
-      ${lvRow(t('sv.global'), r.inc.world)}${r.inc.nat ? lvRow(natLabel, r.inc.nat) : ''}${r.inc.prov ? lvRow(nameOf(r.prov), r.inc.prov, true) : ''}
+      ${rows(r.inc)}
       ${C.iso3 === 'CHN' && !r.prov ? `<p>${t('bk.noProv')}</p>` : ''}</section>`);
   }
   if (r.wea) {
     parts.push(`<section class="bk hud"><h3>${t('bk.wealth')} <small>${t('bk.wealthSub', { v: fmtMoney(r.wealth) })}</small></h3>
-      ${lvRow(t('sv.global'), r.wea.world)}${r.wea.nat ? lvRow(natLabel, r.wea.nat) : ''}
+      ${rows(r.wea)}
       ${C.iso3 === 'CHN' ? `<p>${t('bk.noProvWealth')}</p>` : ''}</section>`);
   }
   if (r.life) {
-    const row = (label, s) => `<div class="lv" style="--rc:var(--r1)"><span>${label}</span>
-      <div class="meter"><i style="width:${s * 100}%"></i></div><span class="rk" style="color:var(--r1)">${fmtPct(s * 100)}%</span>
-      <span class="note">${t('bk.offline', { p: fmtPct(100 - s * 100) })}</span></div>`;
     parts.push(`<section class="bk hud"><h3>${t('bk.life')} <small>${t('bk.lifeSub', { y: r.birth, s: t(`sexNamePl.${r.f.sex}`) })}</small></h3>
-      ${row(natLabel, r.life.nat)}${row(t('sv.global'), r.life.wo)}
+      ${lifeRows(r).map(lvRow).join('')}
       <p>${t('bk.lifeP', { y: D.lifeYear, a: r.age, c: natName, s: t(`sexName.${r.f.sex}`), e: r.life.exNat, w: r.life.exWo })}${r.birth < 1950 ? ` ${t('bk.pre1950')}` : ''}</p></section>`);
   }
   $('#breakdown').innerHTML = parts.join('');
@@ -753,17 +764,61 @@ function corners(ctx, x, y, w, h, len, color) {
     ctx.beginPath(); ctx.moveTo(px + dx * len, py); ctx.lineTo(px, py); ctx.lineTo(px, py + dy * len); ctx.stroke();
   }
 }
+// 网址的二维码：纠错 M 级、33×33 格，每行一个十六进制数，最高位是最左边一格。
+// 用 qrcode@1.5.4 的 QR.create(QR_URL, { errorCorrectionLevel: 'M' }) 生成，网址不变就不用重出
+const QR_URL = 'https://eternity4719.github.io/earth-online-rank/';
+const QR_ROWS = ['1fc517a7f', '104334141', '175463a5d', '17520665d', '1755f125d', '105eca841', '1fd55557f', '001f53c00', '17c18a77c',
+  '03049ee6f', '154fe99d6', '133c9cf5e', '176d535b8', '009facb47', '12c735cd2', '0796e08dc', '1a79a94b9', '17130266d', '0467254f6',
+  '032f0083e', '02ce245ba', '1b873124d', '16c302986', '15b8d7e9e', '15414b3f0', '001f1e515', '1fc7b9356', '105ffff1f', '1754301fb',
+  '1759ac993', '1754b5fe4', '104ee7854', '1fdebb3a2'];
+// 浅底深格（深底浅格很多扫码器认不出），四周留 3 格白边；返回边长
+function drawQR(ctx, x, y, m) {
+  const n = QR_ROWS.length;
+  const side = (n + 6) * m;
+  ctx.fillStyle = '#e9fbff'; ctx.fillRect(x, y, side, side);
+  ctx.fillStyle = '#02060a';
+  QR_ROWS.forEach((hex, row) => {
+    const bits = parseInt(hex, 16).toString(2).padStart(n, '0');
+    for (let col = 0; col < n; col++) if (bits[col] === '1') ctx.fillRect(x + (col + 3) * m, y + (row + 3) * m, m, m);
+  });
+  return side;
+}
+const CARD_ROW_H = 64;
+// 一栏排名的高度：标题、大数字，加上每档排名一行明细
+const cardBoxH = (s) => 162 + s.rows.length * CARD_ROW_H + (s.foot ? 40 : 0) + 8;
 async function drawCard(r) {
   const W = 1080;
-  const H = 1440;
+  const X = 84;
+  const boxW = 790;
+  const QR_M = 4;
+  const qrSide = (QR_ROWS.length + 6) * QR_M;
   const c = document.createElement('canvas');
-  c.width = W; c.height = H;
-  const ctx = c.getContext('2d');
+  c.width = W;
+  let ctx = c.getContext('2d');
   try { await Promise.all([document.fonts.load('800 90px Oxanium'), document.fonts.load(`700 24px ${MONO}`)]); } catch (e) { /* 用后备字体 */ }
+  const stats = statLines(r);
+  const L = ledgerCalc(r);
+  const chase = chaseLine(r);
+  // 先排版算总高度：栏数、明细行数、追首富那句折几行都会变
+  ctx.font = `500 30px ${CN}`;
+  const chaseLines = chase ? wrapText(ctx, chase.text, boxW) : [];
+  let hlX = X;
+  let hlWrap = false;
+  if (chase) {
+    hlX = X + ctx.measureText(chaseLines[chaseLines.length - 1]).width + 14;
+    ctx.font = `800 40px Oxanium, ${CN}`;
+    hlWrap = hlX + ctx.measureText(chase.hl).width > X + boxW;
+    if (hlWrap) hlX = X;
+  }
+  let contentEnd = 370 + stats.reduce((sum, s) => sum + cardBoxH(s) + 22, 0) + (L.missing ? 0 : 136 + 22);
+  if (chase) contentEnd += 36 + (chaseLines.length - 1) * 46 + (hlWrap ? 50 : 0) + 20;
+  const H = Math.max(1440, Math.ceil(contentEnd + 56 + qrSide + 80));
+  c.height = H;
+  ctx = c.getContext('2d');
   ctx.fillStyle = '#02060a'; ctx.fillRect(0, 0, W, H);
   // 地球压在右下，转到玩家所在的位置；分享图上只画准星，不画标签
   const gx = W * 0.74;
-  const gy = H * 0.9;
+  const gy = H - 144;
   const GR = 560;
   const lat0 = Math.max(-50, Math.min(50, r.lock.lat - 8));
   drawSphere(ctx, gx, gy, GR, lat0, r.lock.lon, 5);
@@ -776,7 +831,6 @@ async function drawCard(r) {
   for (let y = 0; y < H; y += 4) ctx.fillRect(0, y, W, 1);
   corners(ctx, 36, 36, W - 72, H - 72, 44, CYAN);
 
-  const X = 84;
   ctx.font = `700 24px ${MONO}`; ctx.fillStyle = CYAN;
   ctx.fillText('EARTH ONLINE // PLAYER DOSSIER', X, 120);
   ctx.textAlign = 'right'; ctx.fillStyle = AMBER;
@@ -793,35 +847,34 @@ async function drawCard(r) {
   ctx.fillText(metaText, X, 312);
 
   let y = 370;
-  const boxW = 790;
-  const stats = statLines(r);
-  const L = ledgerCalc(r);
-  // 有人生账本时多一块，三栏排名各压矮一点给它腾地方
-  const boxH = !L.missing && stats.length === 3 ? 186 : 210;
-  const k = boxH / 210;
+  const cols = cardRowCols(ctx, stats.flatMap((s) => s.rows));
   for (const s of stats) {
     const col = RC_HEX[s.r];
+    const boxH = cardBoxH(s);
     ctx.fillStyle = 'rgba(2,10,16,.78)'; ctx.fillRect(X, y, boxW, boxH);
     ctx.strokeStyle = 'rgba(79,227,255,.18)'; ctx.lineWidth = 2; ctx.strokeRect(X, y, boxW, boxH);
     ctx.fillStyle = col; ctx.fillRect(X, y, 5, boxH);
     ctx.fillStyle = '#7fa3b0'; ctx.font = `500 28px ${CN}`;
-    ctx.fillText(s.label, X + 34, y + 52 * k);
+    ctx.fillText(s.label, X + 34, y + 52);
     ctx.font = `700 24px ${CN}`;
     const tw = ctx.measureText(s.tag).width + 26;
-    ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.strokeRect(X + boxW - 30 - tw, y + 24 * k, tw, 40);
-    ctx.fillStyle = col; ctx.fillText(s.tag, X + boxW - 30 - tw + 13, y + 24 * k + 29);
+    ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.strokeRect(X + boxW - 30 - tw, y + 24, tw, 40);
+    ctx.fillStyle = col; ctx.fillText(s.tag, X + boxW - 30 - tw + 13, y + 24 + 29);
     ctx.shadowColor = col; ctx.shadowBlur = 24;
-    ctx.font = `800 ${Math.round(88 * k)}px Oxanium, sans-serif`;
+    ctx.font = `800 88px Oxanium, sans-serif`;
     const bt = bigText(s.fmt, s.big);
-    ctx.fillText(bt, X + 34, y + 146 * k);
+    ctx.fillText(bt, X + 34, y + 140);
     ctx.shadowBlur = 0;
     if (s.unit) {
       const bw = ctx.measureText(bt).width;
       ctx.fillStyle = '#dcf7ff'; ctx.font = `500 30px ${CN}`;
-      ctx.fillText(s.unit, X + 34 + bw + 16, y + 144 * k);
+      ctx.fillText(s.unit, X + 34 + bw + 16, y + 138);
     }
-    ctx.fillStyle = '#7fa3b0'; ctx.font = `500 24px ${CN}`;
-    ctx.fillText(s.sub.join('  ｜  '), X + 34, y + boxH - 22);
+    drawCardRows(ctx, s.rows, X + 34, y + 162, boxW - 64, cols);
+    if (s.foot) {
+      ctx.fillStyle = '#7fa3b0'; ctx.font = `500 24px ${CN}`;
+      ctx.fillText(s.foot, X + 34, y + boxH - 22);
+    }
     y += boxH + 22;
   }
   if (!L.missing) {
@@ -841,22 +894,66 @@ async function drawCard(r) {
     ctx.textAlign = 'left';
     y += lh + 22;
   }
-  const chase = chaseLine(r);
   if (chase) {
     ctx.font = `500 30px ${CN}`; ctx.fillStyle = '#7fa3b0';
-    const lines = wrapText(ctx, chase.text, boxW);
-    lines.forEach((ln, i) => ctx.fillText(ln, X, y + 36 + i * 46));
-    let lx = X + ctx.measureText(lines[lines.length - 1]).width + 14;
-    let ly = y + 36 + (lines.length - 1) * 46;
+    chaseLines.forEach((ln, i) => ctx.fillText(ln, X, y + 36 + i * 46));
     ctx.fillStyle = AMBER; ctx.font = `800 40px Oxanium, ${CN}`;
-    if (lx + ctx.measureText(chase.hl).width > X + boxW) { lx = X; ly += 50; }
-    ctx.fillText(chase.hl, lx, ly);
+    ctx.fillText(chase.hl, hlX, y + 36 + (chaseLines.length - 1) * 46 + (hlWrap ? 50 : 0));
   }
-  ctx.fillStyle = '#dcf7ff'; ctx.font = `700 30px ${CN}`;
-  ctx.fillText(t('card.brand'), X, H - 92);
-  ctx.fillStyle = '#4d6b76'; ctx.font = `500 20px ${MONO}`;
-  ctx.fillText('DATA: WID · UN WPP · WORLD BANK · HURUN', X, H - 58);
+  // 页脚：左边二维码，右边站名、网址和数据来源
+  const qy = H - 80 - qrSide;
+  drawQR(ctx, X, qy, QR_M);
+  const tx = X + qrSide + 28;
+  const site = QR_URL.replace(/^https:\/\/|\/$/g, '');
+  // 字底下垫一块暗底，免得地球的光点穿过网址
+  ctx.font = `500 20px ${MONO}`;
+  ctx.fillStyle = 'rgba(2,6,10,.72)'; ctx.fillRect(tx - 14, qy, ctx.measureText(site).width + 28, qrSide);
+  ctx.fillStyle = '#dcf7ff'; ctx.font = `700 34px ${CN}`;
+  ctx.fillText(t('card.brand'), tx, qy + 42);
+  ctx.fillStyle = CYAN; ctx.font = `500 24px ${CN}`;
+  ctx.fillText(t('card.scan'), tx, qy + 84);
+  ctx.fillStyle = '#7fa3b0'; ctx.font = `500 20px ${MONO}`;
+  ctx.fillText(site, tx, qy + 118);
+  ctx.fillStyle = '#4d6b76'; ctx.font = `500 18px ${MONO}`;
+  ctx.fillText('DATA: WID · UN WPP · WORLD BANK · HURUN', tx, qy + 148);
   return c;
+}
+// 每栏下面的排名明细：名字、进度条、TOP 几，下一行小字写第几名、超过多少人
+// 名字和数字的列宽按整张图所有明细行算，几栏的进度条才能上下对齐
+// 名字列最宽 250（Saint Vincent and the Grenadines 这种长国名压窄了写，不然所有进度条都被挤短）
+const CARD_LABEL_MAX = 250;
+const CARD_EST_W = 64;
+function cardRowCols(ctx, rows) {
+  ctx.font = `500 24px ${CN}`;
+  const labelW = Math.min(CARD_LABEL_MAX, Math.max(110, ...rows.map((row) => ctx.measureText(row.label).width + (row.est ? CARD_EST_W : 0))));
+  ctx.font = `700 26px ${MONO}`;
+  return { labelW, valW: Math.max(...rows.map((row) => ctx.measureText(row.val).width)) };
+}
+function drawCardRows(ctx, rows, x, y, w, { labelW, valW }) {
+  const bx = x + labelW + 22;
+  const bw = w - labelW - 22 - valW - 22;
+  rows.forEach((row, i) => {
+    const ry = y + i * CARD_ROW_H;
+    ctx.fillStyle = '#9fc3cf'; ctx.font = `500 24px ${CN}`;
+    const maxLw = labelW - (row.est ? CARD_EST_W : 0);
+    ctx.fillText(row.label, x, ry + 28, maxLw);
+    if (row.est) {
+      const lw = Math.min(maxLw, ctx.measureText(row.label).width);
+      ctx.font = `700 18px ${CN}`;
+      const ew = ctx.measureText(t('est')).width + 12;
+      ctx.strokeStyle = AMBER; ctx.lineWidth = 1.5; ctx.strokeRect(x + lw + 10, ry + 8, ew, 26);
+      ctx.fillStyle = AMBER; ctx.fillText(t('est'), x + lw + 16, ry + 28);
+    }
+    ctx.fillStyle = 'rgba(79,227,255,.12)'; ctx.fillRect(bx, ry + 16, bw, 8);
+    ctx.fillStyle = row.col; ctx.shadowColor = row.col; ctx.shadowBlur = 10;
+    ctx.fillRect(bx, ry + 16, bw * Math.max(0.01, Math.min(1, row.frac)), 8);
+    ctx.shadowBlur = 0;
+    ctx.font = `700 26px ${MONO}`; ctx.textAlign = 'right';
+    ctx.fillText(row.val, x + w, ry + 28);
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#7fa3b0'; ctx.font = `500 20px ${CN}`;
+    ctx.fillText(row.note, bx, ry + 54);
+  });
 }
 async function saveImage() {
   if (!state.result) return;
@@ -1127,12 +1224,25 @@ async function init() {
   renderAll();
   selectProv((provByCode(f?.prov) ?? provByCode('440000')).code);
 
-  for (const id of ['income', 'wealth']) $(`#${id}`).addEventListener('input', () => showParsed(id));
+  // 查过排名之后，打字停下 0.4 秒就重算，不用等离开输入框（不少人改完数字直接往下看，看到的是旧结果）。
+  // 输到一半的（「2.」「19」）先不算，免得错误提示一闪一闪
+  let typing;
+  const typedOk = (id) => {
+    const v = $(`#${id}`).value.trim();
+    return id === 'birth' ? v === '' || /^\d{4}$/.test(v) : !Number.isNaN(parseMoney(v));
+  };
+  for (const id of ['income', 'wealth', 'birth']) {
+    $(`#${id}`).addEventListener('input', () => {
+      if (id !== 'birth') showParsed(id);
+      clearTimeout(typing);
+      typing = setTimeout(() => typedOk(id) && recompute(), 400);
+    });
+  }
   for (const id of ['mi', 'me', 'retire', 'pension']) $(`#${id}`).addEventListener('input', () => { saveLedger(); renderLedger(); });
   $('#ledger-form').addEventListener('submit', (e) => e.preventDefault());
   $('#country').addEventListener('change', () => switchCountry($('#country').value));
   $('#prov').addEventListener('change', () => { markMine(); recompute(); });
-  // 改完离开输入框（change 事件）才重算，打字过程中不跳
+  // 性别下拉框、粘贴后直接离开输入框这类，靠 change 事件重算
   for (const id of ['sex', 'birth', 'income', 'wealth']) $(`#${id}`).addEventListener('change', recompute);
   $('#save-img').addEventListener('click', saveImage);
   $('#country-pick').addEventListener('change', (e) => e.target.value && showCountry(e.target.value));
@@ -1149,6 +1259,8 @@ async function init() {
   });
   // 提交后先让人看到地球转过去锁定，档案在下面，靠表单下的链接过去；没算出结果就别滚
   $('#form').addEventListener('submit', async (e) => {
+    // 打完字马上回车的，别让 0.4 秒后的自动重算再把刚出的结果重画一遍（会打断数字滚动）
+    clearTimeout(typing);
     if (!(await compute(e))) return;
     $('#to-results').hidden = false;
     const gw = $('.globe-wrap').getBoundingClientRect();

@@ -32,7 +32,7 @@ Everything runs in your browser. Nothing you enter is collected or uploaded.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="docs/media/card-en.webp" alt="Share card in English"><br><b>Share card</b><br><sub>A portrait image with the globe turned to your home.</sub></td>
+<td width="50%" valign="top"><img src="docs/media/card-en.webp" alt="Share card in English"><br><b>Share card</b><br><sub>A portrait image with every rank, global and national, plus a QR code for the site.</sub></td>
 <td width="50%" valign="top"><img src="docs/media/card-zh.webp" alt="Share card in Chinese"><br><b>Also in Chinese</b><br><sub>Pick China and a province to get a regional rank too.</sub></td>
 </tr>
 </table>

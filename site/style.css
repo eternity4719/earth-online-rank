@@ -171,7 +171,7 @@ input:focus, select:focus { outline: none; border-color: var(--cyan); box-shadow
 .st-sub { font-size: 12px; color: var(--mute); margin-top: 2px; }
 .pc-foot { margin-top: 14px; font-size: 13px; color: var(--mute); }
 .pc-foot b { color: var(--amber); font-family: var(--mono); }
-.pc-brand { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); font-family: var(--mono); font-size: 10px; color: var(--dim); display: flex; justify-content: space-between; letter-spacing: 1px; }
+.pc-brand { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); font-family: var(--mono); font-size: 10px; color: var(--dim); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; letter-spacing: 1px; }
 
 .breakdown { display: flex; flex-direction: column; gap: 14px; }
 .bk { padding: 16px 18px; }
@@ -182,7 +182,15 @@ input:focus, select:focus { outline: none; border-color: var(--cyan); box-shadow
 .lv > span:first-child { color: var(--mute); }
 .meter { height: 6px; background: rgba(79, 227, 255, .08); position: relative; }
 .meter i { display: block; height: 100%; background: var(--rc); box-shadow: 0 0 10px color-mix(in srgb, var(--rc) 70%, transparent); }
-.lv .rk { font-family: var(--mono); font-weight: 700; text-align: right; min-width: 7.5em; }
+.lv .rk { font-family: var(--mono); font-weight: 700; text-align: right; min-width: 7.5em; color: var(--rc); }
+/* 档案卡每栏下面的排名明细：和右侧同一套行，排得紧一点 */
+.st-rows { margin-top: 4px; }
+.st-rows .lv { margin: 6px 0; font-size: 12px; gap: 1px 10px; grid-template-columns: 5.5em minmax(0, 1fr) auto; }
+.st-rows .lv .rk { min-width: 0; }
+@media (max-width: 420px) {
+  .st-rows .lv { grid-template-columns: auto minmax(40px, 1fr) auto; }
+  .st-rows .lv .note { grid-column: 1 / -1; }
+}
 .lv .note { grid-column: 2 / -1; font-size: 11px; color: var(--mute); font-family: var(--mono), sans-serif; }
 .est { font-size: 10px; color: var(--amber); border: 1px solid rgba(240, 166, 60, .4); padding: 0 4px; margin-left: 4px; }
 
@@ -300,8 +308,8 @@ input:focus, select:focus { outline: none; border-color: var(--cyan); box-shadow
 .lt-rich { margin: 12px 0 0; font-size: 14px; color: var(--mute); }
 .lt-rich b { color: var(--amber); font-family: var(--mono); }
 .pc-ledger { margin-top: 10px; padding: 10px 14px 10px 16px; background: rgba(240, 166, 60, .07); border: 1px solid rgba(240, 166, 60, .3); border-left: 2px solid var(--amber); display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 10px; }
-.pc-ledger span { font-size: 12px; color: var(--mute); }
-.pc-ledger b { grid-row: 2; font-family: var(--disp); font-size: 30px; font-weight: 800; color: var(--amber); text-shadow: 0 0 16px rgba(240, 166, 60, .45); line-height: 1.2; }
+.pc-ledger span { font-size: 12px; color: var(--mute); white-space: nowrap; }
+.pc-ledger b { grid-row: 2; grid-column: 1 / -1; font-family: var(--disp); font-size: 30px; font-weight: 800; color: var(--amber); text-shadow: 0 0 16px rgba(240, 166, 60, .45); line-height: 1.2; }
 .pc-ledger small { grid-row: 1; grid-column: 2; font-size: 10px; color: var(--dim); text-align: right; }
 
 /* 顶栏的 GitHub 链接：窄屏只留图标 */

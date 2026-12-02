@@ -32,7 +32,7 @@
 
 <table>
 <tr>
-<td width="34%" valign="top"><img src="docs/media/card-zh.webp" alt="中文分享卡片"><br><b>分享卡片</b><br><sub>保存成竖版图片，右下角是转到你家乡的地球。</sub></td>
+<td width="34%" valign="top"><img src="docs/media/card-zh.webp" alt="中文分享卡片"><br><b>分享卡片</b><br><sub>保存成竖版图片：全服、国服、区服各档排名都在上面，底下带网址二维码。</sub></td>
 <td width="33%" valign="top"><img src="docs/media/card-en.webp" alt="英文分享卡片"><br><b>English card</b><br><sub>切到英文、选美国，金额按美元算，国服对比的是美国成年人。</sub></td>
 <td width="33%" valign="top"><img src="docs/media/china-zh.webp" alt="区服方块图"><br><b>区服地图</b><br><sub>每格一个省，颜色是人均可支配收入，点一格看本省前 5 富豪和你在这里的排名。</sub></td>
 </tr>
