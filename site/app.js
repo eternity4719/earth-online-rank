@@ -475,7 +475,10 @@ async function compute(e) {
   const prov = C.iso3 === 'CHN' ? provByCode(f.prov) : null;
   const birthOk = f.birth !== '' && Number.isInteger(birth) && birth >= D.birth0 && birth <= year - 18;
   const ex = t('form.incomePh').replace(/^\D+/, '');
-  if (f.birth !== '' && !birthOk) { msg.textContent = t('err.birth', { min: D.birth0, max: year - 18 }); return false; }
+  if (f.birth !== '' && !birthOk) {
+    msg.textContent = t(birth > year - 18 ? 'err.young' : 'err.birth', { min: D.birth0, max: year - 18 });
+    return false;
+  }
   if (Number.isNaN(income) || Number.isNaN(wealth)) { msg.textContent = t('err.parse', { ex }); return false; }
   if (!birthOk && income == null && wealth == null) { msg.textContent = t('err.empty'); return false; }
   msg.textContent = '';

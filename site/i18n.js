@@ -37,6 +37,7 @@ export const DICT = {
   'form.go': ['查询排名', 'Check my rank'],
   'form.toResults': ['查看玩家档案 ↓', 'View player dossier ↓'],
   'err.birth': ['入服年份要在 {min} 到 {max} 之间，这里只和成年人比。', 'Birth year must be between {min} and {max}. Only adults are compared.'],
+  'err.young': ['暂不支持未满 18 岁的玩家：这里比的是成年人的收入和资产，入服年份最晚填 {max}。', 'Players under 18 are not supported yet: income and net worth are compared among adults, so the latest birth year is {max}.'],
   'err.load': ['数据没加载出来，检查网络后刷新再试。', 'Could not load the data. Check your connection and reload.'],
   'err.parse': ['收入或净资产没认出来，写数字就行，如 {ex}。', 'Could not read the income or net worth. Enter a number such as {ex}.'],
   'err.empty': ['至少填一项再查询。', 'Fill in at least one field.'],
