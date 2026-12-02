@@ -164,7 +164,9 @@ const out = {
   provinces,
   life: { surv, ex, year: 2026 },
   population: {
-    worldTotal: wpp.total_population_july1.WORLD['2026'].total,
+    // 页头在线人数按这两个年中值匀速推算
+    worldMid2026: wpp.total_population_july1.WORLD['2026'].total,
+    worldMid2027: wpp.total_population_july1.WORLD['2027'].total,
     chinaTotal: provPop.national.year_end_total_population_10k['2025']['年末总人口 (万人)'] * 1e4,
   },
   countries, regionNames,

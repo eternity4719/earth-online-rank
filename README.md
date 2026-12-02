@@ -39,4 +39,4 @@ python -m http.server 8000 -d site
 
 ## 许可
 
-代码按 [MIT](LICENSE) 许可开源。数据仍归各自来源所有，见上表。
+代码按 [MIT](LICENSE) 许可开源。数据仍归各自来源所有，见上表。数字字体 Oxanium 按 SIL Open Font License 1.1 随仓库分发（`site/fonts/OFL.txt`），放在仓库里是因为 Google Fonts 在国内打不开。
