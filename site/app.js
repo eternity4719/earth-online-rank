@@ -451,6 +451,13 @@ function showParsed(id) {
   const v = parseMoney($(`#${id}`).value);
   $(`#${id}-parsed`).textContent = v == null ? '' : Number.isNaN(v) ? t('parse.bad', { ex: t('form.incomePh').replace(/^\D+/, '') }) : `= ${fmtMoney(v)}`;
 }
+// 入服年份不对时返回提示，对的返回空串。年份输入框不设 max：设了的话按上箭头到 2008 就停住，什么提示都没有
+function birthError(v) {
+  const b = Number(v);
+  const max = D.lifeYear - 18;
+  if (Number.isInteger(b) && b >= D.birth0 && b <= max) return '';
+  return t(b > max ? 'err.young' : 'err.birth', { min: D.birth0, max });
+}
 // 已经查过排名的，改了表单就跟着重算（不放动画、不滚动）
 function recompute() {
   if (state.result) compute();
@@ -473,12 +480,9 @@ async function compute(e) {
   const income = parseMoney(f.income);
   const wealth = parseMoney(f.wealth);
   const prov = C.iso3 === 'CHN' ? provByCode(f.prov) : null;
-  const birthOk = f.birth !== '' && Number.isInteger(birth) && birth >= D.birth0 && birth <= year - 18;
+  const birthOk = f.birth !== '' && !birthError(f.birth);
   const ex = t('form.incomePh').replace(/^\D+/, '');
-  if (f.birth !== '' && !birthOk) {
-    msg.textContent = t(birth > year - 18 ? 'err.young' : 'err.birth', { min: D.birth0, max: year - 18 });
-    return false;
-  }
+  if (f.birth !== '' && !birthOk) { msg.textContent = birthError(f.birth); return false; }
   if (Number.isNaN(income) || Number.isNaN(wealth)) { msg.textContent = t('err.parse', { ex }); return false; }
   if (!birthOk && income == null && wealth == null) { msg.textContent = t('err.empty'); return false; }
   msg.textContent = '';
@@ -1234,9 +1238,18 @@ async function init() {
     const v = $(`#${id}`).value.trim();
     return id === 'birth' ? v === '' || /^\d{4}$/.test(v) : !Number.isNaN(parseMoney(v));
   };
+  // 年份一输满 4 位（或用上下箭头调到）就检查，不对当场提示，不用等点按钮。
+  // 改对了把年份提示收掉：不管它是这里出的还是点查询时出的，别的提示（金额没认出来之类）不动
+  const checkBirth = () => {
+    const v = $('#birth').value.trim();
+    const err = /^\d{4}$/.test(v) ? birthError(v) : '';
+    const msg = $('#form-msg');
+    if (err) msg.textContent = err;
+    else if ([birthError('1'), birthError('9999')].includes(msg.textContent)) msg.textContent = '';
+  };
   for (const id of ['income', 'wealth', 'birth']) {
     $(`#${id}`).addEventListener('input', () => {
-      if (id !== 'birth') showParsed(id);
+      if (id === 'birth') checkBirth(); else showParsed(id);
       clearTimeout(typing);
       typing = setTimeout(() => typedOk(id) && recompute(), 400);
     });
