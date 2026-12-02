@@ -77,7 +77,8 @@ for iso3 in sorted(INFO):
     for sx in SEXES:
         k = (iso3, sx)
         vals = [surv(k, b) for b in range(FIRST_B, LAST_B + 1)]
-        c['surv'][SEXKEY[sx]] = [round(v, 4) for v in vals]
+        # 6 位小数：高死亡率国家早年出生的队列存活率只有万分之几，4 位会被存成 0
+        c['surv'][SEXKEY[sx]] = [round(v, 6) for v in vals]
         c['ex2026'][SEXKEY[sx]] = [round(EX[k][a], 1) for a in range(18, 101)]
         if iso3 in ('CHN', 'USA', 'JPN', 'IND', 'DEU'):
             raw_check[f'{iso3} {sx}'] = {'surv1990': vals[1990 - FIRST_B], 'surv1966': vals[1966 - FIRST_B], 'ex2026_age18': EX[k][18], 'ex2026_age60': EX[k][60]}

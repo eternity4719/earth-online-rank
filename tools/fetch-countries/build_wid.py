@@ -197,6 +197,9 @@ for code, info in sorted(wid_countries.items()):
         'income_avg': float(meta[inc_var]['avg_quality']) if inc and meta.get(inc_var, {}).get('avg_quality') else None,
         'wealth_avg': float(meta['thweal992j']['avg_quality']) if wea and meta.get('thweal992j', {}).get('avg_quality') else None,
     }
+    # 两个 WID 代码对到同一个 ISO3（比如科索沃的 KS、XK）时别静默互相覆盖
+    if iso3 in countries:
+        raise SystemExit(f'{code} 和别的 WID 代码都对到 {iso3}，请在 WID_ALIAS 里定好用哪一个')
     countries[iso3] = {
         'iso2': code, 'name_en': info['shortname'], 'currency': unit, 'currency_note': note,
         'income': pack(inc, inc_var),

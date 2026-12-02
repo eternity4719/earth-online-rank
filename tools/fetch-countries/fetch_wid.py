@@ -127,12 +127,15 @@ def fetch_meta(code):
         return code, 'skip'
     raw = b''.join(member_stream(fn)).decode('utf-8')
     rows = list(csv.reader(io.StringIO(raw, newline=''), delimiter=';'))
-    with open(dst, 'w', encoding='utf-8', newline='') as f:
+    # 先写临时文件再改名：中途被打断不会留下半截文件被下次当成已完成
+    tmp = dst + '.part'
+    with open(tmp, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f, delimiter=';')
         w.writerow(rows[0])
         for row in rows[1:]:
             if len(row) > 1 and row[1] in KEEP:
                 w.writerow(row)
+    os.replace(tmp, dst)
     return code, 'ok'
 
 
@@ -142,6 +145,7 @@ codes = [r['alpha2'] for r in csv.DictReader(io.StringIO(countries_raw.decode('u
 print(len(codes), '个两字母代码', file=sys.stderr)
 
 jobs = [(fetch_meta, c) for c in codes] + [(fetch_data, c) for c in codes]
+failed = 0
 with cf.ThreadPoolExecutor(6) as ex:
     futs = {ex.submit(f, c): (f.__name__, c) for f, c in jobs}
     for k, fu in enumerate(cf.as_completed(futs), 1):
@@ -149,4 +153,8 @@ with cf.ThreadPoolExecutor(6) as ex:
         try:
             print(k, len(jobs), name, *fu.result(), file=sys.stderr, flush=True)
         except Exception as e:  # 失败的下次重跑会补
+            failed += 1
             print(k, len(jobs), name, c, 'FAIL', e, file=sys.stderr, flush=True)
+if failed:
+    print(f'{failed} 个任务失败，重跑一次会补上', file=sys.stderr)
+    sys.exit(1)

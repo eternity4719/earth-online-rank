@@ -9,7 +9,7 @@
 | `wid-thresholds.json` | 从 WID 原始 CSV 整理出的分位门槛：中国、全世界（PPP）、全世界（市场汇率）三套，收入和财富都有，外加换算系数。字段含义写在文件开头的 `_说明` 里 |
 | `nbs-income-2025.json` | 国家统计局 2025 年全国居民人均可支配收入（平均数、中位数、五等份）和 31 个省区市 2021-2025 年的平均数，加上广西的中位数 |
 | `ubs-gwr2026-check.json` | UBS《Global Wealth Report 2026》财富金字塔的几个数，只作对照 |
-| `wid/` | WID 原始文件。大的 CSV 用 gzip 压缩存放（`gzip -dc` 解开后和官网文件逐字节相同，SHA-256 写在 `wid-thresholds.json` 的 `_说明.原始文件SHA256`） |
+| `wid/` | WID 原始文件。大的 CSV 用 gzip 压缩存放（`gzip -dc` 解开后和官网文件逐字节相同，SHA-256 写在 `wid-thresholds.json` 的 `_说明.原始文件SHA256`）。这些 `.csv.gz` 太大，被 `.gitignore` 排除、不在仓库里，要的话按本文的取法重新下载，仓库里只有 `WID_countries.csv` 和这份说明 |
 | `nbs/` | 国家统计局两份发布页、广西统计公报的原始 HTML |
 | `nbs/api/` | 国家统计局数据库接口的原始 JSON 响应（目录树、指标列表、地区列表，`prov/es_<地区码>.json` 是每个省的数据） |
 

@@ -4,6 +4,8 @@
 
 ## 一、文件清单
 
+网站最后没有用真地图（改用方块示意图和点阵地球），下表前三行和 `richlist.json`（含福布斯数据）都被 `.gitignore` 排除，不在仓库里，只是取数时的记录。仓库里实际有的是这份说明和 `hurun-2026.json`（网页用的富豪榜，由 `tools/hurun-*.mjs` 生成）。
+
 | 文件 | 大小（字节） | 内容 | 来源 |
 |---|---|---|---|
 | `world_ne10m_chn-pov_simplified5pct.geojson` | 595024 | 世界国家级（admin 0）边界，中国视角，246 个要素 | Natural Earth 10m 中国视角包，经 mapshaper 简化 |

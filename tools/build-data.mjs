@@ -45,12 +45,20 @@ const world = {
 };
 
 // ---------- 富豪条目 ----------
-const richOf = (e) => ({
-  zh: e.name_zh, en: e.name_en ?? e.name_zh,
-  cny: e.wealth_cny_100m * 1e8,
-  usd: e.wealth_usd_billion != null ? e.wealth_usd_billion * 1e9 : e.wealth_usd_million * 1e6,
-  coZh: e.company_zh ?? '', coEn: e.company_en ?? e.company_zh ?? '',
-});
+// 全球榜的美元身家取整到十亿，小国首富最多差三成；改用人民币字段除以榜单自己的隐含汇率（按前 10 名算）
+const g10 = rich.hurun_global_2026.entries.slice(0, 10);
+const GLOBAL_CNY_PER_USD = g10.reduce((s, e) => s + e.wealth_cny_100m * 1e8, 0) / g10.reduce((s, e) => s + e.wealth_usd_billion * 1e9, 0);
+const hasHan = (s) => /[一-鿿]/.test(s ?? '');
+const richOf = (e) => {
+  const cny = e.wealth_cny_100m * 1e8;
+  // 胡润中文字段里的外国公司名常是去掉空格的英文（MetaPlatforms），这种用英文原名
+  const coEn = e.company_en ?? e.company_zh ?? '';
+  return {
+    zh: e.name_zh, en: e.name_en ?? e.name_zh, cny,
+    usd: e.wealth_usd_billion != null ? cny / GLOBAL_CNY_PER_USD : e.wealth_usd_million * 1e6,
+    coZh: hasHan(e.company_zh) ? e.company_zh : coEn, coEn,
+  };
+};
 
 // ---------- 中国各省 ----------
 // [简称, 英文名, 方块列, 方块行]；台港澳没有统计局分省数据，只放方块和首富
@@ -121,6 +129,15 @@ const EXTRA = {
   GGY: { zh: '根西', lat: 49.45, lon: -2.54, region: 'ECS' },
   JEY: { zh: '泽西', lat: 49.19, lon: -2.11, region: 'ECS' },
   MSR: { zh: '蒙特塞拉特', lat: 16.74, lon: -62.19, region: 'LCN' },
+  // 下面这几个世界银行表里有名字、但经纬度是空的
+  CUW: { lat: 12.11, lon: -68.93 }, GIB: { lat: 36.14, lon: -5.35 }, PSE: { lat: 31.9, lon: 35.2 },
+  SXM: { lat: 18.03, lon: -63.05 }, CHI: { lat: 49.45, lon: -2.54 }, MAF: { lat: 18.07, lon: -63.08 },
+};
+// 世界银行的中文国名有繁体、多余空格和正式全称，换成常用叫法
+const ZH_FIX = {
+  AND: '安道尔', CZE: '捷克', DOM: '多米尼加', EGY: '埃及', FSM: '密克罗尼西亚', GNB: '几内亚比绍', IRN: '伊朗',
+  NRU: '瑙鲁', PRK: '朝鲜', KOR: '韩国', RUS: '俄罗斯', SOM: '索马里', SVK: '斯洛伐克', SYR: '叙利亚', VEN: '委内瑞拉',
+  VGB: '英属维尔京群岛', YEM: '也门', BRN: '文莱', PSE: '巴勒斯坦',
 };
 const REGION_EN = {
   EAS: 'East Asia & Pacific', ECS: 'Europe & Central Asia', LCN: 'Latin America & Caribbean',
@@ -133,6 +150,7 @@ const EN_FIX = {
   USA: 'United States', SWZ: 'Eswatini', KOR: 'South Korea', PRK: 'North Korea', LAO: 'Laos', VNM: 'Vietnam',
   RUS: 'Russia', SYR: 'Syria', BRN: 'Brunei', CIV: "Côte d'Ivoire", COG: 'Congo (Brazzaville)', COD: 'DR Congo',
   IRN: 'Iran', TUR: 'Türkiye', CZE: 'Czechia', MAC: 'Macao', HKG: 'Hong Kong',
+  VGB: 'British Virgin Islands', CHI: 'Channel Islands', MAF: 'Saint Martin (French part)', SXM: 'Sint Maarten', PSE: 'Palestine',
 };
 const isos = new Set([...Object.keys(wb), ...Object.keys(widC)]);
 const countries = [...isos].map((iso) => {
@@ -140,7 +158,7 @@ const countries = [...isos].map((iso) => {
   const x = EXTRA[iso] ?? {};
   return {
     iso3: iso, iso2: w?.iso2Code ?? widC[iso]?.iso2 ?? null,
-    zh: w?.name ?? x.zh ?? widC[iso]?.name_en ?? iso,
+    zh: ZH_FIX[iso] ?? (w?.name ?? x.zh ?? widC[iso]?.name_en ?? iso).trim(),
     en: EN_FIX[iso] ?? widC[iso]?.name_en ?? wppC[iso]?.name_en ?? w?.name ?? iso,
     region: w?.region.id ?? x.region ?? null,
     lat: w?.latitude ? +w.latitude : x.lat ?? null,
@@ -157,6 +175,23 @@ const noZh = countries.filter((c) => c.sel && c.zh === c.en).map((c) => c.iso3);
 const byCountryRich = {};
 for (const e of rich.hurun_global_2026_by_country.entries) (byCountryRich[e.iso3] ??= []).push(richOf(e));
 byCountryRich.CHN = rich.hurun_china_2026_mainland_residence_top10.entries.map(richOf);
+// 港澳台的国服榜和区服方块用同一张百富榜（2026-10），免得同一个人在两处身家、排名不一样
+byCountryRich.HKG = richProv['香港'] ?? [];
+byCountryRich.TWN = richProv['台湾'] ?? [];
+byCountryRich.MAC = richProv['澳门'] ?? [];
+
+// 写之前先自检，数据有坑就别生成
+const problems = [];
+const checkTh = (name, t) => {
+  if (!t) return;
+  if (t.length !== 127) problems.push(`${name} 门槛不是 127 项`);
+  for (let i = 0; i < t.length; i++) {
+    if (!Number.isFinite(t[i][1])) problems.push(`${name} 第 ${i} 项不是数`);
+    if (i && t[i][1] < t[i - 1][1]) problems.push(`${name} 第 ${i} 项比上一项小`);
+  }
+};
+checkTh('world.pretax.PPP', world.pretax.PPP); checkTh('world.pretax.MER', world.pretax.MER);
+checkTh('world.wealth.PPP', world.wealth.PPP); checkTh('world.wealth.MER', world.wealth.MER);
 
 rmSync(join(root, 'site/c'), { recursive: true, force: true });
 mkdirSync(join(root, 'site/c'));
@@ -167,23 +202,33 @@ for (const c of countries.filter((x) => x.sel)) {
   const p = wppC[c.iso3];
   const file = {
     iso3: c.iso3, cur: w.currency, ppp: w.ppp, mer: w.mer, adults: w.adults,
-    pretax: w.pretax.th, pretaxYear: w.pretax.year,
-    wealth: w.wealth?.th ?? null, wealthYear: w.wealth?.year ?? null,
+    pretax: w.pretax.th, wealth: w.wealth?.th ?? null,
     surv: p.surv, ex: p.ex2026,
     rich: byCountryRich[c.iso3] ?? [],
-    richSource: c.iso3 === 'CHN' ? 'hurun-china' : 'hurun-global',
   };
+  checkTh(`${c.iso3}.pretax`, file.pretax);
+  checkTh(`${c.iso3}.wealth`, file.wealth);
+  for (const s of SEXES) {
+    if (file.surv[s]?.length !== 2008 - BIRTH0 + 1) problems.push(`${c.iso3} surv.${s} 长度不对`);
+    if (file.ex[s]?.length !== 100 - AGE0 + 1) problems.push(`${c.iso3} ex.${s} 长度不对`);
+  }
+  if (!(file.ppp > 0 && file.mer > 0 && file.adults > 0)) problems.push(`${c.iso3} 换算系数或人口缺失`);
+  if (file.rich.some((r) => !(r.cny > 0 && r.usd > 0))) problems.push(`${c.iso3} 富豪身家缺失`);
   const s = JSON.stringify(file);
   writeFileSync(join(root, `site/c/${c.iso3}.json`), s);
   written++;
   bytes += s.length;
 }
 
+if (problems.length) {
+  console.error(`数据自检没通过（${problems.length} 处）：\n${problems.slice(0, 30).join('\n')}`);
+  process.exit(1);
+}
+
+// 不写构建日期：产物要能逐字节复现，CI 才能比对仓库里的文件是不是最新的
 const out = {
-  built: new Date().toISOString().slice(0, 10),
-  priceYear: 2025, birth0: BIRTH0, age0: AGE0, lifeYear: 2026,
+  birth0: BIRTH0, age0: AGE0, lifeYear: 2026,
   world,
-  nbs: { natMean, natMedian: nbs.national_2025.median.all, year: 2025 },
   provinces, countries, regions,
   rich: { world: rich.hurun_global_2026.entries.map(richOf) },
   population: {

@@ -3,7 +3,9 @@ name: 发布到 GitHub Pages
 on:
   push:
     branches: [main]
-    paths: ['site/**', '.github/workflows/pages.yml']
+    paths: ['site/**', 'data/raw/**', 'tools/**', '.github/workflows/pages.yml']
+  pull_request:
+    paths: ['site/**', 'data/raw/**', 'tools/**']
   workflow_dispatch:
 
 permissions:
@@ -12,11 +14,28 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
+  # 重新构建一遍，和仓库里的 site/ 比对：改了数据或构建脚本却忘了重跑，就在这里拦下
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/build-data.mjs
+      - name: 生成的文件要和仓库里的一致
+        run: |
+          git status --porcelain site/
+          git diff --quiet --exit-code site/ && test -z "$(git status --porcelain site/)" \
+            || { echo "site/ 下的生成文件不是最新的，请在本地跑 node tools/build-data.mjs 后一起提交"; exit 1; }
+
   deploy:
+    needs: check
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

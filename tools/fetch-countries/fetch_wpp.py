@@ -22,6 +22,8 @@ UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
 SEG = 16 * 1024 * 1024
 
 out = sys.argv[1]
+if '--proxy' in sys.argv and sys.argv.index('--proxy') + 1 >= len(sys.argv):
+    raise SystemExit('--proxy 后面要跟代理地址，比如 --proxy http://127.0.0.1:7890')
 proxy = sys.argv[sys.argv.index('--proxy') + 1] if '--proxy' in sys.argv else None
 os.makedirs(out, exist_ok=True)
 opener = urllib.request.build_opener(urllib.request.ProxyHandler({'https': proxy, 'http': proxy} if proxy else {}))
@@ -80,8 +82,18 @@ for n, (size, md5, lm) in info.items():
             d = open(os.path.join(out, p), 'rb').read()
             h.update(d); f.write(d)
     if os.path.getsize(tmp) != size or (md5 and base64.b64encode(h.digest()).decode() != md5):
-        raise IOError(f'{n}: 大小或 MD5 不符')
+        # 坏的分段留着的话，下次重跑会因为大小对而跳过，永远拼出同一个坏文件，所以一起删掉
+        for p in parts + [os.path.basename(tmp)]:
+            try:
+                os.remove(os.path.join(out, p))
+            except OSError:
+                pass
+        raise IOError(f'{n}: 大小或 MD5 不符，分段已删除，重跑会重新下载')
     os.replace(tmp, dst)
     for p in parts:
-        os.remove(os.path.join(out, p))
+        # 另一个进程可能同时在拼，删不掉就留给它
+        try:
+            os.remove(os.path.join(out, p))
+        except OSError:
+            pass
     print(n, size, 'MD5 ok', lm, file=sys.stderr)

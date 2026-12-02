@@ -90,5 +90,8 @@ out.lists.hurun_china_2026_mainland_residence_top10 = {
 writeFileSync(outPath, JSON.stringify(out, null, 2));
 const count = Object.fromEntries(PROVINCES.map((p) => [p, entries.filter((e) => e.province === p).length]));
 console.log(`写入 ${entries.length} 条；各省人数：${Object.entries(count).map(([k, v]) => `${k}${v}`).join(' ')}`);
-const unknown = raw.rows.filter((r) => !r.hs_Character.some((c) => provinceOf(c.hs_Character_Permanent_Cn))).length;
+const unknownRows = raw.rows.filter((r) => !r.hs_Character.some((c) => provinceOf(c.hs_Character_Permanent_Cn)));
+const unknown = unknownRows.length;
+const unknownText = [...new Set(unknownRows.flatMap((r) => r.hs_Character.map((c) => c.hs_Character_Permanent_Cn)).filter(Boolean))];
+if (unknownText.length) console.log(`归不了省的居住地写法（多半在境外）：${unknownText.join('，')}`);
 console.log(`居住地不在中国（含港澳台）或没写的：${unknown} 人，不归任何省`);

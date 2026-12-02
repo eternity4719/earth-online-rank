@@ -55,10 +55,10 @@ const entry = (r) => ({
 });
 const rows = [...raw.rows].sort((a, b) => a.hs_Rank_Global_Ranking - b.hs_Rank_Global_Ranking);
 const byCountry = {};
-let unknown = 0;
+const unknown = [];
 for (const r of rows) {
   const isos = [...new Set(r.hs_Character.map((c) => countryOf(c.hs_Character_Permanent_Cn)).filter(Boolean))];
-  if (!isos.length) unknown++;
+  if (!isos.length) unknown.push(r.hs_Character.map((c) => c.hs_Character_Permanent_Cn || '（空）').join('/'));
   for (const iso of isos) (byCountry[iso] ??= []).push({ ...entry(r), iso3: iso });
 }
 const entries = [];
@@ -83,4 +83,7 @@ out.lists.hurun_global_2026_by_country = {
   entries,
 };
 writeFileSync(outPath, JSON.stringify(out, null, 2));
-console.log(`全球榜 ${rows.length} 人，归不了国的 ${unknown} 人；写入 ${Object.keys(byCountry).length - 1} 个国家和地区共 ${entries.length} 条`);
+console.log(`全球榜 ${rows.length} 人，归不了国的 ${unknown.length} 人；写入 ${Object.keys(byCountry).length - 1} 个国家和地区共 ${entries.length} 条`);
+// 归不了国的居住地原文列出来，别名表漏了什么一眼能看到（空的不列）
+const unknownText = [...new Set(unknown.filter((u) => !/^（空）(\/（空）)*$/.test(u)))];
+if (unknownText.length) console.log(`归不了国的居住地写法：${unknownText.join('，')}`);
