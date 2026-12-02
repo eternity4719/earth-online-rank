@@ -1,0 +1,3336 @@
+{
+"query": {
+"cid": "96c74b9bdfcf480192ff566bffc50bb0",
+"indicatorIds": [
+"292f0860a4c944bfab80e61eae661059",
+"70551bf07b3346b4a6e6c6406c02c0d5",
+"e8be2f4b486648c08dfda43de4deecef"
+],
+"dts": "1990YY-2025YY",
+"endpoint": "POST https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData (one request per region)"
+},
+"rows": [
+{
+"year": "2020YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "82.49"
+},
+{
+"year": "2020YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "80.43"
+},
+{
+"year": "2020YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "84.62"
+},
+{
+"year": "2010YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "80.18"
+},
+{
+"year": "2010YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "78.28"
+},
+{
+"year": "2010YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "82.21"
+},
+{
+"year": "2000YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "76.10"
+},
+{
+"year": "2000YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.33"
+},
+{
+"year": "2000YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "78.01"
+},
+{
+"year": "1990YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.86"
+},
+{
+"year": "1990YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.07"
+},
+{
+"year": "1990YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "74.93"
+},
+{
+"year": "2020YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "81.30"
+},
+{
+"year": "2020YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "79.32"
+},
+{
+"year": "2020YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "83.40"
+},
+{
+"year": "2010YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "78.89"
+},
+{
+"year": "2010YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "77.42"
+},
+{
+"year": "2010YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.48"
+},
+{
+"year": "2000YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.91"
+},
+{
+"year": "2000YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "73.31"
+},
+{
+"year": "2000YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "76.63"
+},
+{
+"year": "1990YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.32"
+},
+{
+"year": "1990YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.03"
+},
+{
+"year": "1990YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.73"
+},
+{
+"year": "2020YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.75"
+},
+{
+"year": "2020YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.20"
+},
+{
+"year": "2020YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.52"
+},
+{
+"year": "2010YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.97"
+},
+{
+"year": "2010YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.70"
+},
+{
+"year": "2010YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.47"
+},
+{
+"year": "2000YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.54"
+},
+{
+"year": "2000YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.68"
+},
+{
+"year": "2000YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "74.57"
+},
+{
+"year": "1990YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "70.35"
+},
+{
+"year": "1990YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "68.47"
+},
+{
+"year": "1990YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "72.53"
+},
+{
+"year": "2020YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.91"
+},
+{
+"year": "2020YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.64"
+},
+{
+"year": "2020YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.47"
+},
+{
+"year": "2010YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.92"
+},
+{
+"year": "2010YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.87"
+},
+{
+"year": "2010YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.28"
+},
+{
+"year": "2000YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.65"
+},
+{
+"year": "2000YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.96"
+},
+{
+"year": "2000YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.57"
+},
+{
+"year": "1990YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "68.97"
+},
+{
+"year": "1990YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "67.33"
+},
+{
+"year": "1990YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "70.93"
+},
+{
+"year": "2020YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.56"
+},
+{
+"year": "2020YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.98"
+},
+{
+"year": "2020YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.45"
+},
+{
+"year": "2010YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.44"
+},
+{
+"year": "2010YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.04"
+},
+{
+"year": "2010YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.27"
+},
+{
+"year": "2000YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "69.87"
+},
+{
+"year": "2000YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "68.29"
+},
+{
+"year": "2000YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "71.79"
+},
+{
+"year": "1990YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "65.68"
+},
+{
+"year": "1990YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "64.47"
+},
+{
+"year": "1990YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "67.22"
+},
+{
+"year": "2020YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "78.68"
+},
+{
+"year": "2020YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.96"
+},
+{
+"year": "2020YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "81.54"
+},
+{
+"year": "2010YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "76.38"
+},
+{
+"year": "2010YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.12"
+},
+{
+"year": "2010YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "78.86"
+},
+{
+"year": "2000YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "73.34"
+},
+{
+"year": "2000YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.51"
+},
+{
+"year": "2000YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "75.36"
+},
+{
+"year": "1990YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "70.22"
+},
+{
+"year": "1990YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "68.72"
+},
+{
+"year": "1990YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "71.94"
+},
+{
+"year": "2020YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "78.41"
+},
+{
+"year": "2020YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.62"
+},
+{
+"year": "2020YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "81.40"
+},
+{
+"year": "2010YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "76.18"
+},
+{
+"year": "2010YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.12"
+},
+{
+"year": "2010YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "78.44"
+},
+{
+"year": "2000YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "73.10"
+},
+{
+"year": "2000YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.38"
+},
+{
+"year": "2000YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "75.04"
+},
+{
+"year": "1990YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "67.95"
+},
+{
+"year": "1990YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "66.65"
+},
+{
+"year": "1990YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "69.49"
+},
+{
+"year": "2020YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "78.25"
+},
+{
+"year": "2020YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.33"
+},
+{
+"year": "2020YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "81.42"
+},
+{
+"year": "2010YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "75.98"
+},
+{
+"year": "2010YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "73.52"
+},
+{
+"year": "2010YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "78.81"
+},
+{
+"year": "2000YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.37"
+},
+{
+"year": "2000YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.39"
+},
+{
+"year": "2000YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "74.66"
+},
+{
+"year": "1990YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "66.97"
+},
+{
+"year": "1990YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "65.50"
+},
+{
+"year": "1990YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "68.73"
+},
+{
+"year": "2020YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "82.55"
+},
+{
+"year": "2020YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "80.39"
+},
+{
+"year": "2020YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "84.87"
+},
+{
+"year": "2010YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "80.26"
+},
+{
+"year": "2010YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "78.20"
+},
+{
+"year": "2010YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "82.44"
+},
+{
+"year": "2000YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "78.14"
+},
+{
+"year": "2000YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "76.22"
+},
+{
+"year": "2000YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.04"
+},
+{
+"year": "1990YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.90"
+},
+{
+"year": "1990YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.77"
+},
+{
+"year": "1990YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.02"
+},
+{
+"year": "2020YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "79.32"
+},
+{
+"year": "2020YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "77.02"
+},
+{
+"year": "2020YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "81.83"
+},
+{
+"year": "2010YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "76.63"
+},
+{
+"year": "2010YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.60"
+},
+{
+"year": "2010YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "78.81"
+},
+{
+"year": "2000YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "73.91"
+},
+{
+"year": "2000YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.69"
+},
+{
+"year": "2000YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "76.23"
+},
+{
+"year": "1990YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.37"
+},
+{
+"year": "1990YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.26"
+},
+{
+"year": "1990YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.57"
+},
+{
+"year": "2020YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "80.19"
+},
+{
+"year": "2020YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "78.09"
+},
+{
+"year": "2020YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "82.58"
+},
+{
+"year": "2010YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.73"
+},
+{
+"year": "2010YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.58"
+},
+{
+"year": "2010YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.21"
+},
+{
+"year": "2000YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.70"
+},
+{
+"year": "2000YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.50"
+},
+{
+"year": "2000YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.21"
+},
+{
+"year": "1990YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.78"
+},
+{
+"year": "1990YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.66"
+},
+{
+"year": "1990YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "74.24"
+},
+{
+"year": "2020YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.96"
+},
+{
+"year": "2020YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.52"
+},
+{
+"year": "2020YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.72"
+},
+{
+"year": "2010YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "75.08"
+},
+{
+"year": "2010YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.65"
+},
+{
+"year": "2010YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.84"
+},
+{
+"year": "2000YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.85"
+},
+{
+"year": "2000YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.18"
+},
+{
+"year": "2000YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.59"
+},
+{
+"year": "1990YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "69.48"
+},
+{
+"year": "1990YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "67.75"
+},
+{
+"year": "1990YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "71.36"
+},
+{
+"year": "2020YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "78.49"
+},
+{
+"year": "2020YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.81"
+},
+{
+"year": "2020YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "81.55"
+},
+{
+"year": "2010YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "75.76"
+},
+{
+"year": "2010YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "73.27"
+},
+{
+"year": "2010YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "78.64"
+},
+{
+"year": "2000YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.55"
+},
+{
+"year": "2000YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.30"
+},
+{
+"year": "2000YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "75.07"
+},
+{
+"year": "1990YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "68.57"
+},
+{
+"year": "1990YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "66.49"
+},
+{
+"year": "1990YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "70.93"
+},
+{
+"year": "2020YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.64"
+},
+{
+"year": "2020YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.08"
+},
+{
+"year": "2020YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.52"
+},
+{
+"year": "2010YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.33"
+},
+{
+"year": "2010YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.94"
+},
+{
+"year": "2010YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.06"
+},
+{
+"year": "2000YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "68.95"
+},
+{
+"year": "2000YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "68.37"
+},
+{
+"year": "2000YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "69.32"
+},
+{
+"year": "1990YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "66.11"
+},
+{
+"year": "1990YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "64.87"
+},
+{
+"year": "1990YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "67.49"
+},
+{
+"year": "2020YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "79.18"
+},
+{
+"year": "2020YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "76.46"
+},
+{
+"year": "2020YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "82.11"
+},
+{
+"year": "2010YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "76.46"
+},
+{
+"year": "2010YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.05"
+},
+{
+"year": "2010YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "79.06"
+},
+{
+"year": "2000YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "73.92"
+},
+{
+"year": "2000YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.70"
+},
+{
+"year": "2000YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "76.26"
+},
+{
+"year": "1990YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "70.57"
+},
+{
+"year": "1990YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "68.64"
+},
+{
+"year": "1990YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "72.67"
+},
+{
+"year": "2020YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.60"
+},
+{
+"year": "2020YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.59"
+},
+{
+"year": "2020YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.84"
+},
+{
+"year": "2010YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.57"
+},
+{
+"year": "2010YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.84"
+},
+{
+"year": "2010YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.59"
+},
+{
+"year": "2000YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.54"
+},
+{
+"year": "2000YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.67"
+},
+{
+"year": "2000YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.41"
+},
+{
+"year": "1990YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "70.15"
+},
+{
+"year": "1990YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "67.96"
+},
+{
+"year": "1990YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "72.55"
+},
+{
+"year": "2020YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "78.00"
+},
+{
+"year": "2020YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.73"
+},
+{
+"year": "2020YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.53"
+},
+{
+"year": "2010YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.87"
+},
+{
+"year": "2010YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.68"
+},
+{
+"year": "2010YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.35"
+},
+{
+"year": "2000YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.08"
+},
+{
+"year": "2000YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.31"
+},
+{
+"year": "2000YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.02"
+},
+{
+"year": "1990YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "67.25"
+},
+{
+"year": "1990YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "65.51"
+},
+{
+"year": "1990YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "69.23"
+},
+{
+"year": "2020YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.88"
+},
+{
+"year": "2020YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.36"
+},
+{
+"year": "2020YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.75"
+},
+{
+"year": "2010YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.70"
+},
+{
+"year": "2010YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.28"
+},
+{
+"year": "2010YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.48"
+},
+{
+"year": "2000YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "70.66"
+},
+{
+"year": "2000YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.05"
+},
+{
+"year": "2000YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "72.47"
+},
+{
+"year": "1990YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "66.93"
+},
+{
+"year": "1990YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "65.41"
+},
+{
+"year": "1990YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "68.70"
+},
+{
+"year": "2020YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "79.31"
+},
+{
+"year": "2020YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "76.75"
+},
+{
+"year": "2020YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "82.22"
+},
+{
+"year": "2010YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "76.49"
+},
+{
+"year": "2010YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.00"
+},
+{
+"year": "2010YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "79.37"
+},
+{
+"year": "2000YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "73.27"
+},
+{
+"year": "2000YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.79"
+},
+{
+"year": "2000YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "75.93"
+},
+{
+"year": "1990YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.52"
+},
+{
+"year": "1990YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.71"
+},
+{
+"year": "1990YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "75.43"
+},
+{
+"year": "2020YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "78.06"
+},
+{
+"year": "2020YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.64"
+},
+{
+"year": "2020YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "81.98"
+},
+{
+"year": "2010YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "75.11"
+},
+{
+"year": "2010YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.77"
+},
+{
+"year": "2010YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "79.05"
+},
+{
+"year": "2000YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.29"
+},
+{
+"year": "2000YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.07"
+},
+{
+"year": "2000YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.75"
+},
+{
+"year": "1990YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "68.72"
+},
+{
+"year": "1990YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "67.17"
+},
+{
+"year": "1990YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "70.34"
+},
+{
+"year": "2020YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "79.05"
+},
+{
+"year": "2020YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.83"
+},
+{
+"year": "2020YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "82.84"
+},
+{
+"year": "2010YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "76.30"
+},
+{
+"year": "2010YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "73.20"
+},
+{
+"year": "2010YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.01"
+},
+{
+"year": "2000YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.92"
+},
+{
+"year": "2000YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.66"
+},
+{
+"year": "2000YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "75.26"
+},
+{
+"year": "1990YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "70.01"
+},
+{
+"year": "1990YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "66.93"
+},
+{
+"year": "1990YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.28"
+},
+{
+"year": "2020YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "78.56"
+},
+{
+"year": "2020YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.86"
+},
+{
+"year": "2020YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "81.64"
+},
+{
+"year": "2010YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "75.70"
+},
+{
+"year": "2010YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "73.16"
+},
+{
+"year": "2010YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "78.60"
+},
+{
+"year": "2000YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.73"
+},
+{
+"year": "2000YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.84"
+},
+{
+"year": "2000YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.89"
+},
+{
+"year": "2020YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.79"
+},
+{
+"year": "2020YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.01"
+},
+{
+"year": "2020YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.93"
+},
+{
+"year": "2010YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.75"
+},
+{
+"year": "2010YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.25"
+},
+{
+"year": "2010YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.59"
+},
+{
+"year": "2000YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.20"
+},
+{
+"year": "2000YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "69.25"
+},
+{
+"year": "2000YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "73.39"
+},
+{
+"year": "1990YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "66.33"
+},
+{
+"year": "1990YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "65.06"
+},
+{
+"year": "1990YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "67.70"
+},
+{
+"year": "2020YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "75.20"
+},
+{
+"year": "2020YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.09"
+},
+{
+"year": "2020YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "78.71"
+},
+{
+"year": "2010YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "71.10"
+},
+{
+"year": "2010YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "68.43"
+},
+{
+"year": "2010YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "74.11"
+},
+{
+"year": "2000YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "65.96"
+},
+{
+"year": "2000YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "64.54"
+},
+{
+"year": "2000YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "67.57"
+},
+{
+"year": "1990YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "64.29"
+},
+{
+"year": "1990YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "63.04"
+},
+{
+"year": "1990YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "65.63"
+},
+{
+"year": "2020YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.02"
+},
+{
+"year": "2020YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.98"
+},
+{
+"year": "2020YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.55"
+},
+{
+"year": "2010YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "69.54"
+},
+{
+"year": "2010YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "67.06"
+},
+{
+"year": "2010YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "72.43"
+},
+{
+"year": "2000YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "65.49"
+},
+{
+"year": "2000YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "64.24"
+},
+{
+"year": "2000YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "66.89"
+},
+{
+"year": "1990YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "63.49"
+},
+{
+"year": "1990YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "62.08"
+},
+{
+"year": "1990YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "64.98"
+},
+{
+"year": "2020YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.19"
+},
+{
+"year": "2020YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.27"
+},
+{
+"year": "2020YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "74.75"
+},
+{
+"year": "2010YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "68.17"
+},
+{
+"year": "2010YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "66.33"
+},
+{
+"year": "2010YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "70.07"
+},
+{
+"year": "2000YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "64.37"
+},
+{
+"year": "2000YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "62.52"
+},
+{
+"year": "2000YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "66.15"
+},
+{
+"year": "1990YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "59.64"
+},
+{
+"year": "1990YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "57.64"
+},
+{
+"year": "1990YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "61.57"
+},
+{
+"year": "2020YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "77.80"
+},
+{
+"year": "2020YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "75.59"
+},
+{
+"year": "2020YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "80.24"
+},
+{
+"year": "2010YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "74.68"
+},
+{
+"year": "2010YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "72.84"
+},
+{
+"year": "2010YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "76.74"
+},
+{
+"year": "2000YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "70.07"
+},
+{
+"year": "2000YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "68.92"
+},
+{
+"year": "2000YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "71.30"
+},
+{
+"year": "1990YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "67.40"
+},
+{
+"year": "1990YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "66.23"
+},
+{
+"year": "1990YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "68.79"
+},
+{
+"year": "2020YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "75.64"
+},
+{
+"year": "2020YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "73.64"
+},
+{
+"year": "2020YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.85"
+},
+{
+"year": "2010YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.23"
+},
+{
+"year": "2010YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.60"
+},
+{
+"year": "2010YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "74.06"
+},
+{
+"year": "2000YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "67.47"
+},
+{
+"year": "2000YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "66.77"
+},
+{
+"year": "2000YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "68.26"
+},
+{
+"year": "1990YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "67.24"
+},
+{
+"year": "1990YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "66.35"
+},
+{
+"year": "1990YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "68.25"
+},
+{
+"year": "2020YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "73.96"
+},
+{
+"year": "2020YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.72"
+},
+{
+"year": "2020YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "76.43"
+},
+{
+"year": "2010YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "69.96"
+},
+{
+"year": "2010YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "68.11"
+},
+{
+"year": "2010YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "72.07"
+},
+{
+"year": "2000YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "66.03"
+},
+{
+"year": "2000YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "64.55"
+},
+{
+"year": "2000YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "67.70"
+},
+{
+"year": "1990YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "60.57"
+},
+{
+"year": "1990YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "59.29"
+},
+{
+"year": "1990YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "61.96"
+},
+{
+"year": "2020YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "76.58"
+},
+{
+"year": "2020YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "74.89"
+},
+{
+"year": "2020YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "78.40"
+},
+{
+"year": "2010YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "73.38"
+},
+{
+"year": "2010YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "71.31"
+},
+{
+"year": "2010YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "75.71"
+},
+{
+"year": "2000YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "70.17"
+},
+{
+"year": "2000YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "68.71"
+},
+{
+"year": "2000YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "71.84"
+},
+{
+"year": "1990YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "66.94"
+},
+{
+"year": "1990YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "65.95"
+},
+{
+"year": "1990YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "68.05"
+},
+{
+"year": "2020YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "75.65"
+},
+{
+"year": "2020YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "73.66"
+},
+{
+"year": "2020YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "77.89"
+},
+{
+"year": "2010YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "72.35"
+},
+{
+"year": "2010YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "70.30"
+},
+{
+"year": "2010YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "74.86"
+},
+{
+"year": "2000YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "67.41"
+},
+{
+"year": "2000YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "65.98"
+},
+{
+"year": "2000YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "69.14"
+},
+{
+"year": "1990YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "平均预期寿命 (岁)",
+"indicator_id": "292f0860a4c944bfab80e61eae661059",
+"unit": "岁",
+"value": "62.59"
+},
+{
+"year": "1990YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "男性平均预期寿命 (岁)",
+"indicator_id": "70551bf07b3346b4a6e6c6406c02c0d5",
+"unit": "岁",
+"value": "61.95"
+},
+{
+"year": "1990YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "女性平均预期寿命 (岁)",
+"indicator_id": "e8be2f4b486648c08dfda43de4deecef",
+"unit": "岁",
+"value": "63.26"
+}
+],
+"note": "接口逐省返回的 data[].values[] 摊平成行，只保留 year/region_code/region/indicator/indicator_id/unit/value，去掉了 value 为空的年份；region 去掉了接口返回里多余的制表符"
+}

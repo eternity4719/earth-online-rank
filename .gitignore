@@ -1,0 +1,17 @@
+# 大的原始下载包：各 data/raw/*/README.md 写了下载地址和裁剪办法，构建只用同目录的派生 JSON
+data/raw/income-wealth/wid/*.csv.gz
+data/raw/life-population/un-wpp/*.csv
+data/raw/life-population/census-2020/
+data/raw/map-richlist/*.geojson
+data/raw/map-richlist/ne_10m_*
+
+# 使用条款不允许再分发或改动的：WHO 生命表只供核对，政府网页存档只供核对，福布斯数据不入库
+data/raw/life-population/who-gho/
+data/raw/life-population/who_gho_life_tables.json
+data/raw/income-wealth/nbs/*.html
+data/raw/income-wealth/nbs/*.shtml
+data/raw/map-richlist/richlist.json
+
+# 本地测试页
+site/_*
+node_modules/

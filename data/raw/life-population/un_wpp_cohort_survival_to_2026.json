@@ -1,0 +1,3060 @@
+{
+ "_说明": "用 UN WPP 2024 逐年单岁时期生命表的 qx 沿出生队列（Lexis 图对角线）连乘，得到「某年出生的人里，活到 2026 年所满周岁的比例」。这是从时期表拼出来的队列存活率，不是 WPP 直接发布的数字。",
+ "source": "由 un-wpp/WPP2024_Life_Table_Complete_Medium_*.filtered.csv 计算，计算脚本见 README",
+ "license": "CC BY 3.0 IGO（底层数据）",
+ "retrieved": "2026-12-02",
+ "method": "survival(b) = Π_{a=0}^{x-1} [1 − (qx(a, b+a) + qx(a, b+a+1)) / 2]，x = 2026 − b。年龄区间 a 跨两个日历年，所以取这两年 qx 的平均。2024 年以后的 qx 是 WPP 2024 中方案预测值，最远用到 2027 年。出生在 1950 年以前的队列，缺 1950 年以前的生命表，那几年用 1950 年的 qx 代替，pre1950_years_filled_with_1950 是被代替的年数；1950 年以前的死亡率多半更高，所以这些队列的存活率会偏高。",
+ "fields": {
+  "age_in_2026": "该出生年的人在 2026 年内满的周岁数",
+  "survival": "同年出生的人里，活到 age_in_2026 岁的比例（0–1），不考虑迁移",
+  "pre1950_years_filled_with_1950": "有多少个年龄区间（从 0 岁起算）落在 1950 年以前、只能用 1950 年 qx 代替，0 表示全部用真实年份"
+ },
+ "data": {
+  "WORLD": {
+   "male": {
+    "1926": {
+     "age_in_2026": 100,
+     "survival": 0.002245,
+     "pre1950_years_filled_with_1950": 24
+    },
+    "1927": {
+     "age_in_2026": 99,
+     "survival": 0.003568,
+     "pre1950_years_filled_with_1950": 23
+    },
+    "1928": {
+     "age_in_2026": 98,
+     "survival": 0.005509,
+     "pre1950_years_filled_with_1950": 22
+    },
+    "1929": {
+     "age_in_2026": 97,
+     "survival": 0.008292,
+     "pre1950_years_filled_with_1950": 21
+    },
+    "1930": {
+     "age_in_2026": 96,
+     "survival": 0.012127,
+     "pre1950_years_filled_with_1950": 20
+    },
+    "1931": {
+     "age_in_2026": 95,
+     "survival": 0.017175,
+     "pre1950_years_filled_with_1950": 19
+    },
+    "1932": {
+     "age_in_2026": 94,
+     "survival": 0.023639,
+     "pre1950_years_filled_with_1950": 18
+    },
+    "1933": {
+     "age_in_2026": 93,
+     "survival": 0.031855,
+     "pre1950_years_filled_with_1950": 17
+    },
+    "1934": {
+     "age_in_2026": 92,
+     "survival": 0.041828,
+     "pre1950_years_filled_with_1950": 16
+    },
+    "1935": {
+     "age_in_2026": 91,
+     "survival": 0.053456,
+     "pre1950_years_filled_with_1950": 15
+    },
+    "1936": {
+     "age_in_2026": 90,
+     "survival": 0.066581,
+     "pre1950_years_filled_with_1950": 14
+    },
+    "1937": {
+     "age_in_2026": 89,
+     "survival": 0.08114,
+     "pre1950_years_filled_with_1950": 13
+    },
+    "1938": {
+     "age_in_2026": 88,
+     "survival": 0.09769,
+     "pre1950_years_filled_with_1950": 12
+    },
+    "1939": {
+     "age_in_2026": 87,
+     "survival": 0.116315,
+     "pre1950_years_filled_with_1950": 11
+    },
+    "1940": {
+     "age_in_2026": 86,
+     "survival": 0.136487,
+     "pre1950_years_filled_with_1950": 10
+    },
+    "1941": {
+     "age_in_2026": 85,
+     "survival": 0.157784,
+     "pre1950_years_filled_with_1950": 9
+    },
+    "1942": {
+     "age_in_2026": 84,
+     "survival": 0.180472,
+     "pre1950_years_filled_with_1950": 8
+    },
+    "1943": {
+     "age_in_2026": 83,
+     "survival": 0.203584,
+     "pre1950_years_filled_with_1950": 7
+    },
+    "1944": {
+     "age_in_2026": 82,
+     "survival": 0.2255,
+     "pre1950_years_filled_with_1950": 6
+    },
+    "1945": {
+     "age_in_2026": 81,
+     "survival": 0.248293,
+     "pre1950_years_filled_with_1950": 5
+    },
+    "1946": {
+     "age_in_2026": 80,
+     "survival": 0.272572,
+     "pre1950_years_filled_with_1950": 4
+    },
+    "1947": {
+     "age_in_2026": 79,
+     "survival": 0.295541,
+     "pre1950_years_filled_with_1950": 3
+    },
+    "1948": {
+     "age_in_2026": 78,
+     "survival": 0.315654,
+     "pre1950_years_filled_with_1950": 2
+    },
+    "1949": {
+     "age_in_2026": 77,
+     "survival": 0.33689,
+     "pre1950_years_filled_with_1950": 1
+    },
+    "1950": {
+     "age_in_2026": 76,
+     "survival": 0.360102,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1951": {
+     "age_in_2026": 75,
+     "survival": 0.382514,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1952": {
+     "age_in_2026": 74,
+     "survival": 0.404596,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1953": {
+     "age_in_2026": 73,
+     "survival": 0.425984,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1954": {
+     "age_in_2026": 72,
+     "survival": 0.44741,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1955": {
+     "age_in_2026": 71,
+     "survival": 0.468474,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1956": {
+     "age_in_2026": 70,
+     "survival": 0.488143,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1957": {
+     "age_in_2026": 69,
+     "survival": 0.505467,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1958": {
+     "age_in_2026": 68,
+     "survival": 0.518614,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1959": {
+     "age_in_2026": 67,
+     "survival": 0.532072,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1960": {
+     "age_in_2026": 66,
+     "survival": 0.552971,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1961": {
+     "age_in_2026": 65,
+     "survival": 0.57867,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1962": {
+     "age_in_2026": 64,
+     "survival": 0.602125,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1963": {
+     "age_in_2026": 63,
+     "survival": 0.620501,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1964": {
+     "age_in_2026": 62,
+     "survival": 0.634718,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1965": {
+     "age_in_2026": 61,
+     "survival": 0.647744,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1966": {
+     "age_in_2026": 60,
+     "survival": 0.660887,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1967": {
+     "age_in_2026": 59,
+     "survival": 0.674403,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1968": {
+     "age_in_2026": 58,
+     "survival": 0.687892,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1969": {
+     "age_in_2026": 57,
+     "survival": 0.699954,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1970": {
+     "age_in_2026": 56,
+     "survival": 0.711001,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1971": {
+     "age_in_2026": 55,
+     "survival": 0.721846,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1972": {
+     "age_in_2026": 54,
+     "survival": 0.731943,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1973": {
+     "age_in_2026": 53,
+     "survival": 0.741064,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1974": {
+     "age_in_2026": 52,
+     "survival": 0.749543,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1975": {
+     "age_in_2026": 51,
+     "survival": 0.757609,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1976": {
+     "age_in_2026": 50,
+     "survival": 0.765652,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1977": {
+     "age_in_2026": 49,
+     "survival": 0.773592,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1978": {
+     "age_in_2026": 48,
+     "survival": 0.781837,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1979": {
+     "age_in_2026": 47,
+     "survival": 0.790281,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1980": {
+     "age_in_2026": 46,
+     "survival": 0.798343,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1981": {
+     "age_in_2026": 45,
+     "survival": 0.806135,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1982": {
+     "age_in_2026": 44,
+     "survival": 0.812671,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1983": {
+     "age_in_2026": 43,
+     "survival": 0.818361,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1984": {
+     "age_in_2026": 42,
+     "survival": 0.824809,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1985": {
+     "age_in_2026": 41,
+     "survival": 0.831697,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1986": {
+     "age_in_2026": 40,
+     "survival": 0.838376,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1987": {
+     "age_in_2026": 39,
+     "survival": 0.84394,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1988": {
+     "age_in_2026": 38,
+     "survival": 0.848853,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1989": {
+     "age_in_2026": 37,
+     "survival": 0.853809,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1990": {
+     "age_in_2026": 36,
+     "survival": 0.857607,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1991": {
+     "age_in_2026": 35,
+     "survival": 0.860617,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1992": {
+     "age_in_2026": 34,
+     "survival": 0.86417,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1993": {
+     "age_in_2026": 33,
+     "survival": 0.868031,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1994": {
+     "age_in_2026": 32,
+     "survival": 0.871969,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1995": {
+     "age_in_2026": 31,
+     "survival": 0.87601,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1996": {
+     "age_in_2026": 30,
+     "survival": 0.880131,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1997": {
+     "age_in_2026": 29,
+     "survival": 0.884399,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1998": {
+     "age_in_2026": 28,
+     "survival": 0.888846,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1999": {
+     "age_in_2026": 27,
+     "survival": 0.893552,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2000": {
+     "age_in_2026": 26,
+     "survival": 0.898183,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2001": {
+     "age_in_2026": 25,
+     "survival": 0.90259,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2002": {
+     "age_in_2026": 24,
+     "survival": 0.907065,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2003": {
+     "age_in_2026": 23,
+     "survival": 0.911627,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2004": {
+     "age_in_2026": 22,
+     "survival": 0.916132,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2005": {
+     "age_in_2026": 21,
+     "survival": 0.920505,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2006": {
+     "age_in_2026": 20,
+     "survival": 0.924703,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2007": {
+     "age_in_2026": 19,
+     "survival": 0.928654,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2008": {
+     "age_in_2026": 18,
+     "survival": 0.932264,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2009": {
+     "age_in_2026": 17,
+     "survival": 0.935488,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2010": {
+     "age_in_2026": 16,
+     "survival": 0.938329,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2011": {
+     "age_in_2026": 15,
+     "survival": 0.941282,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2012": {
+     "age_in_2026": 14,
+     "survival": 0.944035,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2013": {
+     "age_in_2026": 13,
+     "survival": 0.946219,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2014": {
+     "age_in_2026": 12,
+     "survival": 0.948214,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2015": {
+     "age_in_2026": 11,
+     "survival": 0.950187,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2016": {
+     "age_in_2026": 10,
+     "survival": 0.952193,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2017": {
+     "age_in_2026": 9,
+     "survival": 0.953899,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2018": {
+     "age_in_2026": 8,
+     "survival": 0.955466,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2019": {
+     "age_in_2026": 7,
+     "survival": 0.957043,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2020": {
+     "age_in_2026": 6,
+     "survival": 0.958572,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2021": {
+     "age_in_2026": 5,
+     "survival": 0.960268,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2022": {
+     "age_in_2026": 4,
+     "survival": 0.962488,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2023": {
+     "age_in_2026": 3,
+     "survival": 0.964977,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2024": {
+     "age_in_2026": 2,
+     "survival": 0.96776,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2025": {
+     "age_in_2026": 1,
+     "survival": 0.971638,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2026": {
+     "age_in_2026": 0,
+     "survival": 1.0,
+     "pre1950_years_filled_with_1950": 0
+    }
+   },
+   "female": {
+    "1926": {
+     "age_in_2026": 100,
+     "survival": 0.008706,
+     "pre1950_years_filled_with_1950": 24
+    },
+    "1927": {
+     "age_in_2026": 99,
+     "survival": 0.012918,
+     "pre1950_years_filled_with_1950": 23
+    },
+    "1928": {
+     "age_in_2026": 98,
+     "survival": 0.018617,
+     "pre1950_years_filled_with_1950": 22
+    },
+    "1929": {
+     "age_in_2026": 97,
+     "survival": 0.026055,
+     "pre1950_years_filled_with_1950": 21
+    },
+    "1930": {
+     "age_in_2026": 96,
+     "survival": 0.035464,
+     "pre1950_years_filled_with_1950": 20
+    },
+    "1931": {
+     "age_in_2026": 95,
+     "survival": 0.046964,
+     "pre1950_years_filled_with_1950": 19
+    },
+    "1932": {
+     "age_in_2026": 94,
+     "survival": 0.060565,
+     "pre1950_years_filled_with_1950": 18
+    },
+    "1933": {
+     "age_in_2026": 93,
+     "survival": 0.076463,
+     "pre1950_years_filled_with_1950": 17
+    },
+    "1934": {
+     "age_in_2026": 92,
+     "survival": 0.094523,
+     "pre1950_years_filled_with_1950": 16
+    },
+    "1935": {
+     "age_in_2026": 91,
+     "survival": 0.11432,
+     "pre1950_years_filled_with_1950": 15
+    },
+    "1936": {
+     "age_in_2026": 90,
+     "survival": 0.135364,
+     "pre1950_years_filled_with_1950": 14
+    },
+    "1937": {
+     "age_in_2026": 89,
+     "survival": 0.157392,
+     "pre1950_years_filled_with_1950": 13
+    },
+    "1938": {
+     "age_in_2026": 88,
+     "survival": 0.181104,
+     "pre1950_years_filled_with_1950": 12
+    },
+    "1939": {
+     "age_in_2026": 87,
+     "survival": 0.206792,
+     "pre1950_years_filled_with_1950": 11
+    },
+    "1940": {
+     "age_in_2026": 86,
+     "survival": 0.23316,
+     "pre1950_years_filled_with_1950": 10
+    },
+    "1941": {
+     "age_in_2026": 85,
+     "survival": 0.258833,
+     "pre1950_years_filled_with_1950": 9
+    },
+    "1942": {
+     "age_in_2026": 84,
+     "survival": 0.284309,
+     "pre1950_years_filled_with_1950": 8
+    },
+    "1943": {
+     "age_in_2026": 83,
+     "survival": 0.309377,
+     "pre1950_years_filled_with_1950": 7
+    },
+    "1944": {
+     "age_in_2026": 82,
+     "survival": 0.333044,
+     "pre1950_years_filled_with_1950": 6
+    },
+    "1945": {
+     "age_in_2026": 81,
+     "survival": 0.358153,
+     "pre1950_years_filled_with_1950": 5
+    },
+    "1946": {
+     "age_in_2026": 80,
+     "survival": 0.385474,
+     "pre1950_years_filled_with_1950": 4
+    },
+    "1947": {
+     "age_in_2026": 79,
+     "survival": 0.41099,
+     "pre1950_years_filled_with_1950": 3
+    },
+    "1948": {
+     "age_in_2026": 78,
+     "survival": 0.433064,
+     "pre1950_years_filled_with_1950": 2
+    },
+    "1949": {
+     "age_in_2026": 77,
+     "survival": 0.456196,
+     "pre1950_years_filled_with_1950": 1
+    },
+    "1950": {
+     "age_in_2026": 76,
+     "survival": 0.479708,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1951": {
+     "age_in_2026": 75,
+     "survival": 0.500894,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1952": {
+     "age_in_2026": 74,
+     "survival": 0.521218,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1953": {
+     "age_in_2026": 73,
+     "survival": 0.539921,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1954": {
+     "age_in_2026": 72,
+     "survival": 0.558139,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1955": {
+     "age_in_2026": 71,
+     "survival": 0.575529,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1956": {
+     "age_in_2026": 70,
+     "survival": 0.590945,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1957": {
+     "age_in_2026": 69,
+     "survival": 0.603582,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1958": {
+     "age_in_2026": 68,
+     "survival": 0.611762,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1959": {
+     "age_in_2026": 67,
+     "survival": 0.620935,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1960": {
+     "age_in_2026": 66,
+     "survival": 0.638535,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1961": {
+     "age_in_2026": 65,
+     "survival": 0.660844,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1962": {
+     "age_in_2026": 64,
+     "survival": 0.680246,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1963": {
+     "age_in_2026": 63,
+     "survival": 0.694297,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1964": {
+     "age_in_2026": 62,
+     "survival": 0.704248,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1965": {
+     "age_in_2026": 61,
+     "survival": 0.713297,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1966": {
+     "age_in_2026": 60,
+     "survival": 0.722844,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1967": {
+     "age_in_2026": 59,
+     "survival": 0.733101,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1968": {
+     "age_in_2026": 58,
+     "survival": 0.743532,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1969": {
+     "age_in_2026": 57,
+     "survival": 0.752691,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1970": {
+     "age_in_2026": 56,
+     "survival": 0.760953,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1971": {
+     "age_in_2026": 55,
+     "survival": 0.768814,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1972": {
+     "age_in_2026": 54,
+     "survival": 0.775934,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1973": {
+     "age_in_2026": 53,
+     "survival": 0.782303,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1974": {
+     "age_in_2026": 52,
+     "survival": 0.788233,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1975": {
+     "age_in_2026": 51,
+     "survival": 0.793987,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1976": {
+     "age_in_2026": 50,
+     "survival": 0.799889,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1977": {
+     "age_in_2026": 49,
+     "survival": 0.80584,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1978": {
+     "age_in_2026": 48,
+     "survival": 0.812223,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1979": {
+     "age_in_2026": 47,
+     "survival": 0.818915,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1980": {
+     "age_in_2026": 46,
+     "survival": 0.825252,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1981": {
+     "age_in_2026": 45,
+     "survival": 0.831386,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1982": {
+     "age_in_2026": 44,
+     "survival": 0.83655,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1983": {
+     "age_in_2026": 43,
+     "survival": 0.841042,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1984": {
+     "age_in_2026": 42,
+     "survival": 0.8463,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1985": {
+     "age_in_2026": 41,
+     "survival": 0.852063,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1986": {
+     "age_in_2026": 40,
+     "survival": 0.857705,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1987": {
+     "age_in_2026": 39,
+     "survival": 0.862345,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1988": {
+     "age_in_2026": 38,
+     "survival": 0.866419,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1989": {
+     "age_in_2026": 37,
+     "survival": 0.870601,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1990": {
+     "age_in_2026": 36,
+     "survival": 0.873735,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1991": {
+     "age_in_2026": 35,
+     "survival": 0.876136,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1992": {
+     "age_in_2026": 34,
+     "survival": 0.879031,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1993": {
+     "age_in_2026": 33,
+     "survival": 0.882229,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1994": {
+     "age_in_2026": 32,
+     "survival": 0.88555,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1995": {
+     "age_in_2026": 31,
+     "survival": 0.889002,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1996": {
+     "age_in_2026": 30,
+     "survival": 0.892565,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1997": {
+     "age_in_2026": 29,
+     "survival": 0.896292,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1998": {
+     "age_in_2026": 28,
+     "survival": 0.900202,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1999": {
+     "age_in_2026": 27,
+     "survival": 0.904323,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2000": {
+     "age_in_2026": 26,
+     "survival": 0.908314,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2001": {
+     "age_in_2026": 25,
+     "survival": 0.912069,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2002": {
+     "age_in_2026": 24,
+     "survival": 0.915897,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2003": {
+     "age_in_2026": 23,
+     "survival": 0.919786,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2004": {
+     "age_in_2026": 22,
+     "survival": 0.923589,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2005": {
+     "age_in_2026": 21,
+     "survival": 0.927308,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2006": {
+     "age_in_2026": 20,
+     "survival": 0.930914,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2007": {
+     "age_in_2026": 19,
+     "survival": 0.934335,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2008": {
+     "age_in_2026": 18,
+     "survival": 0.937513,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2009": {
+     "age_in_2026": 17,
+     "survival": 0.940402,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2010": {
+     "age_in_2026": 16,
+     "survival": 0.94301,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2011": {
+     "age_in_2026": 15,
+     "survival": 0.945807,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2012": {
+     "age_in_2026": 14,
+     "survival": 0.948457,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2013": {
+     "age_in_2026": 13,
+     "survival": 0.950587,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2014": {
+     "age_in_2026": 12,
+     "survival": 0.952557,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2015": {
+     "age_in_2026": 11,
+     "survival": 0.954519,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2016": {
+     "age_in_2026": 10,
+     "survival": 0.956525,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2017": {
+     "age_in_2026": 9,
+     "survival": 0.958273,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2018": {
+     "age_in_2026": 8,
+     "survival": 0.959864,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2019": {
+     "age_in_2026": 7,
+     "survival": 0.961495,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2020": {
+     "age_in_2026": 6,
+     "survival": 0.963126,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2021": {
+     "age_in_2026": 5,
+     "survival": 0.964868,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2022": {
+     "age_in_2026": 4,
+     "survival": 0.967054,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2023": {
+     "age_in_2026": 3,
+     "survival": 0.969565,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2024": {
+     "age_in_2026": 2,
+     "survival": 0.972388,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2025": {
+     "age_in_2026": 1,
+     "survival": 0.976229,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2026": {
+     "age_in_2026": 0,
+     "survival": 1.0,
+     "pre1950_years_filled_with_1950": 0
+    }
+   },
+   "both": {
+    "1926": {
+     "age_in_2026": 100,
+     "survival": 0.005394,
+     "pre1950_years_filled_with_1950": 24
+    },
+    "1927": {
+     "age_in_2026": 99,
+     "survival": 0.008104,
+     "pre1950_years_filled_with_1950": 23
+    },
+    "1928": {
+     "age_in_2026": 98,
+     "survival": 0.011857,
+     "pre1950_years_filled_with_1950": 22
+    },
+    "1929": {
+     "age_in_2026": 97,
+     "survival": 0.01689,
+     "pre1950_years_filled_with_1950": 21
+    },
+    "1930": {
+     "age_in_2026": 96,
+     "survival": 0.023418,
+     "pre1950_years_filled_with_1950": 20
+    },
+    "1931": {
+     "age_in_2026": 95,
+     "survival": 0.031598,
+     "pre1950_years_filled_with_1950": 19
+    },
+    "1932": {
+     "age_in_2026": 94,
+     "survival": 0.041537,
+     "pre1950_years_filled_with_1950": 18
+    },
+    "1933": {
+     "age_in_2026": 93,
+     "survival": 0.053488,
+     "pre1950_years_filled_with_1950": 17
+    },
+    "1934": {
+     "age_in_2026": 92,
+     "survival": 0.067399,
+     "pre1950_years_filled_with_1950": 16
+    },
+    "1935": {
+     "age_in_2026": 91,
+     "survival": 0.083003,
+     "pre1950_years_filled_with_1950": 15
+    },
+    "1936": {
+     "age_in_2026": 90,
+     "survival": 0.099938,
+     "pre1950_years_filled_with_1950": 14
+    },
+    "1937": {
+     "age_in_2026": 89,
+     "survival": 0.118074,
+     "pre1950_years_filled_with_1950": 13
+    },
+    "1938": {
+     "age_in_2026": 88,
+     "survival": 0.138114,
+     "pre1950_years_filled_with_1950": 12
+    },
+    "1939": {
+     "age_in_2026": 87,
+     "survival": 0.160211,
+     "pre1950_years_filled_with_1950": 11
+    },
+    "1940": {
+     "age_in_2026": 86,
+     "survival": 0.183397,
+     "pre1950_years_filled_with_1950": 10
+    },
+    "1941": {
+     "age_in_2026": 85,
+     "survival": 0.206803,
+     "pre1950_years_filled_with_1950": 9
+    },
+    "1942": {
+     "age_in_2026": 84,
+     "survival": 0.230828,
+     "pre1950_years_filled_with_1950": 8
+    },
+    "1943": {
+     "age_in_2026": 83,
+     "survival": 0.254867,
+     "pre1950_years_filled_with_1950": 7
+    },
+    "1944": {
+     "age_in_2026": 82,
+     "survival": 0.277656,
+     "pre1950_years_filled_with_1950": 6
+    },
+    "1945": {
+     "age_in_2026": 81,
+     "survival": 0.30163,
+     "pre1950_years_filled_with_1950": 5
+    },
+    "1946": {
+     "age_in_2026": 80,
+     "survival": 0.327383,
+     "pre1950_years_filled_with_1950": 4
+    },
+    "1947": {
+     "age_in_2026": 79,
+     "survival": 0.351554,
+     "pre1950_years_filled_with_1950": 3
+    },
+    "1948": {
+     "age_in_2026": 78,
+     "survival": 0.372619,
+     "pre1950_years_filled_with_1950": 2
+    },
+    "1949": {
+     "age_in_2026": 77,
+     "survival": 0.394827,
+     "pre1950_years_filled_with_1950": 1
+    },
+    "1950": {
+     "age_in_2026": 76,
+     "survival": 0.418283,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1951": {
+     "age_in_2026": 75,
+     "survival": 0.44017,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1952": {
+     "age_in_2026": 74,
+     "survival": 0.461422,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1953": {
+     "age_in_2026": 73,
+     "survival": 0.481515,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1954": {
+     "age_in_2026": 72,
+     "survival": 0.50139,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1955": {
+     "age_in_2026": 71,
+     "survival": 0.520682,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1956": {
+     "age_in_2026": 70,
+     "survival": 0.538282,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1957": {
+     "age_in_2026": 69,
+     "survival": 0.553316,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1958": {
+     "age_in_2026": 68,
+     "survival": 0.56406,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1959": {
+     "age_in_2026": 67,
+     "survival": 0.575455,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1960": {
+     "age_in_2026": 66,
+     "survival": 0.594756,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1961": {
+     "age_in_2026": 65,
+     "survival": 0.618786,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1962": {
+     "age_in_2026": 64,
+     "survival": 0.640241,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1963": {
+     "age_in_2026": 63,
+     "survival": 0.656511,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1964": {
+     "age_in_2026": 62,
+     "survival": 0.668664,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1965": {
+     "age_in_2026": 61,
+     "survival": 0.679762,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1966": {
+     "age_in_2026": 60,
+     "survival": 0.691157,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1967": {
+     "age_in_2026": 59,
+     "survival": 0.703086,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1968": {
+     "age_in_2026": 58,
+     "survival": 0.715079,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1969": {
+     "age_in_2026": 57,
+     "survival": 0.725712,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1970": {
+     "age_in_2026": 56,
+     "survival": 0.735409,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1971": {
+     "age_in_2026": 55,
+     "survival": 0.74482,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1972": {
+     "age_in_2026": 54,
+     "survival": 0.753473,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1973": {
+     "age_in_2026": 53,
+     "survival": 0.76125,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1974": {
+     "age_in_2026": 52,
+     "survival": 0.768482,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1975": {
+     "age_in_2026": 51,
+     "survival": 0.775415,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1976": {
+     "age_in_2026": 50,
+     "survival": 0.782405,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1977": {
+     "age_in_2026": 49,
+     "survival": 0.789366,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1978": {
+     "age_in_2026": 48,
+     "survival": 0.796695,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1979": {
+     "age_in_2026": 47,
+     "survival": 0.804277,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1980": {
+     "age_in_2026": 46,
+     "survival": 0.811491,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1981": {
+     "age_in_2026": 45,
+     "survival": 0.81847,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1982": {
+     "age_in_2026": 44,
+     "survival": 0.824334,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1983": {
+     "age_in_2026": 43,
+     "survival": 0.829438,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1984": {
+     "age_in_2026": 42,
+     "survival": 0.835303,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1985": {
+     "age_in_2026": 41,
+     "survival": 0.841638,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1986": {
+     "age_in_2026": 40,
+     "survival": 0.847803,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1987": {
+     "age_in_2026": 39,
+     "survival": 0.852908,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1988": {
+     "age_in_2026": 38,
+     "survival": 0.857405,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1989": {
+     "age_in_2026": 37,
+     "survival": 0.861977,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1990": {
+     "age_in_2026": 36,
+     "survival": 0.865447,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1991": {
+     "age_in_2026": 35,
+     "survival": 0.86816,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1992": {
+     "age_in_2026": 34,
+     "survival": 0.871389,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1993": {
+     "age_in_2026": 33,
+     "survival": 0.874923,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1994": {
+     "age_in_2026": 32,
+     "survival": 0.878557,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1995": {
+     "age_in_2026": 31,
+     "survival": 0.882309,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1996": {
+     "age_in_2026": 30,
+     "survival": 0.886159,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1997": {
+     "age_in_2026": 29,
+     "survival": 0.890169,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1998": {
+     "age_in_2026": 28,
+     "survival": 0.89436,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1999": {
+     "age_in_2026": 27,
+     "survival": 0.898785,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2000": {
+     "age_in_2026": 26,
+     "survival": 0.903108,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2001": {
+     "age_in_2026": 25,
+     "survival": 0.907202,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2002": {
+     "age_in_2026": 24,
+     "survival": 0.911364,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2003": {
+     "age_in_2026": 23,
+     "survival": 0.915599,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2004": {
+     "age_in_2026": 22,
+     "survival": 0.919761,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2005": {
+     "age_in_2026": 21,
+     "survival": 0.923816,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2006": {
+     "age_in_2026": 20,
+     "survival": 0.927725,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2007": {
+     "age_in_2026": 19,
+     "survival": 0.931417,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2008": {
+     "age_in_2026": 18,
+     "survival": 0.934817,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2009": {
+     "age_in_2026": 17,
+     "survival": 0.937878,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2010": {
+     "age_in_2026": 16,
+     "survival": 0.940606,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2011": {
+     "age_in_2026": 15,
+     "survival": 0.943483,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2012": {
+     "age_in_2026": 14,
+     "survival": 0.946185,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2013": {
+     "age_in_2026": 13,
+     "survival": 0.948344,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2014": {
+     "age_in_2026": 12,
+     "survival": 0.950327,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2015": {
+     "age_in_2026": 11,
+     "survival": 0.952294,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2016": {
+     "age_in_2026": 10,
+     "survival": 0.9543,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2017": {
+     "age_in_2026": 9,
+     "survival": 0.956027,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2018": {
+     "age_in_2026": 8,
+     "survival": 0.957607,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2019": {
+     "age_in_2026": 7,
+     "survival": 0.959212,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2020": {
+     "age_in_2026": 6,
+     "survival": 0.960793,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2021": {
+     "age_in_2026": 5,
+     "survival": 0.962514,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2022": {
+     "age_in_2026": 4,
+     "survival": 0.964717,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2023": {
+     "age_in_2026": 3,
+     "survival": 0.967217,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2024": {
+     "age_in_2026": 2,
+     "survival": 0.97002,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2025": {
+     "age_in_2026": 1,
+     "survival": 0.97388,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2026": {
+     "age_in_2026": 0,
+     "survival": 1.0,
+     "pre1950_years_filled_with_1950": 0
+    }
+   }
+  },
+  "CHN": {
+   "male": {
+    "1926": {
+     "age_in_2026": 100,
+     "survival": 0.000482,
+     "pre1950_years_filled_with_1950": 24
+    },
+    "1927": {
+     "age_in_2026": 99,
+     "survival": 0.001068,
+     "pre1950_years_filled_with_1950": 23
+    },
+    "1928": {
+     "age_in_2026": 98,
+     "survival": 0.002141,
+     "pre1950_years_filled_with_1950": 22
+    },
+    "1929": {
+     "age_in_2026": 97,
+     "survival": 0.003937,
+     "pre1950_years_filled_with_1950": 21
+    },
+    "1930": {
+     "age_in_2026": 96,
+     "survival": 0.006737,
+     "pre1950_years_filled_with_1950": 20
+    },
+    "1931": {
+     "age_in_2026": 95,
+     "survival": 0.010854,
+     "pre1950_years_filled_with_1950": 19
+    },
+    "1932": {
+     "age_in_2026": 94,
+     "survival": 0.016613,
+     "pre1950_years_filled_with_1950": 18
+    },
+    "1933": {
+     "age_in_2026": 93,
+     "survival": 0.024312,
+     "pre1950_years_filled_with_1950": 17
+    },
+    "1934": {
+     "age_in_2026": 92,
+     "survival": 0.034149,
+     "pre1950_years_filled_with_1950": 16
+    },
+    "1935": {
+     "age_in_2026": 91,
+     "survival": 0.046216,
+     "pre1950_years_filled_with_1950": 15
+    },
+    "1936": {
+     "age_in_2026": 90,
+     "survival": 0.060578,
+     "pre1950_years_filled_with_1950": 14
+    },
+    "1937": {
+     "age_in_2026": 89,
+     "survival": 0.077281,
+     "pre1950_years_filled_with_1950": 13
+    },
+    "1938": {
+     "age_in_2026": 88,
+     "survival": 0.096304,
+     "pre1950_years_filled_with_1950": 12
+    },
+    "1939": {
+     "age_in_2026": 87,
+     "survival": 0.117589,
+     "pre1950_years_filled_with_1950": 11
+    },
+    "1940": {
+     "age_in_2026": 86,
+     "survival": 0.141025,
+     "pre1950_years_filled_with_1950": 10
+    },
+    "1941": {
+     "age_in_2026": 85,
+     "survival": 0.166415,
+     "pre1950_years_filled_with_1950": 9
+    },
+    "1942": {
+     "age_in_2026": 84,
+     "survival": 0.19341,
+     "pre1950_years_filled_with_1950": 8
+    },
+    "1943": {
+     "age_in_2026": 83,
+     "survival": 0.22146,
+     "pre1950_years_filled_with_1950": 7
+    },
+    "1944": {
+     "age_in_2026": 82,
+     "survival": 0.249789,
+     "pre1950_years_filled_with_1950": 6
+    },
+    "1945": {
+     "age_in_2026": 81,
+     "survival": 0.277498,
+     "pre1950_years_filled_with_1950": 5
+    },
+    "1946": {
+     "age_in_2026": 80,
+     "survival": 0.303713,
+     "pre1950_years_filled_with_1950": 4
+    },
+    "1947": {
+     "age_in_2026": 79,
+     "survival": 0.327528,
+     "pre1950_years_filled_with_1950": 3
+    },
+    "1948": {
+     "age_in_2026": 78,
+     "survival": 0.347985,
+     "pre1950_years_filled_with_1950": 2
+    },
+    "1949": {
+     "age_in_2026": 77,
+     "survival": 0.376134,
+     "pre1950_years_filled_with_1950": 1
+    },
+    "1950": {
+     "age_in_2026": 76,
+     "survival": 0.40722,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1951": {
+     "age_in_2026": 75,
+     "survival": 0.430158,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1952": {
+     "age_in_2026": 74,
+     "survival": 0.45223,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1953": {
+     "age_in_2026": 73,
+     "survival": 0.473576,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1954": {
+     "age_in_2026": 72,
+     "survival": 0.495828,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1955": {
+     "age_in_2026": 71,
+     "survival": 0.517151,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1956": {
+     "age_in_2026": 70,
+     "survival": 0.535001,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1957": {
+     "age_in_2026": 69,
+     "survival": 0.544719,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1958": {
+     "age_in_2026": 68,
+     "survival": 0.538008,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1959": {
+     "age_in_2026": 67,
+     "survival": 0.535241,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1960": {
+     "age_in_2026": 66,
+     "survival": 0.572845,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1961": {
+     "age_in_2026": 65,
+     "survival": 0.634324,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1962": {
+     "age_in_2026": 64,
+     "survival": 0.671178,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1963": {
+     "age_in_2026": 63,
+     "survival": 0.687673,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1964": {
+     "age_in_2026": 62,
+     "survival": 0.703833,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1965": {
+     "age_in_2026": 61,
+     "survival": 0.718958,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1966": {
+     "age_in_2026": 60,
+     "survival": 0.733113,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1967": {
+     "age_in_2026": 59,
+     "survival": 0.746848,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1968": {
+     "age_in_2026": 58,
+     "survival": 0.760394,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1969": {
+     "age_in_2026": 57,
+     "survival": 0.773847,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1970": {
+     "age_in_2026": 56,
+     "survival": 0.78702,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1971": {
+     "age_in_2026": 55,
+     "survival": 0.800007,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1972": {
+     "age_in_2026": 54,
+     "survival": 0.81238,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1973": {
+     "age_in_2026": 53,
+     "survival": 0.824463,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1974": {
+     "age_in_2026": 52,
+     "survival": 0.836372,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1975": {
+     "age_in_2026": 51,
+     "survival": 0.84735,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1976": {
+     "age_in_2026": 50,
+     "survival": 0.857663,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1977": {
+     "age_in_2026": 49,
+     "survival": 0.866906,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1978": {
+     "age_in_2026": 48,
+     "survival": 0.874815,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1979": {
+     "age_in_2026": 47,
+     "survival": 0.881802,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1980": {
+     "age_in_2026": 46,
+     "survival": 0.887999,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1981": {
+     "age_in_2026": 45,
+     "survival": 0.893438,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1982": {
+     "age_in_2026": 44,
+     "survival": 0.898069,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1983": {
+     "age_in_2026": 43,
+     "survival": 0.901984,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1984": {
+     "age_in_2026": 42,
+     "survival": 0.905307,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1985": {
+     "age_in_2026": 41,
+     "survival": 0.908131,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1986": {
+     "age_in_2026": 40,
+     "survival": 0.910535,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1987": {
+     "age_in_2026": 39,
+     "survival": 0.912631,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1988": {
+     "age_in_2026": 38,
+     "survival": 0.914599,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1989": {
+     "age_in_2026": 37,
+     "survival": 0.916601,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1990": {
+     "age_in_2026": 36,
+     "survival": 0.918627,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1991": {
+     "age_in_2026": 35,
+     "survival": 0.920878,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1992": {
+     "age_in_2026": 34,
+     "survival": 0.923593,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1993": {
+     "age_in_2026": 33,
+     "survival": 0.926662,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1994": {
+     "age_in_2026": 32,
+     "survival": 0.929889,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1995": {
+     "age_in_2026": 31,
+     "survival": 0.933234,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1996": {
+     "age_in_2026": 30,
+     "survival": 0.936779,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1997": {
+     "age_in_2026": 29,
+     "survival": 0.940454,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1998": {
+     "age_in_2026": 28,
+     "survival": 0.944212,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1999": {
+     "age_in_2026": 27,
+     "survival": 0.948029,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2000": {
+     "age_in_2026": 26,
+     "survival": 0.95182,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2001": {
+     "age_in_2026": 25,
+     "survival": 0.955546,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2002": {
+     "age_in_2026": 24,
+     "survival": 0.959181,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2003": {
+     "age_in_2026": 23,
+     "survival": 0.962656,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2004": {
+     "age_in_2026": 22,
+     "survival": 0.965922,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2005": {
+     "age_in_2026": 21,
+     "survival": 0.968947,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2006": {
+     "age_in_2026": 20,
+     "survival": 0.971689,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2007": {
+     "age_in_2026": 19,
+     "survival": 0.974178,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2008": {
+     "age_in_2026": 18,
+     "survival": 0.976532,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2009": {
+     "age_in_2026": 17,
+     "survival": 0.978656,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2010": {
+     "age_in_2026": 16,
+     "survival": 0.980525,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2011": {
+     "age_in_2026": 15,
+     "survival": 0.982226,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2012": {
+     "age_in_2026": 14,
+     "survival": 0.983753,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2013": {
+     "age_in_2026": 13,
+     "survival": 0.985151,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2014": {
+     "age_in_2026": 12,
+     "survival": 0.986426,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2015": {
+     "age_in_2026": 11,
+     "survival": 0.987581,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2016": {
+     "age_in_2026": 10,
+     "survival": 0.988632,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2017": {
+     "age_in_2026": 9,
+     "survival": 0.989545,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2018": {
+     "age_in_2026": 8,
+     "survival": 0.990336,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2019": {
+     "age_in_2026": 7,
+     "survival": 0.991066,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2020": {
+     "age_in_2026": 6,
+     "survival": 0.991748,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2021": {
+     "age_in_2026": 5,
+     "survival": 0.992404,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2022": {
+     "age_in_2026": 4,
+     "survival": 0.993074,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2023": {
+     "age_in_2026": 3,
+     "survival": 0.992857,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2024": {
+     "age_in_2026": 2,
+     "survival": 0.992717,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2025": {
+     "age_in_2026": 1,
+     "survival": 0.993779,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2026": {
+     "age_in_2026": 0,
+     "survival": 1.0,
+     "pre1950_years_filled_with_1950": 0
+    }
+   },
+   "female": {
+    "1926": {
+     "age_in_2026": 100,
+     "survival": 0.004656,
+     "pre1950_years_filled_with_1950": 24
+    },
+    "1927": {
+     "age_in_2026": 99,
+     "survival": 0.00771,
+     "pre1950_years_filled_with_1950": 23
+    },
+    "1928": {
+     "age_in_2026": 98,
+     "survival": 0.01223,
+     "pre1950_years_filled_with_1950": 22
+    },
+    "1929": {
+     "age_in_2026": 97,
+     "survival": 0.018644,
+     "pre1950_years_filled_with_1950": 21
+    },
+    "1930": {
+     "age_in_2026": 96,
+     "survival": 0.027389,
+     "pre1950_years_filled_with_1950": 20
+    },
+    "1931": {
+     "age_in_2026": 95,
+     "survival": 0.038896,
+     "pre1950_years_filled_with_1950": 19
+    },
+    "1932": {
+     "age_in_2026": 94,
+     "survival": 0.053666,
+     "pre1950_years_filled_with_1950": 18
+    },
+    "1933": {
+     "age_in_2026": 93,
+     "survival": 0.071644,
+     "pre1950_years_filled_with_1950": 17
+    },
+    "1934": {
+     "age_in_2026": 92,
+     "survival": 0.092208,
+     "pre1950_years_filled_with_1950": 16
+    },
+    "1935": {
+     "age_in_2026": 91,
+     "survival": 0.115075,
+     "pre1950_years_filled_with_1950": 15
+    },
+    "1936": {
+     "age_in_2026": 90,
+     "survival": 0.140488,
+     "pre1950_years_filled_with_1950": 14
+    },
+    "1937": {
+     "age_in_2026": 89,
+     "survival": 0.168073,
+     "pre1950_years_filled_with_1950": 13
+    },
+    "1938": {
+     "age_in_2026": 88,
+     "survival": 0.197382,
+     "pre1950_years_filled_with_1950": 12
+    },
+    "1939": {
+     "age_in_2026": 87,
+     "survival": 0.228205,
+     "pre1950_years_filled_with_1950": 11
+    },
+    "1940": {
+     "age_in_2026": 86,
+     "survival": 0.260107,
+     "pre1950_years_filled_with_1950": 10
+    },
+    "1941": {
+     "age_in_2026": 85,
+     "survival": 0.29256,
+     "pre1950_years_filled_with_1950": 9
+    },
+    "1942": {
+     "age_in_2026": 84,
+     "survival": 0.324993,
+     "pre1950_years_filled_with_1950": 8
+    },
+    "1943": {
+     "age_in_2026": 83,
+     "survival": 0.356712,
+     "pre1950_years_filled_with_1950": 7
+    },
+    "1944": {
+     "age_in_2026": 82,
+     "survival": 0.386843,
+     "pre1950_years_filled_with_1950": 6
+    },
+    "1945": {
+     "age_in_2026": 81,
+     "survival": 0.414775,
+     "pre1950_years_filled_with_1950": 5
+    },
+    "1946": {
+     "age_in_2026": 80,
+     "survival": 0.44037,
+     "pre1950_years_filled_with_1950": 4
+    },
+    "1947": {
+     "age_in_2026": 79,
+     "survival": 0.463725,
+     "pre1950_years_filled_with_1950": 3
+    },
+    "1948": {
+     "age_in_2026": 78,
+     "survival": 0.485367,
+     "pre1950_years_filled_with_1950": 2
+    },
+    "1949": {
+     "age_in_2026": 77,
+     "survival": 0.516958,
+     "pre1950_years_filled_with_1950": 1
+    },
+    "1950": {
+     "age_in_2026": 76,
+     "survival": 0.548793,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1951": {
+     "age_in_2026": 75,
+     "survival": 0.568258,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1952": {
+     "age_in_2026": 74,
+     "survival": 0.586155,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1953": {
+     "age_in_2026": 73,
+     "survival": 0.60221,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1954": {
+     "age_in_2026": 72,
+     "survival": 0.617574,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1955": {
+     "age_in_2026": 71,
+     "survival": 0.632021,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1956": {
+     "age_in_2026": 70,
+     "survival": 0.642696,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1957": {
+     "age_in_2026": 69,
+     "survival": 0.643724,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1958": {
+     "age_in_2026": 68,
+     "survival": 0.627395,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1959": {
+     "age_in_2026": 67,
+     "survival": 0.61765,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1960": {
+     "age_in_2026": 66,
+     "survival": 0.653983,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1961": {
+     "age_in_2026": 65,
+     "survival": 0.715804,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1962": {
+     "age_in_2026": 64,
+     "survival": 0.749686,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1963": {
+     "age_in_2026": 63,
+     "survival": 0.761472,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1964": {
+     "age_in_2026": 62,
+     "survival": 0.773054,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1965": {
+     "age_in_2026": 61,
+     "survival": 0.784316,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1966": {
+     "age_in_2026": 60,
+     "survival": 0.795203,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1967": {
+     "age_in_2026": 59,
+     "survival": 0.805796,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1968": {
+     "age_in_2026": 58,
+     "survival": 0.816197,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1969": {
+     "age_in_2026": 57,
+     "survival": 0.826351,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1970": {
+     "age_in_2026": 56,
+     "survival": 0.836194,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1971": {
+     "age_in_2026": 55,
+     "survival": 0.845477,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1972": {
+     "age_in_2026": 54,
+     "survival": 0.854176,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1973": {
+     "age_in_2026": 53,
+     "survival": 0.862806,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1974": {
+     "age_in_2026": 52,
+     "survival": 0.871415,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1975": {
+     "age_in_2026": 51,
+     "survival": 0.879639,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1976": {
+     "age_in_2026": 50,
+     "survival": 0.887494,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1977": {
+     "age_in_2026": 49,
+     "survival": 0.894535,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1978": {
+     "age_in_2026": 48,
+     "survival": 0.900531,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1979": {
+     "age_in_2026": 47,
+     "survival": 0.905781,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1980": {
+     "age_in_2026": 46,
+     "survival": 0.910354,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1981": {
+     "age_in_2026": 45,
+     "survival": 0.914282,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1982": {
+     "age_in_2026": 44,
+     "survival": 0.917553,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1983": {
+     "age_in_2026": 43,
+     "survival": 0.920254,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1984": {
+     "age_in_2026": 42,
+     "survival": 0.922472,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1985": {
+     "age_in_2026": 41,
+     "survival": 0.9243,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1986": {
+     "age_in_2026": 40,
+     "survival": 0.92584,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1987": {
+     "age_in_2026": 39,
+     "survival": 0.927225,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1988": {
+     "age_in_2026": 38,
+     "survival": 0.928664,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1989": {
+     "age_in_2026": 37,
+     "survival": 0.930268,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1990": {
+     "age_in_2026": 36,
+     "survival": 0.931864,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1991": {
+     "age_in_2026": 35,
+     "survival": 0.933616,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1992": {
+     "age_in_2026": 34,
+     "survival": 0.935685,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1993": {
+     "age_in_2026": 33,
+     "survival": 0.937995,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1994": {
+     "age_in_2026": 32,
+     "survival": 0.940526,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1995": {
+     "age_in_2026": 31,
+     "survival": 0.943258,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1996": {
+     "age_in_2026": 30,
+     "survival": 0.946265,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1997": {
+     "age_in_2026": 29,
+     "survival": 0.949426,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1998": {
+     "age_in_2026": 28,
+     "survival": 0.952697,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1999": {
+     "age_in_2026": 27,
+     "survival": 0.955998,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2000": {
+     "age_in_2026": 26,
+     "survival": 0.959249,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2001": {
+     "age_in_2026": 25,
+     "survival": 0.962448,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2002": {
+     "age_in_2026": 24,
+     "survival": 0.965563,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2003": {
+     "age_in_2026": 23,
+     "survival": 0.968533,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2004": {
+     "age_in_2026": 22,
+     "survival": 0.9713,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2005": {
+     "age_in_2026": 21,
+     "survival": 0.973845,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2006": {
+     "age_in_2026": 20,
+     "survival": 0.976151,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2007": {
+     "age_in_2026": 19,
+     "survival": 0.978213,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2008": {
+     "age_in_2026": 18,
+     "survival": 0.98015,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2009": {
+     "age_in_2026": 17,
+     "survival": 0.981903,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2010": {
+     "age_in_2026": 16,
+     "survival": 0.983418,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2011": {
+     "age_in_2026": 15,
+     "survival": 0.984787,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2012": {
+     "age_in_2026": 14,
+     "survival": 0.986022,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2013": {
+     "age_in_2026": 13,
+     "survival": 0.987152,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2014": {
+     "age_in_2026": 12,
+     "survival": 0.988184,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2015": {
+     "age_in_2026": 11,
+     "survival": 0.989132,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2016": {
+     "age_in_2026": 10,
+     "survival": 0.990007,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2017": {
+     "age_in_2026": 9,
+     "survival": 0.9908,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2018": {
+     "age_in_2026": 8,
+     "survival": 0.991511,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2019": {
+     "age_in_2026": 7,
+     "survival": 0.992159,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2020": {
+     "age_in_2026": 6,
+     "survival": 0.992762,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2021": {
+     "age_in_2026": 5,
+     "survival": 0.993332,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2022": {
+     "age_in_2026": 4,
+     "survival": 0.993906,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2023": {
+     "age_in_2026": 3,
+     "survival": 0.993899,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2024": {
+     "age_in_2026": 2,
+     "survival": 0.993956,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2025": {
+     "age_in_2026": 1,
+     "survival": 0.994837,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2026": {
+     "age_in_2026": 0,
+     "survival": 1.0,
+     "pre1950_years_filled_with_1950": 0
+    }
+   },
+   "both": {
+    "1926": {
+     "age_in_2026": 100,
+     "survival": 0.002453,
+     "pre1950_years_filled_with_1950": 24
+    },
+    "1927": {
+     "age_in_2026": 99,
+     "survival": 0.004196,
+     "pre1950_years_filled_with_1950": 23
+    },
+    "1928": {
+     "age_in_2026": 98,
+     "survival": 0.006893,
+     "pre1950_years_filled_with_1950": 22
+    },
+    "1929": {
+     "age_in_2026": 97,
+     "survival": 0.01085,
+     "pre1950_years_filled_with_1950": 21
+    },
+    "1930": {
+     "age_in_2026": 96,
+     "survival": 0.016406,
+     "pre1950_years_filled_with_1950": 20
+    },
+    "1931": {
+     "age_in_2026": 95,
+     "survival": 0.023954,
+     "pre1950_years_filled_with_1950": 19
+    },
+    "1932": {
+     "age_in_2026": 94,
+     "survival": 0.033915,
+     "pre1950_years_filled_with_1950": 18
+    },
+    "1933": {
+     "age_in_2026": 93,
+     "survival": 0.046417,
+     "pre1950_years_filled_with_1950": 17
+    },
+    "1934": {
+     "age_in_2026": 92,
+     "survival": 0.061339,
+     "pre1950_years_filled_with_1950": 16
+    },
+    "1935": {
+     "age_in_2026": 91,
+     "survival": 0.078453,
+     "pre1950_years_filled_with_1950": 15
+    },
+    "1936": {
+     "age_in_2026": 90,
+     "survival": 0.097681,
+     "pre1950_years_filled_with_1950": 14
+    },
+    "1937": {
+     "age_in_2026": 89,
+     "survival": 0.119054,
+     "pre1950_years_filled_with_1950": 13
+    },
+    "1938": {
+     "age_in_2026": 88,
+     "survival": 0.142728,
+     "pre1950_years_filled_with_1950": 12
+    },
+    "1939": {
+     "age_in_2026": 87,
+     "survival": 0.168627,
+     "pre1950_years_filled_with_1950": 11
+    },
+    "1940": {
+     "age_in_2026": 86,
+     "survival": 0.19624,
+     "pre1950_years_filled_with_1950": 10
+    },
+    "1941": {
+     "age_in_2026": 85,
+     "survival": 0.22516,
+     "pre1950_years_filled_with_1950": 9
+    },
+    "1942": {
+     "age_in_2026": 84,
+     "survival": 0.254939,
+     "pre1950_years_filled_with_1950": 8
+    },
+    "1943": {
+     "age_in_2026": 83,
+     "survival": 0.284899,
+     "pre1950_years_filled_with_1950": 7
+    },
+    "1944": {
+     "age_in_2026": 82,
+     "survival": 0.31439,
+     "pre1950_years_filled_with_1950": 6
+    },
+    "1945": {
+     "age_in_2026": 81,
+     "survival": 0.34256,
+     "pre1950_years_filled_with_1950": 5
+    },
+    "1946": {
+     "age_in_2026": 80,
+     "survival": 0.368489,
+     "pre1950_years_filled_with_1950": 4
+    },
+    "1947": {
+     "age_in_2026": 79,
+     "survival": 0.392093,
+     "pre1950_years_filled_with_1950": 3
+    },
+    "1948": {
+     "age_in_2026": 78,
+     "survival": 0.413502,
+     "pre1950_years_filled_with_1950": 2
+    },
+    "1949": {
+     "age_in_2026": 77,
+     "survival": 0.443866,
+     "pre1950_years_filled_with_1950": 1
+    },
+    "1950": {
+     "age_in_2026": 76,
+     "survival": 0.475801,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1951": {
+     "age_in_2026": 75,
+     "survival": 0.497234,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1952": {
+     "age_in_2026": 74,
+     "survival": 0.517271,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1953": {
+     "age_in_2026": 73,
+     "survival": 0.536042,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1954": {
+     "age_in_2026": 72,
+     "survival": 0.554969,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1955": {
+     "age_in_2026": 71,
+     "survival": 0.572957,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1956": {
+     "age_in_2026": 70,
+     "survival": 0.587317,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1957": {
+     "age_in_2026": 69,
+     "survival": 0.592821,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1958": {
+     "age_in_2026": 68,
+     "survival": 0.581464,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1959": {
+     "age_in_2026": 67,
+     "survival": 0.575369,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1960": {
+     "age_in_2026": 66,
+     "survival": 0.612376,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1961": {
+     "age_in_2026": 65,
+     "survival": 0.673947,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1962": {
+     "age_in_2026": 64,
+     "survival": 0.709303,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1963": {
+     "age_in_2026": 63,
+     "survival": 0.723512,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1964": {
+     "age_in_2026": 62,
+     "survival": 0.737453,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1965": {
+     "age_in_2026": 61,
+     "survival": 0.750698,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1966": {
+     "age_in_2026": 60,
+     "survival": 0.763263,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1967": {
+     "age_in_2026": 59,
+     "survival": 0.775467,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1968": {
+     "age_in_2026": 58,
+     "survival": 0.787482,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1969": {
+     "age_in_2026": 57,
+     "survival": 0.79934,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1970": {
+     "age_in_2026": 56,
+     "survival": 0.810921,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1971": {
+     "age_in_2026": 55,
+     "survival": 0.822139,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1972": {
+     "age_in_2026": 54,
+     "survival": 0.832739,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1973": {
+     "age_in_2026": 53,
+     "survival": 0.843144,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1974": {
+     "age_in_2026": 52,
+     "survival": 0.853439,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1975": {
+     "age_in_2026": 51,
+     "survival": 0.863065,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1976": {
+     "age_in_2026": 50,
+     "survival": 0.87217,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1977": {
+     "age_in_2026": 49,
+     "survival": 0.88033,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1978": {
+     "age_in_2026": 48,
+     "survival": 0.887298,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1979": {
+     "age_in_2026": 47,
+     "survival": 0.893432,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1980": {
+     "age_in_2026": 46,
+     "survival": 0.898833,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1981": {
+     "age_in_2026": 45,
+     "survival": 0.90353,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1982": {
+     "age_in_2026": 44,
+     "survival": 0.907495,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1983": {
+     "age_in_2026": 43,
+     "survival": 0.91081,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1984": {
+     "age_in_2026": 42,
+     "survival": 0.913582,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1985": {
+     "age_in_2026": 41,
+     "survival": 0.915909,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1986": {
+     "age_in_2026": 40,
+     "survival": 0.917879,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1987": {
+     "age_in_2026": 39,
+     "survival": 0.919616,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1988": {
+     "age_in_2026": 38,
+     "survival": 0.92131,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1989": {
+     "age_in_2026": 37,
+     "survival": 0.923101,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1990": {
+     "age_in_2026": 36,
+     "survival": 0.924905,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1991": {
+     "age_in_2026": 35,
+     "survival": 0.926901,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1992": {
+     "age_in_2026": 34,
+     "survival": 0.929289,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1993": {
+     "age_in_2026": 33,
+     "survival": 0.931983,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1994": {
+     "age_in_2026": 32,
+     "survival": 0.934867,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1995": {
+     "age_in_2026": 31,
+     "survival": 0.937912,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1996": {
+     "age_in_2026": 30,
+     "survival": 0.941194,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1997": {
+     "age_in_2026": 29,
+     "survival": 0.94462,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1998": {
+     "age_in_2026": 28,
+     "survival": 0.948144,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "1999": {
+     "age_in_2026": 27,
+     "survival": 0.951714,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2000": {
+     "age_in_2026": 26,
+     "survival": 0.955251,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2001": {
+     "age_in_2026": 25,
+     "survival": 0.95873,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2002": {
+     "age_in_2026": 24,
+     "survival": 0.962121,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2003": {
+     "age_in_2026": 23,
+     "survival": 0.965359,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2004": {
+     "age_in_2026": 22,
+     "survival": 0.968392,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2005": {
+     "age_in_2026": 21,
+     "survival": 0.971195,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2006": {
+     "age_in_2026": 20,
+     "survival": 0.973738,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2007": {
+     "age_in_2026": 19,
+     "survival": 0.976032,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2008": {
+     "age_in_2026": 18,
+     "survival": 0.978195,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2009": {
+     "age_in_2026": 17,
+     "survival": 0.98015,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2010": {
+     "age_in_2026": 16,
+     "survival": 0.981858,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2011": {
+     "age_in_2026": 15,
+     "survival": 0.983408,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2012": {
+     "age_in_2026": 14,
+     "survival": 0.984802,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2013": {
+     "age_in_2026": 13,
+     "survival": 0.986078,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2014": {
+     "age_in_2026": 12,
+     "survival": 0.987242,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2015": {
+     "age_in_2026": 11,
+     "survival": 0.988303,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2016": {
+     "age_in_2026": 10,
+     "survival": 0.989274,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2017": {
+     "age_in_2026": 9,
+     "survival": 0.990133,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2018": {
+     "age_in_2026": 8,
+     "survival": 0.990886,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2019": {
+     "age_in_2026": 7,
+     "survival": 0.991579,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2020": {
+     "age_in_2026": 6,
+     "survival": 0.992228,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2021": {
+     "age_in_2026": 5,
+     "survival": 0.992845,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2022": {
+     "age_in_2026": 4,
+     "survival": 0.993469,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2023": {
+     "age_in_2026": 3,
+     "survival": 0.993352,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2024": {
+     "age_in_2026": 2,
+     "survival": 0.993307,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2025": {
+     "age_in_2026": 1,
+     "survival": 0.994284,
+     "pre1950_years_filled_with_1950": 0
+    },
+    "2026": {
+     "age_in_2026": 0,
+     "survival": 1.0,
+     "pre1950_years_filled_with_1950": 0
+    }
+   }
+  }
+ }
+}

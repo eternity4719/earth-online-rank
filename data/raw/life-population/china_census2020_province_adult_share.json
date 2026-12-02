@@ -1,0 +1,986 @@
+{
+ "_说明": "第七次全国人口普查（2020-11-01 零时，31 个省区市常住人口，不含现役军人和港澳台）分省年龄结构，用来估算各省 18 岁及以上人口比例。",
+ "source": {
+  "table_1_5": "《中国人口普查年鉴-2020》表 1-5 各地区分年龄、性别的人口 https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0105.xls",
+  "table_3_1": "表 3-1 全国分年龄、性别的人口（单岁）https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0301.xls",
+  "table_3_3": "表 3-3 各地区人口年龄构成(二)（0-15 岁，用于核对）https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0303.xls"
+ },
+ "retrieved": "2026-12-02",
+ "method": "under18_est = 0-14 岁（表 1-5 的 0、1-4、5-9、10-14 四组相加，精确值）+ 该省 15-19 岁人数 × 全国 15-17 岁占 15-19 岁的比例（表 3-1，分性别各算一个比例）。因为普查年鉴没有分省单岁表，15-19 岁组只能这样拆，所以 18 岁以上人数是估算值，误差来自各省 15-17 岁和 18-19 岁的相对多少与全国不同（大学生多的省份 18-19 岁偏多，会让本估算略低估成人）。",
+ "national_share_15_17_in_15_19": {
+  "total": 0.609101,
+  "male": 0.61001,
+  "female": 0.608046
+ },
+ "fields": {
+  "population": "普查常住人口（人）",
+  "age0_14": "0-14 岁人口（人，表 1-5 原值相加）",
+  "age15_19": "15-19 岁人口（人，表 1-5 原值）",
+  "under18_est": "0-17 岁人口估算（人）",
+  "adult18plus_est": "18 岁及以上人口估算（人）",
+  "adult18plus_share_est": "18 岁及以上占比估算（0-1）",
+  "check_age0_15_from_table3_3": "表 3-3 的 0-15 岁人口（人，原值），可用来核对：under18_est 应比它多出约两岁的人"
+ },
+ "data": [
+  {
+   "region": "全国（31 个省区市合计）",
+   "region_code": "000000000000",
+   "census_label": "全国",
+   "total": {
+    "population": 1409778724,
+    "age0_14": 253383938,
+    "age15_19": 72684140,
+    "under18_est": 297655944,
+    "adult18plus_est": 1112122780,
+    "adult18plus_share_est": 0.78886
+   },
+   "male": {
+    "population": 721416394,
+    "age0_14": 134593579,
+    "age15_19": 39053343,
+    "under18_est": 158416523,
+    "adult18plus_est": 562999871,
+    "adult18plus_share_est": 0.78041
+   },
+   "female": {
+    "population": 688362330,
+    "age0_14": 118790359,
+    "age15_19": 33630797,
+    "under18_est": 139239421,
+    "adult18plus_est": 549122909,
+    "adult18plus_share_est": 0.79772
+   },
+   "check_age0_15_from_table3_3": 268707162
+  },
+  {
+   "region": "北京市",
+   "region_code": "110000000000",
+   "census_label": "北京",
+   "total": {
+    "population": 21893095,
+    "age0_14": 2591507,
+    "age15_19": 633557,
+    "under18_est": 2977407,
+    "adult18plus_est": 18915688,
+    "adult18plus_share_est": 0.864
+   },
+   "male": {
+    "population": 11195390,
+    "age0_14": 1347428,
+    "age15_19": 345715,
+    "under18_est": 1558318,
+    "adult18plus_est": 9637072,
+    "adult18plus_share_est": 0.86081
+   },
+   "female": {
+    "population": 10697705,
+    "age0_14": 1244079,
+    "age15_19": 287842,
+    "under18_est": 1419100,
+    "adult18plus_est": 9278605,
+    "adult18plus_share_est": 0.86735
+   },
+   "check_age0_15_from_table3_3": 2687643
+  },
+  {
+   "region": "天津市",
+   "region_code": "120000000000",
+   "census_label": "天津",
+   "total": {
+    "population": 13866009,
+    "age0_14": 1868056,
+    "age15_19": 619767,
+    "under18_est": 2245557,
+    "adult18plus_est": 11620452,
+    "adult18plus_share_est": 0.83805
+   },
+   "male": {
+    "population": 7144949,
+    "age0_14": 982798,
+    "age15_19": 338953,
+    "under18_est": 1189563,
+    "adult18plus_est": 5955386,
+    "adult18plus_share_est": 0.83351
+   },
+   "female": {
+    "population": 6721060,
+    "age0_14": 885258,
+    "age15_19": 280814,
+    "under18_est": 1056006,
+    "adult18plus_est": 5665054,
+    "adult18plus_share_est": 0.84288
+   },
+   "check_age0_15_from_table3_3": 1972953
+  },
+  {
+   "region": "河北省",
+   "region_code": "130000000000",
+   "census_label": "河北",
+   "total": {
+    "population": 74610235,
+    "age0_14": 15088968,
+    "age15_19": 4022501,
+    "under18_est": 17539079,
+    "adult18plus_est": 57071156,
+    "adult18plus_share_est": 0.76492
+   },
+   "male": {
+    "population": 37679003,
+    "age0_14": 7987692,
+    "age15_19": 2129632,
+    "under18_est": 9286790,
+    "adult18plus_est": 28392213,
+    "adult18plus_share_est": 0.75353
+   },
+   "female": {
+    "population": 36931232,
+    "age0_14": 7101276,
+    "age15_19": 1892869,
+    "under18_est": 8252227,
+    "adult18plus_est": 28679005,
+    "adult18plus_share_est": 0.77655
+   },
+   "check_age0_15_from_table3_3": 16044637
+  },
+  {
+   "region": "山西省",
+   "region_code": "140000000000",
+   "census_label": "山西",
+   "total": {
+    "population": 34915616,
+    "age0_14": 5709895,
+    "age15_19": 1731138,
+    "under18_est": 6764333,
+    "adult18plus_est": 28151283,
+    "adult18plus_share_est": 0.80627
+   },
+   "male": {
+    "population": 17805148,
+    "age0_14": 2947885,
+    "age15_19": 896160,
+    "under18_est": 3494552,
+    "adult18plus_est": 14310596,
+    "adult18plus_share_est": 0.80373
+   },
+   "female": {
+    "population": 17110468,
+    "age0_14": 2762010,
+    "age15_19": 834978,
+    "under18_est": 3269715,
+    "adult18plus_est": 13840753,
+    "adult18plus_share_est": 0.80891
+   },
+   "check_age0_15_from_table3_3": 6072949
+  },
+  {
+   "region": "内蒙古自治区",
+   "region_code": "150000000000",
+   "census_label": "内蒙古",
+   "total": {
+    "population": 24049155,
+    "age0_14": 3377673,
+    "age15_19": 1005267,
+    "under18_est": 3989982,
+    "adult18plus_est": 20059173,
+    "adult18plus_share_est": 0.83409
+   },
+   "male": {
+    "population": 12275274,
+    "age0_14": 1755715,
+    "age15_19": 523910,
+    "under18_est": 2075306,
+    "adult18plus_est": 10199968,
+    "adult18plus_share_est": 0.83094
+   },
+   "female": {
+    "population": 11773881,
+    "age0_14": 1621958,
+    "age15_19": 481357,
+    "under18_est": 1914645,
+    "adult18plus_est": 9859236,
+    "adult18plus_share_est": 0.83738
+   },
+   "check_age0_15_from_table3_3": 3595203
+  },
+  {
+   "region": "辽宁省",
+   "region_code": "210000000000",
+   "census_label": "辽宁",
+   "total": {
+    "population": 42591407,
+    "age0_14": 4737939,
+    "age15_19": 1685551,
+    "under18_est": 5764610,
+    "adult18plus_est": 36826797,
+    "adult18plus_share_est": 0.86465
+   },
+   "male": {
+    "population": 21263529,
+    "age0_14": 2462505,
+    "age15_19": 887252,
+    "under18_est": 3003738,
+    "adult18plus_est": 18259791,
+    "adult18plus_share_est": 0.85874
+   },
+   "female": {
+    "population": 21327878,
+    "age0_14": 2275434,
+    "age15_19": 798299,
+    "under18_est": 2760836,
+    "adult18plus_est": 18567042,
+    "adult18plus_share_est": 0.87055
+   },
+   "check_age0_15_from_table3_3": 5081142
+  },
+  {
+   "region": "吉林省",
+   "region_code": "220000000000",
+   "census_label": "吉林",
+   "total": {
+    "population": 24073453,
+    "age0_14": 2818723,
+    "age15_19": 1056911,
+    "under18_est": 3462489,
+    "adult18plus_est": 20610964,
+    "adult18plus_share_est": 0.85617
+   },
+   "male": {
+    "population": 12018319,
+    "age0_14": 1462296,
+    "age15_19": 546207,
+    "under18_est": 1795488,
+    "adult18plus_est": 10222831,
+    "adult18plus_share_est": 0.8506
+   },
+   "female": {
+    "population": 12055134,
+    "age0_14": 1356427,
+    "age15_19": 510704,
+    "under18_est": 1666958,
+    "adult18plus_est": 10388176,
+    "adult18plus_share_est": 0.86172
+   },
+   "check_age0_15_from_table3_3": 3046210
+  },
+  {
+   "region": "黑龙江省",
+   "region_code": "230000000000",
+   "census_label": "黑龙江",
+   "total": {
+    "population": 31850088,
+    "age0_14": 3286466,
+    "age15_19": 1388811,
+    "under18_est": 4132393,
+    "adult18plus_est": 27717695,
+    "adult18plus_share_est": 0.87025
+   },
+   "male": {
+    "population": 15952468,
+    "age0_14": 1698587,
+    "age15_19": 720078,
+    "under18_est": 2137842,
+    "adult18plus_est": 13814626,
+    "adult18plus_share_est": 0.86599
+   },
+   "female": {
+    "population": 15897620,
+    "age0_14": 1587879,
+    "age15_19": 668733,
+    "under18_est": 1994499,
+    "adult18plus_est": 13903121,
+    "adult18plus_share_est": 0.87454
+   },
+   "check_age0_15_from_table3_3": 3578597
+  },
+  {
+   "region": "上海市",
+   "region_code": "310000000000",
+   "census_label": "上海",
+   "total": {
+    "population": 24870895,
+    "age0_14": 2436296,
+    "age15_19": 710184,
+    "under18_est": 2868870,
+    "adult18plus_est": 22002025,
+    "adult18plus_share_est": 0.88465
+   },
+   "male": {
+    "population": 12875211,
+    "age0_14": 1274548,
+    "age15_19": 391803,
+    "under18_est": 1513552,
+    "adult18plus_est": 11361659,
+    "adult18plus_share_est": 0.88244
+   },
+   "female": {
+    "population": 11995684,
+    "age0_14": 1161748,
+    "age15_19": 318381,
+    "under18_est": 1355338,
+    "adult18plus_est": 10640346,
+    "adult18plus_share_est": 0.88701
+   },
+   "check_age0_15_from_table3_3": 2545325
+  },
+  {
+   "region": "江苏省",
+   "region_code": "320000000000",
+   "census_label": "江苏",
+   "total": {
+    "population": 84748016,
+    "age0_14": 12891948,
+    "age15_19": 3547458,
+    "under18_est": 15052709,
+    "adult18plus_est": 69695307,
+    "adult18plus_share_est": 0.82238
+   },
+   "male": {
+    "population": 43031586,
+    "age0_14": 6875004,
+    "age15_19": 1941316,
+    "under18_est": 8059227,
+    "adult18plus_est": 34972359,
+    "adult18plus_share_est": 0.81271
+   },
+   "female": {
+    "population": 41716430,
+    "age0_14": 6016944,
+    "age15_19": 1606142,
+    "under18_est": 6993552,
+    "adult18plus_est": 34722878,
+    "adult18plus_share_est": 0.83235
+   },
+   "check_age0_15_from_table3_3": 13663748
+  },
+  {
+   "region": "浙江省",
+   "region_code": "330000000000",
+   "census_label": "浙江",
+   "total": {
+    "population": 64567588,
+    "age0_14": 8681781,
+    "age15_19": 2809150,
+    "under18_est": 10392838,
+    "adult18plus_est": 54174750,
+    "adult18plus_share_est": 0.83904
+   },
+   "male": {
+    "population": 33680008,
+    "age0_14": 4610126,
+    "age15_19": 1519440,
+    "under18_est": 5537000,
+    "adult18plus_est": 28143008,
+    "adult18plus_share_est": 0.8356
+   },
+   "female": {
+    "population": 30887580,
+    "age0_14": 4071655,
+    "age15_19": 1289710,
+    "under18_est": 4855858,
+    "adult18plus_est": 26031722,
+    "adult18plus_share_est": 0.84279
+   },
+   "check_age0_15_from_table3_3": 9229598
+  },
+  {
+   "region": "安徽省",
+   "region_code": "340000000000",
+   "census_label": "安徽",
+   "total": {
+    "population": 61027171,
+    "age0_14": 11742682,
+    "age15_19": 3243833,
+    "under18_est": 13718505,
+    "adult18plus_est": 47308666,
+    "adult18plus_share_est": 0.77521
+   },
+   "male": {
+    "population": 31103394,
+    "age0_14": 6328307,
+    "age15_19": 1777277,
+    "under18_est": 7412464,
+    "adult18plus_est": 23690930,
+    "adult18plus_share_est": 0.76168
+   },
+   "female": {
+    "population": 29923777,
+    "age0_14": 5414375,
+    "age15_19": 1466556,
+    "under18_est": 6306108,
+    "adult18plus_est": 23617669,
+    "adult18plus_share_est": 0.78926
+   },
+   "check_age0_15_from_table3_3": 12471376
+  },
+  {
+   "region": "福建省",
+   "region_code": "350000000000",
+   "census_label": "福建",
+   "total": {
+    "population": 41540086,
+    "age0_14": 8025225,
+    "age15_19": 2012096,
+    "under18_est": 9250795,
+    "adult18plus_est": 32289291,
+    "adult18plus_share_est": 0.7773
+   },
+   "male": {
+    "population": 21466757,
+    "age0_14": 4351341,
+    "age15_19": 1081131,
+    "under18_est": 5010842,
+    "adult18plus_est": 16455915,
+    "adult18plus_share_est": 0.76658
+   },
+   "female": {
+    "population": 20073329,
+    "age0_14": 3673884,
+    "age15_19": 930965,
+    "under18_est": 4239953,
+    "adult18plus_est": 15833376,
+    "adult18plus_share_est": 0.78878
+   },
+   "check_age0_15_from_table3_3": 8453900
+  },
+  {
+   "region": "江西省",
+   "region_code": "360000000000",
+   "census_label": "江西",
+   "total": {
+    "population": 45188635,
+    "age0_14": 9922364,
+    "age15_19": 3102178,
+    "under18_est": 11811905,
+    "adult18plus_est": 33376730,
+    "adult18plus_share_est": 0.73861
+   },
+   "male": {
+    "population": 23318533,
+    "age0_14": 5410062,
+    "age15_19": 1719313,
+    "under18_est": 6458861,
+    "adult18plus_est": 16859672,
+    "adult18plus_share_est": 0.72302
+   },
+   "female": {
+    "population": 21870102,
+    "age0_14": 4512302,
+    "age15_19": 1382865,
+    "under18_est": 5353147,
+    "adult18plus_est": 16516955,
+    "adult18plus_share_est": 0.75523
+   },
+   "check_age0_15_from_table3_3": 10613797
+  },
+  {
+   "region": "山东省",
+   "region_code": "370000000000",
+   "census_label": "山东",
+   "total": {
+    "population": 101527453,
+    "age0_14": 19062638,
+    "age15_19": 5095239,
+    "under18_est": 22166155,
+    "adult18plus_est": 79361298,
+    "adult18plus_share_est": 0.78167
+   },
+   "male": {
+    "population": 51432931,
+    "age0_14": 10290814,
+    "age15_19": 2712478,
+    "under18_est": 11945454,
+    "adult18plus_est": 39487477,
+    "adult18plus_share_est": 0.76775
+   },
+   "female": {
+    "population": 50094522,
+    "age0_14": 8771824,
+    "age15_19": 2382761,
+    "under18_est": 10220652,
+    "adult18plus_est": 39873870,
+    "adult18plus_share_est": 0.79597
+   },
+   "check_age0_15_from_table3_3": 20211188
+  },
+  {
+   "region": "河南省",
+   "region_code": "410000000000",
+   "census_label": "河南",
+   "total": {
+    "population": 99365519,
+    "age0_14": 22988954,
+    "age15_19": 6323734,
+    "under18_est": 26840749,
+    "adult18plus_est": 72524770,
+    "adult18plus_share_est": 0.72988
+   },
+   "male": {
+    "population": 49832349,
+    "age0_14": 12250009,
+    "age15_19": 3466004,
+    "under18_est": 14364307,
+    "adult18plus_est": 35468042,
+    "adult18plus_share_est": 0.71175
+   },
+   "female": {
+    "population": 49533170,
+    "age0_14": 10738945,
+    "age15_19": 2857730,
+    "under18_est": 12476575,
+    "adult18plus_est": 37056595,
+    "adult18plus_share_est": 0.74812
+   },
+   "check_age0_15_from_table3_3": 24405618
+  },
+  {
+   "region": "湖北省",
+   "region_code": "420000000000",
+   "census_label": "湖北",
+   "total": {
+    "population": 57752557,
+    "age0_14": 9420477,
+    "age15_19": 2568863,
+    "under18_est": 10985175,
+    "adult18plus_est": 46767382,
+    "adult18plus_share_est": 0.80979
+   },
+   "male": {
+    "population": 29694718,
+    "age0_14": 5093283,
+    "age15_19": 1399553,
+    "under18_est": 5947025,
+    "adult18plus_est": 23747693,
+    "adult18plus_share_est": 0.79973
+   },
+   "female": {
+    "population": 28057839,
+    "age0_14": 4327194,
+    "age15_19": 1169310,
+    "under18_est": 5038188,
+    "adult18plus_est": 23019651,
+    "adult18plus_share_est": 0.82044
+   },
+   "check_age0_15_from_table3_3": 9950101
+  },
+  {
+   "region": "湖南省",
+   "region_code": "430000000000",
+   "census_label": "湖南",
+   "total": {
+    "population": 66444864,
+    "age0_14": 12969522,
+    "age15_19": 3842701,
+    "under18_est": 15310116,
+    "adult18plus_est": 51134748,
+    "adult18plus_share_est": 0.76958
+   },
+   "male": {
+    "population": 33995673,
+    "age0_14": 6924049,
+    "age15_19": 2085474,
+    "under18_est": 8196210,
+    "adult18plus_est": 25799463,
+    "adult18plus_share_est": 0.7589
+   },
+   "female": {
+    "population": 32449191,
+    "age0_14": 6045473,
+    "age15_19": 1757227,
+    "under18_est": 7113947,
+    "adult18plus_est": 25335244,
+    "adult18plus_share_est": 0.78077
+   },
+   "check_age0_15_from_table3_3": 13783681
+  },
+  {
+   "region": "广东省",
+   "region_code": "440000000000",
+   "census_label": "广东",
+   "total": {
+    "population": 126012510,
+    "age0_14": 23749882,
+    "age15_19": 6335235,
+    "under18_est": 27608682,
+    "adult18plus_est": 98403828,
+    "adult18plus_share_est": 0.78091
+   },
+   "male": {
+    "population": 66873646,
+    "age0_14": 12748616,
+    "age15_19": 3556607,
+    "under18_est": 14918183,
+    "adult18plus_est": 51955463,
+    "adult18plus_share_est": 0.77692
+   },
+   "female": {
+    "population": 59138864,
+    "age0_14": 11001266,
+    "age15_19": 2778628,
+    "under18_est": 12690799,
+    "adult18plus_est": 46448065,
+    "adult18plus_share_est": 0.78541
+   },
+   "check_age0_15_from_table3_3": 24937244
+  },
+  {
+   "region": "广西壮族自治区",
+   "region_code": "450000000000",
+   "census_label": "广西",
+   "total": {
+    "population": 50126804,
+    "age0_14": 11842501,
+    "age15_19": 3191441,
+    "under18_est": 13786412,
+    "adult18plus_est": 36340392,
+    "adult18plus_share_est": 0.72497
+   },
+   "male": {
+    "population": 25916169,
+    "age0_14": 6320997,
+    "age15_19": 1680169,
+    "under18_est": 7345918,
+    "adult18plus_est": 18570251,
+    "adult18plus_share_est": 0.71655
+   },
+   "female": {
+    "population": 24210635,
+    "age0_14": 5521504,
+    "age15_19": 1511272,
+    "under18_est": 6440426,
+    "adult18plus_est": 17770209,
+    "adult18plus_share_est": 0.73398
+   },
+   "check_age0_15_from_table3_3": 12542564
+  },
+  {
+   "region": "海南省",
+   "region_code": "460000000000",
+   "census_label": "海南",
+   "total": {
+    "population": 10081232,
+    "age0_14": 2013725,
+    "age15_19": 550785,
+    "under18_est": 2349209,
+    "adult18plus_est": 7732023,
+    "adult18plus_share_est": 0.76697
+   },
+   "male": {
+    "population": 5345081,
+    "age0_14": 1100562,
+    "age15_19": 306260,
+    "under18_est": 1287384,
+    "adult18plus_est": 4057697,
+    "adult18plus_share_est": 0.75915
+   },
+   "female": {
+    "population": 4736151,
+    "age0_14": 913163,
+    "age15_19": 244525,
+    "under18_est": 1061845,
+    "adult18plus_est": 3674306,
+    "adult18plus_share_est": 0.7758
+   },
+   "check_age0_15_from_table3_3": 2137688
+  },
+  {
+   "region": "重庆市",
+   "region_code": "500000000000",
+   "census_label": "重庆",
+   "total": {
+    "population": 32054159,
+    "age0_14": 5098363,
+    "age15_19": 1767082,
+    "under18_est": 6174695,
+    "adult18plus_est": 25879464,
+    "adult18plus_share_est": 0.80737
+   },
+   "male": {
+    "population": 16202133,
+    "age0_14": 2661076,
+    "age15_19": 939652,
+    "under18_est": 3234273,
+    "adult18plus_est": 12967860,
+    "adult18plus_share_est": 0.80038
+   },
+   "female": {
+    "population": 15852026,
+    "age0_14": 2437287,
+    "age15_19": 827430,
+    "under18_est": 2940402,
+    "adult18plus_est": 12911624,
+    "adult18plus_share_est": 0.81451
+   },
+   "check_age0_15_from_table3_3": 5460215
+  },
+  {
+   "region": "四川省",
+   "region_code": "510000000000",
+   "census_label": "四川",
+   "total": {
+    "population": 83674866,
+    "age0_14": 13471112,
+    "age15_19": 4319402,
+    "under18_est": 16102065,
+    "adult18plus_est": 67572801,
+    "adult18plus_share_est": 0.80756
+   },
+   "male": {
+    "population": 42289718,
+    "age0_14": 6991606,
+    "age15_19": 2255617,
+    "under18_est": 8367556,
+    "adult18plus_est": 33922162,
+    "adult18plus_share_est": 0.80214
+   },
+   "female": {
+    "population": 41385148,
+    "age0_14": 6479506,
+    "age15_19": 2063785,
+    "under18_est": 7734382,
+    "adult18plus_est": 33650766,
+    "adult18plus_share_est": 0.81311
+   },
+   "check_age0_15_from_table3_3": 14370498
+  },
+  {
+   "region": "贵州省",
+   "region_code": "520000000000",
+   "census_label": "贵州",
+   "total": {
+    "population": 38562148,
+    "age0_14": 9242038,
+    "age15_19": 2561363,
+    "under18_est": 10802168,
+    "adult18plus_est": 27759980,
+    "adult18plus_share_est": 0.71988
+   },
+   "male": {
+    "population": 19705293,
+    "age0_14": 4932335,
+    "age15_19": 1339162,
+    "under18_est": 5749238,
+    "adult18plus_est": 13956055,
+    "adult18plus_share_est": 0.70824
+   },
+   "female": {
+    "population": 18856855,
+    "age0_14": 4309703,
+    "age15_19": 1222201,
+    "under18_est": 5052857,
+    "adult18plus_est": 13803998,
+    "adult18plus_share_est": 0.73204
+   },
+   "check_age0_15_from_table3_3": 9768837
+  },
+  {
+   "region": "云南省",
+   "region_code": "530000000000",
+   "census_label": "云南",
+   "total": {
+    "population": 47209277,
+    "age0_14": 9237474,
+    "age15_19": 2992872,
+    "under18_est": 11060436,
+    "adult18plus_est": 36148841,
+    "adult18plus_share_est": 0.76571
+   },
+   "male": {
+    "population": 24420924,
+    "age0_14": 4819773,
+    "age15_19": 1562570,
+    "under18_est": 5772957,
+    "adult18plus_est": 18647967,
+    "adult18plus_share_est": 0.76361
+   },
+   "female": {
+    "population": 22788353,
+    "age0_14": 4417701,
+    "age15_19": 1430302,
+    "under18_est": 5287390,
+    "adult18plus_est": 17500963,
+    "adult18plus_share_est": 0.76798
+   },
+   "check_age0_15_from_table3_3": 9818670
+  },
+  {
+   "region": "西藏自治区",
+   "region_code": "540000000000",
+   "census_label": "西藏",
+   "total": {
+    "population": 3648100,
+    "age0_14": 894865,
+    "age15_19": 234502,
+    "under18_est": 1037700,
+    "adult18plus_est": 2610400,
+    "adult18plus_share_est": 0.71555
+   },
+   "male": {
+    "population": 1913588,
+    "age0_14": 456195,
+    "age15_19": 121834,
+    "under18_est": 530515,
+    "adult18plus_est": 1383073,
+    "adult18plus_share_est": 0.72276
+   },
+   "female": {
+    "population": 1734512,
+    "age0_14": 438670,
+    "age15_19": 112668,
+    "under18_est": 507177,
+    "adult18plus_est": 1227335,
+    "adult18plus_share_est": 0.7076
+   },
+   "check_age0_15_from_table3_3": 944880
+  },
+  {
+   "region": "陕西省",
+   "region_code": "610000000000",
+   "census_label": "陕西",
+   "total": {
+    "population": 39528999,
+    "age0_14": 6852205,
+    "age15_19": 1785863,
+    "under18_est": 7939977,
+    "adult18plus_est": 31589022,
+    "adult18plus_share_est": 0.79914
+   },
+   "male": {
+    "population": 20226490,
+    "age0_14": 3593653,
+    "age15_19": 962535,
+    "under18_est": 4180809,
+    "adult18plus_est": 16045681,
+    "adult18plus_share_est": 0.7933
+   },
+   "female": {
+    "population": 19302509,
+    "age0_14": 3258552,
+    "age15_19": 823328,
+    "under18_est": 3759173,
+    "adult18plus_est": 15543336,
+    "adult18plus_share_est": 0.80525
+   },
+   "check_age0_15_from_table3_3": 7210220
+  },
+  {
+   "region": "甘肃省",
+   "region_code": "620000000000",
+   "census_label": "甘肃",
+   "total": {
+    "population": 25019831,
+    "age0_14": 4853543,
+    "age15_19": 1323412,
+    "under18_est": 5659635,
+    "adult18plus_est": 19360196,
+    "adult18plus_share_est": 0.77379
+   },
+   "male": {
+    "population": 12700948,
+    "age0_14": 2531993,
+    "age15_19": 692101,
+    "under18_est": 2954182,
+    "adult18plus_est": 9746766,
+    "adult18plus_share_est": 0.7674
+   },
+   "female": {
+    "population": 12318883,
+    "age0_14": 2321550,
+    "age15_19": 631311,
+    "under18_est": 2705416,
+    "adult18plus_est": 9613467,
+    "adult18plus_share_est": 0.78038
+   },
+   "check_age0_15_from_table3_3": 5124793
+  },
+  {
+   "region": "青海省",
+   "region_code": "630000000000",
+   "census_label": "青海",
+   "total": {
+    "population": 5923957,
+    "age0_14": 1232956,
+    "age15_19": 356682,
+    "under18_est": 1450211,
+    "adult18plus_est": 4473746,
+    "adult18plus_share_est": 0.7552
+   },
+   "male": {
+    "population": 3033846,
+    "age0_14": 635206,
+    "age15_19": 183962,
+    "under18_est": 747425,
+    "adult18plus_est": 2286421,
+    "adult18plus_share_est": 0.75364
+   },
+   "female": {
+    "population": 2890111,
+    "age0_14": 597750,
+    "age15_19": 172720,
+    "under18_est": 702772,
+    "adult18plus_est": 2187339,
+    "adult18plus_share_est": 0.75684
+   },
+   "check_age0_15_from_table3_3": 1306676
+  },
+  {
+   "region": "宁夏回族自治区",
+   "region_code": "640000000000",
+   "census_label": "宁夏",
+   "total": {
+    "population": 7202654,
+    "age0_14": 1468004,
+    "age15_19": 433094,
+    "under18_est": 1731802,
+    "adult18plus_est": 5470852,
+    "adult18plus_share_est": 0.75956
+   },
+   "male": {
+    "population": 3668938,
+    "age0_14": 762583,
+    "age15_19": 224272,
+    "under18_est": 899391,
+    "adult18plus_est": 2769547,
+    "adult18plus_share_est": 0.75486
+   },
+   "female": {
+    "population": 3533716,
+    "age0_14": 705421,
+    "age15_19": 208822,
+    "under18_est": 832394,
+    "adult18plus_est": 2701322,
+    "adult18plus_share_est": 0.76444
+   },
+   "check_age0_15_from_table3_3": 1558823
+  },
+  {
+   "region": "新疆维吾尔自治区",
+   "region_code": "650000000000",
+   "census_label": "新疆",
+   "total": {
+    "population": 25852345,
+    "age0_14": 5806156,
+    "age15_19": 1433468,
+    "under18_est": 6679283,
+    "adult18plus_est": 19173062,
+    "adult18plus_share_est": 0.74164
+   },
+   "male": {
+    "population": 13354380,
+    "age0_14": 2986535,
+    "age15_19": 746906,
+    "under18_est": 3442155,
+    "adult18plus_est": 9912225,
+    "adult18plus_share_est": 0.74225
+   },
+   "female": {
+    "population": 12497965,
+    "age0_14": 2819621,
+    "age15_19": 686562,
+    "under18_est": 3237082,
+    "adult18plus_est": 9260883,
+    "adult18plus_share_est": 0.74099
+   },
+   "check_age0_15_from_table3_3": 6118388
+  }
+ ]
+}

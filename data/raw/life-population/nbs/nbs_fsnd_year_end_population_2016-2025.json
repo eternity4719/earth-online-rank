@@ -1,0 +1,2803 @@
+{
+"query": {
+"cid": "755d5f6efbcf41a6a411ad819aa93c17",
+"indicatorIds": [
+"4810ad6e9ddc41fc804a66134afe587f"
+],
+"dts": "2016YY-2025YY",
+"endpoint": "POST https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData (one request per region)"
+},
+"rows": [
+{
+"year": "2025YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2180"
+},
+{
+"year": "2024YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2183"
+},
+{
+"year": "2023YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2186"
+},
+{
+"year": "2022YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2184"
+},
+{
+"year": "2021YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2189"
+},
+{
+"year": "2020YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2189"
+},
+{
+"year": "2019YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2190"
+},
+{
+"year": "2018YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2192"
+},
+{
+"year": "2017YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2194"
+},
+{
+"year": "2016YY",
+"region_code": "110000000000",
+"region": "北京市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2195"
+},
+{
+"year": "2025YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1363"
+},
+{
+"year": "2024YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1364"
+},
+{
+"year": "2023YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1364"
+},
+{
+"year": "2022YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1363"
+},
+{
+"year": "2021YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1373"
+},
+{
+"year": "2020YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1387"
+},
+{
+"year": "2019YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1385"
+},
+{
+"year": "2018YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1383"
+},
+{
+"year": "2017YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1410"
+},
+{
+"year": "2016YY",
+"region_code": "120000000000",
+"region": "天津市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1443"
+},
+{
+"year": "2025YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7354"
+},
+{
+"year": "2024YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7378"
+},
+{
+"year": "2023YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7393"
+},
+{
+"year": "2022YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7420"
+},
+{
+"year": "2021YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7448"
+},
+{
+"year": "2020YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7464"
+},
+{
+"year": "2019YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7447"
+},
+{
+"year": "2018YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7426"
+},
+{
+"year": "2017YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7409"
+},
+{
+"year": "2016YY",
+"region_code": "130000000000",
+"region": "河北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "7375"
+},
+{
+"year": "2025YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3424"
+},
+{
+"year": "2024YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3446"
+},
+{
+"year": "2023YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3466"
+},
+{
+"year": "2022YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3481"
+},
+{
+"year": "2021YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3480"
+},
+{
+"year": "2020YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3490"
+},
+{
+"year": "2019YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3497"
+},
+{
+"year": "2018YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3502"
+},
+{
+"year": "2017YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3510"
+},
+{
+"year": "2016YY",
+"region_code": "140000000000",
+"region": "山西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3514"
+},
+{
+"year": "2025YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2374"
+},
+{
+"year": "2024YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2388"
+},
+{
+"year": "2023YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2396"
+},
+{
+"year": "2022YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2401"
+},
+{
+"year": "2021YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2400"
+},
+{
+"year": "2020YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2403"
+},
+{
+"year": "2019YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2415"
+},
+{
+"year": "2018YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2422"
+},
+{
+"year": "2017YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2433"
+},
+{
+"year": "2016YY",
+"region_code": "150000000000",
+"region": "内蒙古自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2436"
+},
+{
+"year": "2025YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4131"
+},
+{
+"year": "2024YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4155"
+},
+{
+"year": "2023YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4182"
+},
+{
+"year": "2022YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4197"
+},
+{
+"year": "2021YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4229"
+},
+{
+"year": "2020YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4255"
+},
+{
+"year": "2019YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4277"
+},
+{
+"year": "2018YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4291"
+},
+{
+"year": "2017YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4312"
+},
+{
+"year": "2016YY",
+"region_code": "210000000000",
+"region": "辽宁省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4327"
+},
+{
+"year": "2025YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2297"
+},
+{
+"year": "2024YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2317"
+},
+{
+"year": "2023YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2339"
+},
+{
+"year": "2022YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2348"
+},
+{
+"year": "2021YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2375"
+},
+{
+"year": "2020YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2399"
+},
+{
+"year": "2019YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2448"
+},
+{
+"year": "2018YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2484"
+},
+{
+"year": "2017YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2526"
+},
+{
+"year": "2016YY",
+"region_code": "220000000000",
+"region": "吉林省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2567"
+},
+{
+"year": "2025YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3001"
+},
+{
+"year": "2024YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3029"
+},
+{
+"year": "2023YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3062"
+},
+{
+"year": "2022YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3099"
+},
+{
+"year": "2021YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3125"
+},
+{
+"year": "2020YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3171"
+},
+{
+"year": "2019YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3255"
+},
+{
+"year": "2018YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3327"
+},
+{
+"year": "2017YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3399"
+},
+{
+"year": "2016YY",
+"region_code": "230000000000",
+"region": "黑龙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3463"
+},
+{
+"year": "2025YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2485"
+},
+{
+"year": "2024YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2480"
+},
+{
+"year": "2023YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2487"
+},
+{
+"year": "2022YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2475"
+},
+{
+"year": "2021YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2489"
+},
+{
+"year": "2020YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2488"
+},
+{
+"year": "2019YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2481"
+},
+{
+"year": "2018YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2475"
+},
+{
+"year": "2017YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2466"
+},
+{
+"year": "2016YY",
+"region_code": "310000000000",
+"region": "上海市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2467"
+},
+{
+"year": "2025YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8518"
+},
+{
+"year": "2024YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8526"
+},
+{
+"year": "2023YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8526"
+},
+{
+"year": "2022YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8515"
+},
+{
+"year": "2021YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8505"
+},
+{
+"year": "2020YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8477"
+},
+{
+"year": "2019YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8469"
+},
+{
+"year": "2018YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8446"
+},
+{
+"year": "2017YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8423"
+},
+{
+"year": "2016YY",
+"region_code": "320000000000",
+"region": "江苏省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8381"
+},
+{
+"year": "2025YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6701"
+},
+{
+"year": "2024YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6670"
+},
+{
+"year": "2023YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6627"
+},
+{
+"year": "2022YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6577"
+},
+{
+"year": "2021YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6540"
+},
+{
+"year": "2020YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6468"
+},
+{
+"year": "2019YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6375"
+},
+{
+"year": "2018YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6273"
+},
+{
+"year": "2017YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6170"
+},
+{
+"year": "2016YY",
+"region_code": "330000000000",
+"region": "浙江省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6072"
+},
+{
+"year": "2025YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6082"
+},
+{
+"year": "2024YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6123"
+},
+{
+"year": "2023YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6121"
+},
+{
+"year": "2022YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6127"
+},
+{
+"year": "2021YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6113"
+},
+{
+"year": "2020YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6105"
+},
+{
+"year": "2019YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6092"
+},
+{
+"year": "2018YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6076"
+},
+{
+"year": "2017YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6057"
+},
+{
+"year": "2016YY",
+"region_code": "340000000000",
+"region": "安徽省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6033"
+},
+{
+"year": "2025YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4190"
+},
+{
+"year": "2024YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4193"
+},
+{
+"year": "2023YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4183"
+},
+{
+"year": "2022YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4188"
+},
+{
+"year": "2021YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4187"
+},
+{
+"year": "2020YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4161"
+},
+{
+"year": "2019YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4137"
+},
+{
+"year": "2018YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4104"
+},
+{
+"year": "2017YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4065"
+},
+{
+"year": "2016YY",
+"region_code": "350000000000",
+"region": "福建省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4016"
+},
+{
+"year": "2025YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4474"
+},
+{
+"year": "2024YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4502"
+},
+{
+"year": "2023YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4515"
+},
+{
+"year": "2022YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4528"
+},
+{
+"year": "2021YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4517"
+},
+{
+"year": "2020YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4519"
+},
+{
+"year": "2019YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4516"
+},
+{
+"year": "2018YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4513"
+},
+{
+"year": "2017YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4511"
+},
+{
+"year": "2016YY",
+"region_code": "360000000000",
+"region": "江西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4496"
+},
+{
+"year": "2025YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "10043"
+},
+{
+"year": "2024YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "10080"
+},
+{
+"year": "2023YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "10123"
+},
+{
+"year": "2022YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "10163"
+},
+{
+"year": "2021YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "10170"
+},
+{
+"year": "2020YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "10165"
+},
+{
+"year": "2019YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "10106"
+},
+{
+"year": "2018YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "10077"
+},
+{
+"year": "2017YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "10033"
+},
+{
+"year": "2016YY",
+"region_code": "370000000000",
+"region": "山东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9973"
+},
+{
+"year": "2025YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9744"
+},
+{
+"year": "2024YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9785"
+},
+{
+"year": "2023YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9815"
+},
+{
+"year": "2022YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9872"
+},
+{
+"year": "2021YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9883"
+},
+{
+"year": "2020YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9941"
+},
+{
+"year": "2019YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9901"
+},
+{
+"year": "2018YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9864"
+},
+{
+"year": "2017YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9829"
+},
+{
+"year": "2016YY",
+"region_code": "410000000000",
+"region": "河南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "9778"
+},
+{
+"year": "2025YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5811"
+},
+{
+"year": "2024YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5834"
+},
+{
+"year": "2023YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5838"
+},
+{
+"year": "2022YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5844"
+},
+{
+"year": "2021YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5830"
+},
+{
+"year": "2020YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5745"
+},
+{
+"year": "2019YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5927"
+},
+{
+"year": "2018YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5917"
+},
+{
+"year": "2017YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5904"
+},
+{
+"year": "2016YY",
+"region_code": "420000000000",
+"region": "湖北省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5885"
+},
+{
+"year": "2025YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6492"
+},
+{
+"year": "2024YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6539"
+},
+{
+"year": "2023YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6568"
+},
+{
+"year": "2022YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6604"
+},
+{
+"year": "2021YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6622"
+},
+{
+"year": "2020YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6645"
+},
+{
+"year": "2019YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6640"
+},
+{
+"year": "2018YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6635"
+},
+{
+"year": "2017YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6633"
+},
+{
+"year": "2016YY",
+"region_code": "430000000000",
+"region": "湖南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "6625"
+},
+{
+"year": "2025YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "12859"
+},
+{
+"year": "2024YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "12780"
+},
+{
+"year": "2023YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "12706"
+},
+{
+"year": "2022YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "12657"
+},
+{
+"year": "2021YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "12684"
+},
+{
+"year": "2020YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "12624"
+},
+{
+"year": "2019YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "12489"
+},
+{
+"year": "2018YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "12348"
+},
+{
+"year": "2017YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "12141"
+},
+{
+"year": "2016YY",
+"region_code": "440000000000",
+"region": "广东省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "11908"
+},
+{
+"year": "2025YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4989"
+},
+{
+"year": "2024YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5013"
+},
+{
+"year": "2023YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5027"
+},
+{
+"year": "2022YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5047"
+},
+{
+"year": "2021YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5037"
+},
+{
+"year": "2020YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "5019"
+},
+{
+"year": "2019YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4982"
+},
+{
+"year": "2018YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4947"
+},
+{
+"year": "2017YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4907"
+},
+{
+"year": "2016YY",
+"region_code": "450000000000",
+"region": "广西壮族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4857"
+},
+{
+"year": "2025YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1055"
+},
+{
+"year": "2024YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1048"
+},
+{
+"year": "2023YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1043"
+},
+{
+"year": "2022YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1027"
+},
+{
+"year": "2021YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1020"
+},
+{
+"year": "2020YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "1012"
+},
+{
+"year": "2019YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "995"
+},
+{
+"year": "2018YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "982"
+},
+{
+"year": "2017YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "972"
+},
+{
+"year": "2016YY",
+"region_code": "460000000000",
+"region": "海南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "957"
+},
+{
+"year": "2025YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3187"
+},
+{
+"year": "2024YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3190"
+},
+{
+"year": "2023YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3191"
+},
+{
+"year": "2022YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3213"
+},
+{
+"year": "2021YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3212"
+},
+{
+"year": "2020YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3209"
+},
+{
+"year": "2019YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3188"
+},
+{
+"year": "2018YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3163"
+},
+{
+"year": "2017YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3144"
+},
+{
+"year": "2016YY",
+"region_code": "500000000000",
+"region": "重庆市",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3110"
+},
+{
+"year": "2025YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8318"
+},
+{
+"year": "2024YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8364"
+},
+{
+"year": "2023YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8368"
+},
+{
+"year": "2022YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8374"
+},
+{
+"year": "2021YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8372"
+},
+{
+"year": "2020YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8371"
+},
+{
+"year": "2019YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8351"
+},
+{
+"year": "2018YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8321"
+},
+{
+"year": "2017YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8289"
+},
+{
+"year": "2016YY",
+"region_code": "510000000000",
+"region": "四川省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "8251"
+},
+{
+"year": "2025YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3857"
+},
+{
+"year": "2024YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3860"
+},
+{
+"year": "2023YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3865"
+},
+{
+"year": "2022YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3856"
+},
+{
+"year": "2021YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3852"
+},
+{
+"year": "2020YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3858"
+},
+{
+"year": "2019YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3848"
+},
+{
+"year": "2018YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3822"
+},
+{
+"year": "2017YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3803"
+},
+{
+"year": "2016YY",
+"region_code": "520000000000",
+"region": "贵州省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3758"
+},
+{
+"year": "2025YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4644"
+},
+{
+"year": "2024YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4655"
+},
+{
+"year": "2023YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4673"
+},
+{
+"year": "2022YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4693"
+},
+{
+"year": "2021YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4690"
+},
+{
+"year": "2020YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4722"
+},
+{
+"year": "2019YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4714"
+},
+{
+"year": "2018YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4703"
+},
+{
+"year": "2017YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4693"
+},
+{
+"year": "2016YY",
+"region_code": "530000000000",
+"region": "云南省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "4677"
+},
+{
+"year": "2025YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "374"
+},
+{
+"year": "2024YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "370"
+},
+{
+"year": "2023YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "365"
+},
+{
+"year": "2022YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "364"
+},
+{
+"year": "2021YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "366"
+},
+{
+"year": "2020YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "366"
+},
+{
+"year": "2019YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "361"
+},
+{
+"year": "2018YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "354"
+},
+{
+"year": "2017YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "349"
+},
+{
+"year": "2016YY",
+"region_code": "540000000000",
+"region": "西藏自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "340"
+},
+{
+"year": "2025YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3936"
+},
+{
+"year": "2024YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3953"
+},
+{
+"year": "2023YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3952"
+},
+{
+"year": "2022YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3956"
+},
+{
+"year": "2021YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3954"
+},
+{
+"year": "2020YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3955"
+},
+{
+"year": "2019YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3944"
+},
+{
+"year": "2018YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3931"
+},
+{
+"year": "2017YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3904"
+},
+{
+"year": "2016YY",
+"region_code": "610000000000",
+"region": "陕西省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "3874"
+},
+{
+"year": "2025YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2443"
+},
+{
+"year": "2024YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2458"
+},
+{
+"year": "2023YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2465"
+},
+{
+"year": "2022YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2492"
+},
+{
+"year": "2021YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2490"
+},
+{
+"year": "2020YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2501"
+},
+{
+"year": "2019YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2509"
+},
+{
+"year": "2018YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2515"
+},
+{
+"year": "2017YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2522"
+},
+{
+"year": "2016YY",
+"region_code": "620000000000",
+"region": "甘肃省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2520"
+},
+{
+"year": "2025YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "592"
+},
+{
+"year": "2024YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "593"
+},
+{
+"year": "2023YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "594"
+},
+{
+"year": "2022YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "595"
+},
+{
+"year": "2021YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "594"
+},
+{
+"year": "2020YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "593"
+},
+{
+"year": "2019YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "590"
+},
+{
+"year": "2018YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "587"
+},
+{
+"year": "2017YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "586"
+},
+{
+"year": "2016YY",
+"region_code": "630000000000",
+"region": "青海省",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "582"
+},
+{
+"year": "2025YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "732"
+},
+{
+"year": "2024YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "729"
+},
+{
+"year": "2023YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "729"
+},
+{
+"year": "2022YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "728"
+},
+{
+"year": "2021YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "725"
+},
+{
+"year": "2020YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "721"
+},
+{
+"year": "2019YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "717"
+},
+{
+"year": "2018YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "710"
+},
+{
+"year": "2017YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "705"
+},
+{
+"year": "2016YY",
+"region_code": "640000000000",
+"region": "宁夏回族自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "695"
+},
+{
+"year": "2025YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2639"
+},
+{
+"year": "2024YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2623"
+},
+{
+"year": "2023YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2598"
+},
+{
+"year": "2022YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2587"
+},
+{
+"year": "2021YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2589"
+},
+{
+"year": "2020YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2590"
+},
+{
+"year": "2019YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2559"
+},
+{
+"year": "2018YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2520"
+},
+{
+"year": "2017YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2480"
+},
+{
+"year": "2016YY",
+"region_code": "650000000000",
+"region": "新疆维吾尔自治区",
+"indicator": "年末常住人口 (万人)",
+"indicator_id": "4810ad6e9ddc41fc804a66134afe587f",
+"unit": "万人",
+"value": "2428"
+}
+],
+"note": "接口逐省返回的 data[].values[] 摊平成行，只保留 year/region_code/region/indicator/indicator_id/unit/value，去掉了 value 为空的年份；region 去掉了接口返回里多余的制表符"
+}

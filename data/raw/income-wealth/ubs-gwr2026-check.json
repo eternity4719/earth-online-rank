@@ -1,0 +1,39 @@
+{
+ "_说明": {
+  "来源": "UBS Global Wealth Report 2026（gwr-2026-digital.pdf），入口页 https://www.ubs.com/global/en/wealthmanagement/insights/global-wealth-report.html ，取得日期 2026-12-02，PDF SHA-256 ec21285f339ce509a896bf97aad7f62b7aa5e952bb9b9b911903439e21bd2b9b",
+  "用途": "只作对照核验。UBS 报告是版权材料，PDF 本身没有放进本仓库",
+  "口径": "数据截至 2025 年底，按当年名义美元（市场汇率）。分母是报告样本里的成年人（报告写「our sample of 56 markets」），不是全世界全部成年人。报告没有给出「进入前 10%/前 1% 需要多少美元」这种分位门槛，只给了财富区间的人数",
+  "位置": "PDF 第 23 页「The global wealth pyramid 2025」图"
+ },
+ "wealth_pyramid_2025_usd": [
+  {
+   "band": "> 1m",
+   "adults": "58m",
+   "share_of_adults_pct": 1.5,
+   "total_wealth": "250.59tn",
+   "share_of_wealth_pct": 48.4
+  },
+  {
+   "band": "100k to 1m",
+   "adults": "588m",
+   "share_of_adults_pct": 15.3,
+   "total_wealth": "200.72tn",
+   "share_of_wealth_pct": 38.8
+  },
+  {
+   "band": "10k to 100k",
+   "adults": "1.58bn",
+   "share_of_adults_pct": 41.1,
+   "total_wealth": "63.16tn",
+   "share_of_wealth_pct": 12.2
+  },
+  {
+   "band": "< 10k",
+   "adults": "1.62bn",
+   "share_of_adults_pct": 42.1,
+   "total_wealth": "3.22tn",
+   "share_of_wealth_pct": 0.6
+  }
+ ],
+ "derived_for_check": "按金字塔累计：财富 ≥ 10 万美元约占样本成年人的 16.8%（1.5% + 15.3%），≥ 1 万美元约 57.9%。对照 WID WO-MER 2024：p90 门槛 142465 美元（2025 年价），p50 门槛 9990 美元"
+}
