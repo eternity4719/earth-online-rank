@@ -509,8 +509,10 @@ function renderCard(r) {
     <div class="pc-title">${titleText(r.titleKey)}</div>
     <div class="pc-meta">${meta}<span>${fmtLatLon(r.lock.lat, r.lock.lon)}</span></div>
     <div class="pc-stats">${stats}</div>
+    <div class="pc-ledger" id="pc-ledger" hidden></div>
     ${chase ? `<div class="pc-foot">${esc(chase.text)} <b>${chase.hl}</b></div>` : ''}
     <div class="pc-brand"><span>${t('card.brand')}</span><span>DATA: WID · UN · WB · HURUN</span></div>`;
+  updateCardLedger();
 }
 function countUp() {
   if (REDUCED) return;
@@ -588,20 +590,13 @@ function restoreLedger() {
     if (v) for (const id of ['mi', 'me', 'retire', 'pension']) $(`#${id}`).value = v[id] ?? '';
   } catch (e) { /* 隐私模式 */ }
 }
-function renderLedger() {
-  const out = $('#ledger-out');
-  const r = state.result;
-  for (const [id, pid] of [['mi', 'mi-parsed'], ['me', 'me-parsed'], ['pension', 'pen-parsed']]) {
-    const v = parseMoney($(`#${id}`).value);
-    $(`#${pid}`).textContent = v == null || Number.isNaN(v) ? '' : `= ${fmtMoney(v)}`;
-  }
-  $('#retire').placeholder = String(defaultRetire(r?.f.sex ?? $('#sex').value));
-  if (!r?.life) { out.innerHTML = `<p class="tip">${t('led.needBirth')}</p>`; return; }
+// 算账本；缺出生年份或收支没填好时返回 { missing: 提示的 key }
+function ledgerCalc(r) {
+  if (!r?.life) return { missing: 'led.needBirth' };
   const mi = parseMoney($('#mi').value);
   const me = parseMoney($('#me').value);
   const pen = parseMoney($('#pension').value) ?? 0;
-  if (!(mi >= 0) || !(me >= 0) || Number.isNaN(pen)) { out.innerHTML = `<p class="tip">${t('led.needMi')}</p>`; return; }
-
+  if (!(mi >= 0) || !(me >= 0) || Number.isNaN(pen)) return { missing: 'led.needMi' };
   const age = r.age;
   const die = age + r.life.exNat;
   const R = Number($('#retire').value) || defaultRetire(r.f.sex);
@@ -620,6 +615,29 @@ function renderLedger() {
     w += ((y < R ? mi : pen) - me) * 12 * frac;
     if (w < 0 && runsOut == null) runsOut = y + 1;
   }
+  return { mi, me, pen, age, die, R, lifetime, earnLeft, spendLeft, net, w0, w, runsOut };
+}
+// 档案卡上的「这辈子总共赚」，账本改了要跟着变
+function updateCardLedger() {
+  const el = $('#pc-ledger');
+  if (!el) return;
+  const L = ledgerCalc(state.result);
+  el.hidden = Boolean(L.missing);
+  if (L.missing) return;
+  el.innerHTML = `<span>${t('led.lifetime')}</span><b>${fmtMoney(L.lifetime)}</b><small>${t('led.lifetimeSub', { s: WORK_START, r: L.R })}</small>`;
+}
+function renderLedger() {
+  const out = $('#ledger-out');
+  const r = state.result;
+  for (const [id, pid] of [['mi', 'mi-parsed'], ['me', 'me-parsed'], ['pension', 'pen-parsed']]) {
+    const v = parseMoney($(`#${id}`).value);
+    $(`#${pid}`).textContent = v == null || Number.isNaN(v) ? '' : `= ${fmtMoney(v)}`;
+  }
+  $('#retire').placeholder = String(defaultRetire(r?.f.sex ?? $('#sex').value));
+  updateCardLedger();
+  const L = ledgerCalc(r);
+  if (L.missing) { out.innerHTML = `<p class="tip">${t(L.missing)}</p>`; return; }
+  const { mi, age, die, R, lifetime, earnLeft, spendLeft, net, w0, w, runsOut } = L;
   const dieR = Math.round(die);
   const top = C.rich[0] ?? D.rich.world[0];
   const where = C.rich[0] ? nameOf(countryByIso(C.iso3)) : (en() ? 'the world' : '全服');
@@ -708,31 +726,52 @@ async function drawCard(r) {
 
   let y = 370;
   const boxW = 790;
-  const boxH = 210;
-  for (const s of statLines(r)) {
+  const stats = statLines(r);
+  const L = ledgerCalc(r);
+  // 有人生账本时多一块，三栏排名各压矮一点给它腾地方
+  const boxH = !L.missing && stats.length === 3 ? 186 : 210;
+  const k = boxH / 210;
+  for (const s of stats) {
     const col = RC_HEX[s.r];
     ctx.fillStyle = 'rgba(2,10,16,.78)'; ctx.fillRect(X, y, boxW, boxH);
     ctx.strokeStyle = 'rgba(79,227,255,.18)'; ctx.lineWidth = 2; ctx.strokeRect(X, y, boxW, boxH);
     ctx.fillStyle = col; ctx.fillRect(X, y, 5, boxH);
     ctx.fillStyle = '#7fa3b0'; ctx.font = `500 28px ${CN}`;
-    ctx.fillText(s.label, X + 34, y + 52);
+    ctx.fillText(s.label, X + 34, y + 52 * k);
     ctx.font = `700 24px ${CN}`;
     const tw = ctx.measureText(s.tag).width + 26;
-    ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.strokeRect(X + boxW - 30 - tw, y + 24, tw, 40);
-    ctx.fillStyle = col; ctx.fillText(s.tag, X + boxW - 30 - tw + 13, y + 53);
+    ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.strokeRect(X + boxW - 30 - tw, y + 24 * k, tw, 40);
+    ctx.fillStyle = col; ctx.fillText(s.tag, X + boxW - 30 - tw + 13, y + 24 * k + 29);
     ctx.shadowColor = col; ctx.shadowBlur = 24;
-    ctx.font = '800 88px Oxanium, sans-serif';
+    ctx.font = `800 ${Math.round(88 * k)}px Oxanium, sans-serif`;
     const bt = bigText(s.fmt, s.big);
-    ctx.fillText(bt, X + 34, y + 146);
+    ctx.fillText(bt, X + 34, y + 146 * k);
     ctx.shadowBlur = 0;
     if (s.unit) {
       const bw = ctx.measureText(bt).width;
       ctx.fillStyle = '#dcf7ff'; ctx.font = `500 30px ${CN}`;
-      ctx.fillText(s.unit, X + 34 + bw + 16, y + 144);
+      ctx.fillText(s.unit, X + 34 + bw + 16, y + 144 * k);
     }
     ctx.fillStyle = '#7fa3b0'; ctx.font = `500 24px ${CN}`;
-    ctx.fillText(s.sub.join('  ｜  '), X + 34, y + boxH - 24);
+    ctx.fillText(s.sub.join('  ｜  '), X + 34, y + boxH - 22);
     y += boxH + 22;
+  }
+  if (!L.missing) {
+    const lh = 136;
+    ctx.fillStyle = 'rgba(240,166,60,.08)'; ctx.fillRect(X, y, boxW, lh);
+    ctx.strokeStyle = 'rgba(240,166,60,.35)'; ctx.lineWidth = 2; ctx.strokeRect(X, y, boxW, lh);
+    ctx.fillStyle = AMBER; ctx.fillRect(X, y, 5, lh);
+    ctx.fillStyle = '#7fa3b0'; ctx.font = `500 28px ${CN}`;
+    ctx.fillText(t('led.lifetime'), X + 34, y + 44);
+    ctx.shadowColor = AMBER; ctx.shadowBlur = 24; ctx.fillStyle = AMBER;
+    ctx.font = `800 64px Oxanium, ${CN}`;
+    ctx.fillText(fmtMoney(L.lifetime), X + 34, y + 110);
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = '#7fa3b0'; ctx.font = `500 20px ${CN}`;
+    ctx.textAlign = 'right';
+    ctx.fillText(t('led.lifetimeSub', { s: WORK_START, r: L.R }), X + boxW - 24, y + 44);
+    ctx.textAlign = 'left';
+    y += lh + 22;
   }
   const chase = chaseLine(r);
   if (chase) {
