@@ -10,11 +10,11 @@
   --amber: #f0a63c;
   --ink: #dcf7ff;
   --mute: #7fa3b0;
-  --dim: #4d6b76;
+  --dim: #5f7f8a; /* 在底色上 4.7:1，过 WCAG AA */
   /* 稀有度 */
   --r0: #8ea3ad; --r1: #5ef0a0; --r2: #4fe3ff; --r3: #c58bff; --r4: #f0a63c;
   /* 方块色阶，暗到亮，最高一档琥珀 */
-  --s0: #0a2129; --s1: #0d3440; --s2: #12505f; --s3: #1a7a8f; --s4: #3cbcd6; --s5: #f0a63c;
+  --s0: #0a2129; --s1: #0d3440; --s2: #12505f; --s3: #166e82; --s4: #3cbcd6; --s5: #f0a63c;
   --nodata: #0a1217;
   --mono: "JetBrains Mono", ui-monospace, Consolas, "Microsoft YaHei", monospace;
   --disp: "Oxanium", "JetBrains Mono", sans-serif;
@@ -78,9 +78,11 @@ html[lang="en"] .zh-only { display: none; }
 .bar nav a { color: var(--mute); text-decoration: none; }
 .bar nav a:hover { color: var(--cyan); }
 .clock { margin-left: auto; color: var(--mute); font-size: 12px; white-space: nowrap; }
-@media (max-width: 420px) { .lang { margin-left: auto; } }
+/* 窄屏逐级让位：先藏导航，再藏时钟，最后藏 logo 后面的副标题，语言按钮始终留在右边 */
 @media (max-width: 760px) { .bar nav { display: none; } }
-@media (max-width: 420px) { .clock { display: none; } }
+@media (max-width: 600px) { .clock { display: none; } .lang { margin-left: auto; } }
+@media (max-width: 440px) { .logo .sub { display: none; } .bar { padding: 0 14px; gap: 12px; } }
+.lang { flex-shrink: 0; white-space: nowrap; }
 
 /* 首屏 */
 .hero { padding: 28px 20px 24px; border-bottom: 1px solid var(--line); background: radial-gradient(ellipse 60% 70% at 50% 45%, rgba(79, 227, 255, .07), transparent 70%); }
@@ -93,6 +95,8 @@ html[lang="en"] .zh-only { display: none; }
 h1 { font-size: 44px; line-height: 1.18; margin: 0 0 14px; font-weight: 800; letter-spacing: -.5px; white-space: nowrap; }
 .lead { color: var(--mute); margin: 0 0 22px; }
 @media (max-width: 700px) { h1 { font-size: 36px; } }
+/* 英文标题在窄屏一行放不下，允许折行 */
+@media (max-width: 480px) { h1 { white-space: normal; font-size: 32px; } }
 .telemetry { margin: 0; padding: 14px 16px; display: grid; gap: 10px; }
 .telemetry div { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; border-bottom: 1px dashed rgba(79, 227, 255, .12); padding-bottom: 6px; }
 .telemetry div:last-child { border-bottom: 0; padding-bottom: 0; }
@@ -260,7 +264,10 @@ input:focus, select:focus { outline: none; border-color: var(--cyan); box-shadow
 .foot { margin-top: 80px; border-top: 1px solid var(--line); color: var(--dim); font-size: 11px; text-align: center; padding: 22px 20px 36px; letter-spacing: .5px; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
-.tiles.en .tile { font-size: 10px; font-weight: 600; line-height: 1.15; word-break: break-word; }
+.tiles.en .tile { font-size: 10px; font-weight: 600; line-height: 1.15; }
+.tile .abbr { display: none; }
+/* 窄屏英文省名放不下，改显示两字母缩写 */
+@media (max-width: 560px) { .tile .full { display: none; } .tile .abbr { display: inline; font-size: 12px; } }
 
 [hidden] { display: none !important; }
 

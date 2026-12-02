@@ -44,7 +44,9 @@ function fmtCount(n) {
   if (n >= 1e4) return `${trim0((n / 1e4).toFixed(1))} 万`;
   return `${Math.round(n)}`;
 }
-const fmtPct = (p) => (p < 0.1 ? p.toFixed(3) : p < 1 ? p.toFixed(2) : p.toFixed(1));
+const fmtPct = (p) => (p < 0.001 ? '<0.001' : p < 0.1 ? p.toFixed(3) : p < 1 ? p.toFixed(2) : p.toFixed(1));
+// 整数：英文带千分位，中文不带
+const fmtInt = (x) => (en() ? Math.round(x).toLocaleString('en-US') : String(Math.round(x)));
 // 年数、倍数：「341.7 万年」「3.4M years」「12 倍」「12×」
 function fmtTimes(x, kind) {
   if (en()) return kind === 'year' ? `${enNum(x)} years` : `${enNum(x)}×`;
@@ -64,14 +66,19 @@ const richMoney = (r) => (en() ? `$${trim0((r.usd / 1e9).toFixed(1))}B` : fmtMon
 const nameOf = (x) => (en() ? x.en : x.zh);
 const coOf = (r) => (en() ? r.coEn : r.coZh);
 
-// 「12万」「1.5亿」「60k」「1.2m」「30000」都认
+// 「12万」「1.5亿」「60k」「1.2m」「30,000」「１２万」「€1,5k」都认；超过一千万亿的当输错
+const MONEY_MAX = 1e15;
 function parseMoney(s) {
-  const v = String(s ?? '').trim().replace(/[,，\s元$]/g, '');
+  // NFKC 把全角数字和全角逗号、负号变成半角
+  let v = String(s ?? '').normalize('NFKC').trim().replace(/[\s元$¥€£₹₩]/g, '').replace(/[−–—]/g, '-');
   if (!v) return null;
+  // 逗号：符合千分位格式的当千分位，否则当小数点（德语、法语键盘的小数点是逗号）
+  v = /^-?\d{1,3}(,\d{3})+(\.\d+)?\D*$/.test(v) ? v.replace(/,/g, '') : v.replace(',', '.');
   const m = /^(-?\d+(?:\.\d+)?)(万|w|亿|千|k|m|b)?$/i.exec(v);
   if (!m) return NaN;
   const mult = { '万': 1e4, w: 1e4, '亿': 1e8, '千': 1e3, k: 1e3, m: 1e6, b: 1e9 }[(m[2] ?? '').toLowerCase()] ?? 1;
-  return Number(m[1]) * mult;
+  const x = Number(m[1]) * mult;
+  return Math.abs(x) > MONEY_MAX ? NaN : x;
 }
 
 // ---------- 分位 ----------
@@ -203,8 +210,8 @@ function drawSphere(ctx, cx, cy, R, lat0, lon0, dot) {
   ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
 }
 // 锁定标记：十字准星 + 引线 + 两行字
-function drawLock(ctx, cx, cy, R, lat0, lon0, t, now, scale) {
-  const p = project(lat0, lon0, t.lat, t.lon);
+function drawLock(ctx, cx, cy, R, lat0, lon0, tg, now, scale) {
+  const p = project(lat0, lon0, tg.lat, tg.lon);
   if (p.z <= 0) return;
   const x = cx + p.x * R;
   const y = cy - p.y * R;
@@ -221,11 +228,11 @@ function drawLock(ctx, cx, cy, R, lat0, lon0, t, now, scale) {
     ctx.moveTo(x + dx * g, y + dy * (g - 6 * k)); ctx.lineTo(x + dx * g, y + dy * g); ctx.lineTo(x + dx * (g - 6 * k), y + dy * g);
     ctx.stroke();
   }
-  if (!t.label1) return;
+  if (!tg.label1) return;
   ctx.font = `700 ${11 * k}px ${MONO}`;
-  const w1 = ctx.measureText(t.label1).width;
+  const w1 = ctx.measureText(tg.label1).width;
   ctx.font = `600 ${14 * k}px ${CN}`;
-  const w2 = ctx.measureText(t.label2).width;
+  const w2 = ctx.measureText(tg.label2).width;
   const room = (d) => (d > 0 ? ctx.canvas.width - x : x) - 48 * k;
   // 优先朝球外侧拉；那一侧放不下才换到空间大的一侧，还放不下就按比例缩小字号
   const out = x > cx ? 1 : -1;
@@ -236,9 +243,9 @@ function drawLock(ctx, cx, cy, R, lat0, lon0, t, now, scale) {
   ctx.beginPath(); ctx.moveTo(x + dir * g, y - g); ctx.lineTo(ex, ey); ctx.lineTo(ex + dir * Math.max(w1, w2) * fit, ey); ctx.stroke();
   ctx.textAlign = dir > 0 ? 'left' : 'right';
   ctx.font = `700 ${11 * k * fit}px ${MONO}`; ctx.fillStyle = AMBER;
-  ctx.fillText(t.label1, ex, ey - 7 * k);
+  ctx.fillText(tg.label1, ex, ey - 7 * k);
   ctx.font = `600 ${14 * k * fit}px ${CN}`; ctx.fillStyle = '#dcf7ff';
-  ctx.fillText(t.label2, ex, ey + 18 * k);
+  ctx.fillText(tg.label2, ex, ey + 18 * k);
   ctx.textAlign = 'left';
 }
 function drawRing(ctx, cx, cy, R, dpr, rot) {
@@ -273,15 +280,18 @@ function randomCapital() {
   const hit = popCum.find((e) => e.s >= r).c;
   return { lat: hit.lat + (Math.random() - 0.5) * 6, lon: hit.lon + (Math.random() - 0.5) * 6 };
 }
+// 动画循环只在地球看得见时跑；系统要求减少动态效果时，只在拖动、锁定、尺寸变化后重画
+function requestDraw() {
+  G.dirty = true;
+  if (!G.running && G.visible && GP) { G.running = true; G.last = 0; requestAnimationFrame(frame); }
+}
 function frame() {
-  requestAnimationFrame(frame);
-  if (!G.visible || !GP) return;
   // 用 performance.now() 而不是回调参数：动画起点也是它记的，两者在部分环境下不同步
   const now = performance.now();
-  const cv = $('#globe');
+  const { cv, ctx } = G;
   const dpr = Math.min(2, window.devicePixelRatio || 1);
-  const size = cv.clientWidth;
-  if (cv.width !== Math.round(size * dpr)) { cv.width = Math.round(size * dpr); cv.height = Math.round(size * dpr); }
+  const size = Math.round(cv.clientWidth * dpr);
+  if (cv.width !== size) { cv.width = size; cv.height = size; }
   const dt = G.last ? Math.min(64, now - G.last) : 16;
   G.last = now;
   if (G.anim) {
@@ -293,8 +303,12 @@ function frame() {
   } else if (!G.drag && !G.target && !REDUCED) {
     G.lon0 += dt * 0.006;
   }
+  // 经度一直累加会越来越大，收回 -180..180
+  if (!G.anim) G.lon0 = ((((G.lon0 + 180) % 360) + 360) % 360) - 180;
   if (!REDUCED) G.ring += dt * 0.004;
-  const ctx = cv.getContext('2d');
+  G.dirty = false;
+  G.running = G.visible && (!REDUCED || Boolean(G.anim || G.drag) || G.dirty);
+  if (G.running) requestAnimationFrame(frame);
   const W = cv.width;
   const cx = W / 2;
   const cy = W / 2;
@@ -318,22 +332,27 @@ function frame() {
 }
 function setupGlobe() {
   const cv = $('#globe');
-  new IntersectionObserver(([e]) => { G.visible = e.isIntersecting; }).observe(cv);
-  cv.addEventListener('pointerdown', (e) => { G.drag = { x: e.clientX, y: e.clientY }; G.anim = null; cv.setPointerCapture(e.pointerId); });
+  G.cv = cv;
+  G.ctx = cv.getContext('2d');
+  new IntersectionObserver(([e]) => { G.visible = e.isIntersecting; if (G.visible) requestDraw(); }).observe(cv);
+  window.addEventListener('resize', requestDraw);
+  cv.addEventListener('pointerdown', (e) => { G.drag = { x: e.clientX, y: e.clientY }; G.anim = null; cv.setPointerCapture(e.pointerId); requestDraw(); });
   cv.addEventListener('pointermove', (e) => {
     if (!G.drag) return;
     const k = 180 / cv.clientWidth;
     G.lon0 -= (e.clientX - G.drag.x) * k;
     G.lat0 = Math.max(-70, Math.min(70, G.lat0 + (e.clientY - G.drag.y) * k));
     G.drag = { x: e.clientX, y: e.clientY };
+    requestDraw();
   });
-  const end = () => { G.drag = null; };
+  const end = () => { G.drag = null; requestDraw(); };
   cv.addEventListener('pointerup', end);
   cv.addEventListener('pointercancel', end);
-  requestAnimationFrame(frame);
+  requestDraw();
 }
 function lockOn(tg, animate) {
-  const dLon = ((tg.lon - G.lon0 + 540) % 360) - 180;
+  // 取最短的转法：差值收进 -180..180
+  const dLon = ((((tg.lon - G.lon0) % 360) + 540) % 360) - 180;
   const same = G.target && G.target.lat === tg.lat && G.target.lon === tg.lon;
   G.target = tg;
   const toLat = Math.max(-50, Math.min(50, tg.lat - 8));
@@ -343,20 +362,44 @@ function lockOn(tg, animate) {
   const st = $('#globe-status');
   st.textContent = t('lock.status', { ll: fmtLatLon(tg.lat, tg.lon) });
   st.classList.add('locked');
+  requestDraw();
 }
 
 // ---------- 国家 ----------
 const countryByIso = (iso) => D.countries.find((c) => c.iso3 === iso);
 const provByCode = (c) => D.provinces.find((p) => p.code === c);
+async function fetchJson(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${url} ${r.status}`);
+  return r.json();
+}
+// 缓存里存 Promise：同一个国家只请求一次；连着换国家时以最后选的为准，先发出、后回来的旧请求不会把它盖掉
+let wantIso = null;
 async function loadCountry(iso) {
-  if (!cache.has(iso)) cache.set(iso, await (await fetch(`c/${iso}.json`)).json());
-  C = cache.get(iso);
+  wantIso = iso;
+  if (!cache.has(iso)) cache.set(iso, fetchJson(`c/${iso}.json`).catch((e) => { cache.delete(iso); throw e; }));
+  const data = await cache.get(iso);
+  if (wantIso !== iso) return false;
+  C = data;
   document.querySelectorAll('[data-cur]').forEach((el) => { el.textContent = C.cur; });
   $('#prov-field').hidden = iso !== 'CHN';
-  const c = countryByIso(iso);
-  $('#adults-c-label').textContent = t('tel.adultsCn', { c: nameOf(c) });
-  $('#adults-c').textContent = fmtCount(C.adults);
+  renderTelemetry();
   renderCountryRich();
+  return true;
+}
+// 换国家：加载数据、刷新跟国家有关的显示；已经查过排名的，按新国家重算
+async function switchCountry(iso) {
+  $('#country').value = iso;
+  try {
+    if (!(await loadCountry(iso))) return;
+  } catch (e) {
+    $('#form-msg').textContent = t('err.load');
+    return;
+  }
+  $('#form-msg').textContent = '';
+  showParsed('income'); showParsed('wealth');
+  renderWorld();
+  if (state.result) await compute(); else markMine();
 }
 function guessCountry() {
   if (!en()) return 'CHN';
@@ -385,42 +428,53 @@ function restore() {
   let f = null;
   try { f = JSON.parse(localStorage.getItem('eo-form') || 'null'); } catch (e) { return null; }
   if (!f) return null;
+  // 存档是从本地读回来的，值不合法的（比如手改过）退回默认值，免得后面拿它当下标
   if (f.country && countryByIso(f.country)?.sel) $('#country').value = f.country;
   $('#birth').value = f.birth ?? '';
-  $('#sex').value = f.sex ?? 'male';
-  $('#prov').value = f.prov ?? '';
+  $('#sex').value = ['male', 'female', 'both'].includes(f.sex) ? f.sex : 'male';
+  $('#prov').value = provByCode(f.prov)?.incomeMean ? f.prov : '';
   $('#income').value = f.income ?? '';
   $('#wealth').value = f.wealth ?? '';
-  state.basis = f.basis;
+  state.basis = f.basis === 'MER' ? 'MER' : 'PPP';
   return f;
 }
 function renderBasis() {
   const b = state.basis ?? 'PPP';
   const radio = (v, key) => `<label><input type="radio" name="basis" value="${v}" ${b === v ? 'checked' : ''}>${t(key)}</label>`;
   $('#basis').innerHTML = t('form.basis', { a: radio('PPP', 'form.ppp'), b: radio('MER', 'form.mer') });
-  $('#basis').querySelectorAll('input').forEach((i) => i.addEventListener('change', () => { state.basis = i.value; }));
+  $('#basis').querySelectorAll('input').forEach((i) => i.addEventListener('change', () => { state.basis = i.value; recompute(); }));
 }
 function showParsed(id) {
   const v = parseMoney($(`#${id}`).value);
   $(`#${id}-parsed`).textContent = v == null ? '' : Number.isNaN(v) ? t('parse.bad', { ex: t('form.incomePh').replace(/^\D+/, '') }) : `= ${fmtMoney(v)}`;
 }
+// 已经查过排名的，改了表单就跟着重算（不放动画、不滚动）
+function recompute() {
+  if (state.result) compute();
+}
 
+// 返回 true 表示算出了结果
 async function compute(e) {
   e?.preventDefault();
   const f = readForm();
   save(f);
-  if (!C || C.iso3 !== f.country) await loadCountry(f.country);
+  const msg = $('#form-msg');
+  try {
+    if ((!C || C.iso3 !== f.country) && !(await loadCountry(f.country))) return false;
+  } catch (err) {
+    msg.textContent = t('err.load');
+    return false;
+  }
   const year = D.lifeYear;
   const birth = Number(f.birth);
   const income = parseMoney(f.income);
   const wealth = parseMoney(f.wealth);
   const prov = C.iso3 === 'CHN' ? provByCode(f.prov) : null;
-  const msg = $('#form-msg');
   const birthOk = f.birth !== '' && Number.isInteger(birth) && birth >= D.birth0 && birth <= year - 18;
   const ex = t('form.incomePh').replace(/^\D+/, '');
-  if (f.birth !== '' && !birthOk) { msg.textContent = t('err.birth', { max: year - 18 }); return; }
-  if (Number.isNaN(income) || Number.isNaN(wealth)) { msg.textContent = t('err.parse', { ex }); return; }
-  if (!birthOk && income == null && wealth == null) { msg.textContent = t('err.empty'); return; }
+  if (f.birth !== '' && !birthOk) { msg.textContent = t('err.birth', { min: D.birth0, max: year - 18 }); return false; }
+  if (Number.isNaN(income) || Number.isNaN(wealth)) { msg.textContent = t('err.parse', { ex }); return false; }
+  if (!birthOk && income == null && wealth == null) { msg.textContent = t('err.empty'); return false; }
   msg.textContent = '';
 
   const country = countryByIso(C.iso3);
@@ -429,12 +483,16 @@ async function compute(e) {
   if (wealth != null) r.wea = rank('wealth', wealth, f.basis, prov);
   if (birthOk) {
     const i = birth - D.birth0;
-    const a = Math.min(r.age, 100) - D.age0;
+    const a = r.age - D.age0;
     r.life = { nat: C.surv[f.sex][i], wo: D.world.surv[f.sex][i], exNat: C.ex[f.sex][a], exWo: D.world.ex[f.sex][a] };
   }
   r.titleKey = titleKey(r.inc, r.wea, r.age);
+  // 只有新查询、或者换了省份时，才把区服地图切到用户的省；切语言、改别的不动他自己点开的省
+  const provChanged = state.result?.prov?.code !== prov?.code;
   state.result = r;
   renderResult(Boolean(e));
+  if (prov && (e || provChanged)) selectProv(prov.code);
+  return true;
 }
 function renderResult(animate) {
   const r = state.result;
@@ -444,7 +502,6 @@ function renderResult(animate) {
   renderBreakdown(r);
   $('#results').hidden = false;
   lockOn(r.lock, animate);
-  if (r.prov) selectProv(r.prov.code);
   markMine();
   updateWorldYou();
   renderLedger();
@@ -480,21 +537,25 @@ function statLines(r) {
   return out;
 }
 const bigText = (fmt, v) => (fmt === 'top' ? `TOP ${fmtPct(v)}%` : `${fmtPct(v)}%`);
-// 和首富比：本国有富豪榜就比本国首富，没有就比全世界首富；身家按市场汇率折成本币
+// 拿来比的首富：本国有富豪榜就用本国首富，没有就用全世界首富；身家按市场汇率折成本币
+function topRich() {
+  const nat = C.rich[0];
+  return {
+    top: nat ?? D.rich.world[0],
+    where: nat ? nameOf(countryByIso(C.iso3)) : (en() ? 'the world' : '全服'),
+    local: (nat ?? D.rich.world[0]).usd * C.mer,
+  };
+}
 function chaseLine(r) {
-  const natTop = C.rich[0];
-  const top = natTop ?? D.rich.world[0];
-  const where = natTop ? nameOf(r.country) : (en() ? 'the world' : '全服');
-  const topLocal = (x) => x.usd * C.mer;
-  if (r.income > 0) return { text: t('card.chase', { c: where, n: nameOf(top) }), hl: fmtTimes(topLocal(top) / r.income, 'year') };
-  if (r.wealth > 0) {
-    const w = D.rich.world[0];
-    return { text: t('card.chaseW', { n: nameOf(w) }), hl: `${fmtTimes(topLocal(w) / r.wealth, 'times')} ${t('card.chaseWTail')}`.trim() };
-  }
+  const { top, where, local } = topRich();
+  if (r.income > 0) return { text: t('card.chase', { c: where, n: nameOf(top) }), hl: fmtTimes(local / r.income, 'year') };
+  if (r.wealth > 0) return { text: t('card.chaseW', { c: where, n: nameOf(top) }), hl: `${fmtTimes(local / r.wealth, 'times')} ${t('card.chaseWTail')}`.trim() };
   return null;
 }
 function metaLine(r) {
-  return [r.age != null ? `LV.${r.age}` : null, t('card.region', { c: placeName(r) }), r.birth ? t('card.spawn', { y: r.birth }) : null].filter(Boolean);
+  // 中国填了省份写「区服 四川」，其余写「国服 美国」
+  const place = r.prov ? t('card.region', { c: nameOf(r.prov) }) : t('card.server', { c: nameOf(r.country) });
+  return [r.age != null ? `LV.${r.age}` : null, place, r.birth ? t('card.spawn', { y: r.birth }) : null].filter(Boolean);
 }
 function renderCard(r) {
   const meta = metaLine(r).map((m) => `<span>${esc(m).replace(/^LV\.(\d+)/, 'LV.<b>$1</b>')}</span>`).join('');
@@ -596,7 +657,8 @@ function ledgerCalc(r) {
   const mi = parseMoney($('#mi').value);
   const me = parseMoney($('#me').value);
   const pen = parseMoney($('#pension').value) ?? 0;
-  if (!(mi >= 0) || !(me >= 0) || Number.isNaN(pen)) return { missing: 'led.needMi' };
+  // 收入和开销都得填（parseMoney 对空串返回 null，而 null >= 0 是 true，所以要单独判）
+  if (mi == null || me == null || !(mi >= 0) || !(me >= 0) || Number.isNaN(pen)) return { missing: 'led.needMi' };
   const age = r.age;
   const die = age + r.life.exNat;
   const R = Number($('#retire').value) || defaultRetire(r.f.sex);
@@ -606,14 +668,15 @@ function ledgerCalc(r) {
   const earnLeft = mi * 12 * workYears + pen * 12 * penYears;
   const spendLeft = me * 12 * (die - age);
   const net = earnLeft - spendLeft;
-  // 逐年滚存款，看哪一岁花完
+  // 逐年滚存款，看哪一岁花完：要一直负到最后才算花完，中间转负又攒回来的不算
   const w0 = r.wealth ?? 0;
   let w = w0;
-  let runsOut = null;
+  let runsOut = w0 < 0 ? age : null;
   for (let y = age; y < die; y++) {
     const frac = Math.min(1, die - y);
     w += ((y < R ? mi : pen) - me) * 12 * frac;
-    if (w < 0 && runsOut == null) runsOut = y + 1;
+    if (w >= 0) runsOut = null;
+    else if (runsOut == null) runsOut = y + 1;
   }
   return { mi, me, pen, age, die, R, lifetime, earnLeft, spendLeft, net, w0, w, runsOut };
 }
@@ -639,10 +702,14 @@ function renderLedger() {
   if (L.missing) { out.innerHTML = `<p class="tip">${t(L.missing)}</p>`; return; }
   const { mi, age, die, R, lifetime, earnLeft, spendLeft, net, w0, w, runsOut } = L;
   const dieR = Math.round(die);
-  const top = C.rich[0] ?? D.rich.world[0];
-  const where = C.rich[0] ? nameOf(countryByIso(C.iso3)) : (en() ? 'the world' : '全服');
-  const lives = lifetime > 0 ? (top.usd * C.mer) / lifetime : null;
+  const { top, where, local } = topRich();
+  const lives = lifetime > 0 ? local / lifetime : null;
   const progress = Math.min(1, age / die);
+  // 存款结论分四种：一直没花完 / 某岁花完 / 花完正好赶上预期寿命 / 从现在起就是负的、到老也没还上
+  const verdict = runsOut == null ? t('led.lastsAll', { d: dieR, v: fmtMoney(w) })
+    : runsOut <= age ? t('led.neverPositive', { d: dieR, v: fmtMoney(-w) })
+      : dieR - runsOut <= 0 ? t('led.lastsEdge', { a: runsOut })
+        : t('led.lastsTo', { a: runsOut, y: dieR - runsOut });
 
   const tile = (label, value, sub, cls = '') => `<div class="lt ${cls}"><span class="lt-l">${label}</span><b class="lt-v">${value}</b>${sub ? `<span class="lt-s">${sub}</span>` : ''}</div>`;
   const wealthNote = r.wealth != null ? t('led.wealthNote', { v: fmtMoney(w0) }) : '';
@@ -655,14 +722,12 @@ function renderLedger() {
       ${tile(t('led.spendLeft'), fmtMoney(spendLeft), t('led.spendSub', { d: dieR }))}
       ${tile(t(net >= 0 ? 'led.netPlus' : 'led.netMinus'), fmtMoney(Math.abs(net)), t('led.netSub'), net >= 0 ? 'good' : 'bad')}
     </div>
-    <p class="lt-verdict ${runsOut ? 'bad' : 'good'}">${runsOut
-      ? t('led.lastsTo', { a: runsOut, y: Math.max(0, dieR - runsOut) })
-      : t('led.lastsAll', { d: dieR, v: fmtMoney(w) })} <span>${wealthNote}</span></p>
+    <p class="lt-verdict ${runsOut == null ? 'good' : 'bad'}">${verdict} <span>${wealthNote}</span></p>
     <div class="lt-row two">
       ${tile(t('led.hour'), fmtMoney(mi / HOURS_PER_MONTH), t('led.hourSub'))}
       <div class="lt"><span class="lt-l">${t('led.progress')}</span>
         <div class="lt-bar"><i style="width:${(progress * 100).toFixed(1)}%"></i></div>
-        <span class="lt-s">${t('led.progressSub', { a: age, d: dieR, n: en() ? Math.round(r.life.exNat * 365).toLocaleString('en-US') : Math.round(r.life.exNat * 365) })}</span></div>
+        <span class="lt-s">${t('led.progressSub', { a: age, d: dieR, n: fmtInt(r.life.exNat * 365) })}</span></div>
     </div>
     ${lives ? `<p class="lt-rich">${t('led.rich', { c: where, n: esc(nameOf(top)), x: en() ? fmtTimes(lives, 'times') : fmtTimes(lives, 'times').replace(/倍$/, '辈子') })}</p>` : ''}`;
 }
@@ -793,23 +858,32 @@ async function drawCard(r) {
 async function saveImage() {
   if (!state.result) return;
   const c = await drawCard(state.result);
-  const url = c.toDataURL('image/png');
-  // 微信等内置浏览器不支持下载，弹出图片让人长按保存
-  if (/MicroMessenger|QQ\/|Weibo|Mobile/i.test(navigator.userAgent)) { showImage(url); return; }
-  const a = document.createElement('a');
-  a.href = url; a.download = en() ? 'earth-online-dossier.png' : '地球Online玩家档案.png';
-  a.click();
+  // 微信等内置浏览器不支持下载，弹出图片让人长按保存；长按保存只认 data: 地址，这里只能用 toDataURL
+  if (/MicroMessenger|QQ\/|Weibo|Mobile/i.test(navigator.userAgent)) { showImage(c.toDataURL('image/png')); return; }
+  c.toBlob((blob) => {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = en() ? 'earth-online-dossier.png' : '地球Online玩家档案.png';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
+  }, 'image/png');
 }
 function showImage(url) {
-  let m = $('#img-modal');
-  if (!m) {
-    m = document.createElement('div');
-    m.id = 'img-modal';
-    m.style.cssText = 'position:fixed;inset:0;z-index:200;background:rgba(2,6,10,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px';
-    m.addEventListener('click', () => m.remove());
-    document.body.append(m);
-  }
-  m.innerHTML = `<img src="${url}" alt="" style="max-width:min(420px,100%);max-height:78vh;border:1px solid rgba(79,227,255,.3)"><p style="color:#7fa3b0;margin:0">${t('img.hint')}</p>`;
+  const back = document.activeElement;
+  const m = document.createElement('div');
+  m.id = 'img-modal';
+  m.setAttribute('role', 'dialog');
+  m.setAttribute('aria-modal', 'true');
+  m.tabIndex = -1;
+  m.style.cssText = 'position:fixed;inset:0;z-index:200;background:rgba(2,6,10,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px';
+  m.innerHTML = `<img src="${url}" alt="${esc(t('res.save'))}" style="max-width:min(420px,100%);max-height:78vh;border:1px solid rgba(79,227,255,.3)"><p style="color:#7fa3b0;margin:0">${t('img.hint')}</p>`;
+  const close = () => { m.remove(); document.removeEventListener('keydown', onKey); back?.focus?.(); };
+  const onKey = (e) => { if (e.key === 'Escape') close(); };
+  m.addEventListener('click', close);
+  document.addEventListener('keydown', onKey);
+  $('#img-modal')?.remove();
+  document.body.append(m);
+  m.focus();
 }
 
 // ---------- 富豪榜 ----------
@@ -820,22 +894,32 @@ function renderWorldRich() {
 }
 function renderCountryRich() {
   const c = countryByIso(C.iso3);
-  $('#rich-country-title').textContent = t('rich.country', { c: nameOf(c), n: C.iso3 === 'CHN' ? 10 : 5 });
+  // 人数按实际列出的写：第 5 名并列的会多列几个，不满 5 个的有几个写几个
+  $('#rich-country-title').textContent = t('rich.country', { c: nameOf(c), n: Math.max(1, C.rich.length) });
   $('#rich-country').innerHTML = C.rich.length ? C.rich.map(richLi).join('') : noneLi();
 }
 function renderProvRich(p) {
-  $('#rich-prov-title').textContent = t('rich.prov', { c: nameOf(p) });
+  $('#rich-prov-title').textContent = t('rich.prov', { c: nameOf(p), n: Math.max(1, p.richest.length) });
   $('#rich-prov').innerHTML = p.richest.length ? p.richest.map(richLi).join('') : noneLi();
 }
 
 // ---------- 区服方块 ----------
+const PROV_ABBR = {
+  110000: 'BJ', 120000: 'TJ', 130000: 'HE', 140000: 'SX', 150000: 'NM', 210000: 'LN', 220000: 'JL', 230000: 'HL',
+  310000: 'SH', 320000: 'JS', 330000: 'ZJ', 340000: 'AH', 350000: 'FJ', 360000: 'JX', 370000: 'SD', 410000: 'HA',
+  420000: 'HB', 430000: 'HN', 440000: 'GD', 450000: 'GX', 460000: 'HI', 500000: 'CQ', 510000: 'SC', 520000: 'GZ',
+  530000: 'YN', 540000: 'XZ', 610000: 'SN', 620000: 'GS', 630000: 'QH', 640000: 'NX', 650000: 'XJ', 710000: 'TW',
+  810000: 'HK', 820000: 'MO',
+};
 function renderChina() {
   const el = $('#china-tiles');
   el.classList.toggle('en', en());
   el.innerHTML = D.provinces.map((p) => {
     const b = binOf(p.incomeMean, PROV_CUTS);
-    const v = p.incomeMean ? (en() ? `${trim0((p.incomeMean / 1e3).toFixed(0))}K` : `${trim0((p.incomeMean / 1e4).toFixed(1))}万`) : '—';
-    return `<button type="button" class="tile" data-code="${p.code}" style="grid-column:${p.col + 1};grid-row:${p.row + 1};background:${fillOf(b)};color:${inkOf(b)}" aria-label="${esc(nameOf(p))}">${esc(nameOf(p))}<small>${v}</small></button>`;
+    const v = p.incomeMean ? (en() ? `${Math.round(p.incomeMean / 1e3)}K` : `${trim0((p.incomeMean / 1e4).toFixed(1))}万`) : '—';
+    // 英文名在窄屏方块里放不下，小屏改显示两字母缩写（GB/T 2260 的省级字母代码）
+    const name = en() ? `<span class="full">${esc(p.en)}</span><span class="abbr">${PROV_ABBR[p.code]}</span>` : esc(p.zh);
+    return `<button type="button" class="tile" data-code="${p.code}" style="grid-column:${p.col + 1};grid-row:${p.row + 1};background:${fillOf(b)};color:${inkOf(b)}" aria-label="${esc(nameOf(p))} ${v}">${name}<small>${v}</small></button>`;
   }).join('');
   legend($('#china-legend'), PROV_CUTS, (v) => (en() ? `${v / 1e3}K` : `${v / 1e4}万`), t('china.nodata'), t('china.legend'));
   if (state.selProv) selectProv(state.selProv);
@@ -852,7 +936,7 @@ function selectProv(code) {
   document.querySelectorAll('.tile').forEach((tl) => tl.classList.toggle('sel', tl.dataset.code === code));
   renderProvRich(p);
   const rows = [];
-  if (p.incomeMean) rows.push([t('prov.income'), t('prov.incomeV', { v: p.incomeMean, r: p.incomeRatio.toFixed(2) })]);
+  if (p.incomeMean) rows.push([t('prov.income'), t('prov.incomeV', { v: fmtInt(p.incomeMean), r: p.incomeRatio.toFixed(2) })]);
   if (p.pop) rows.push([t('prov.pop'), t('prov.popV', { v: fmtCount(p.pop) })]);
   if (p.lifeExp2020) rows.push([t('prov.life'), t('prov.lifeV', { v: p.lifeExp2020 })]);
   const top = p.richest[0];
@@ -866,10 +950,11 @@ function selectProv(code) {
   const setBtn = p.incomeMean && !($('#country').value === 'CHN' && $('#prov').value === code) ? `<p><button type="button" class="link" id="set-prov">${t('prov.set')}</button></p>` : '';
   $('#china-detail').innerHTML = `<p class="hud-title mono"><span>${p.code}</span>${fmtLatLon(p.lat, p.lon)}</p><h3>${esc(nameOf(p))}</h3><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>${extra}${setBtn}`;
   $('#set-prov')?.addEventListener('click', async () => {
-    $('#country').value = 'CHN';
-    await loadCountry('CHN');
     $('#prov').value = code;
-    if (state.result) await compute(); else { save(readForm()); markMine(); selectProv(code); }
+    // 走和下拉框换国家同一条路，世界服、金额换算、排名都会跟着更新
+    if (C?.iso3 !== 'CHN') await switchCountry('CHN');
+    else if (state.result) await compute();
+    if (!state.result) { save(readForm()); markMine(); selectProv(code); }
   });
 }
 
@@ -905,7 +990,7 @@ function renderWorld() {
       <text class="cap" x="${SW.x0}" y="${SW.axisY + 34}">${t('world.poorer')}</text>
       <text class="cap end" x="${SW.x1}" y="${SW.axisY + 34}">${t('world.richer')}</text>
     </g>
-    <g class="dots">${swarmPlaced.map(({ x, y, c }) => `<circle tabindex="0" data-iso="${c.iso3}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${SW.r}"
+    <g class="dots">${swarmPlaced.map(({ x, y, c }) => `<circle data-iso="${c.iso3}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${SW.r}"
       class="${c.iso3 === mine ? 'me' : ''}" style="fill-opacity:${(0.3 + 0.7 * tt(c.gni)).toFixed(2)}"><title>${esc(nameOf(c))}: ${Math.round(c.gni)}</title></circle>`).join('')}</g>
     <g class="labels">${swarmPlaced.filter((p) => labeled.has(p.c.iso3)).map(({ x, y, c }) => {
       const up = y <= SW.cy;
@@ -933,7 +1018,7 @@ function updateWorldYou() {
   const below = withData.filter((c) => c.gni < usd).length;
   const anchor = x > SW.w * 0.8 ? 'end' : 'start';
   const tx = anchor === 'end' ? x - 8 : x + 8;
-  const u = en() ? Math.round(usd).toLocaleString('en-US') : Math.round(usd);
+  const u = fmtInt(usd);
   g.innerHTML = `<line class="you" x1="${x}" x2="${x}" y1="10" y2="${SW.axisY}"/>
     <text class="you" x="${tx}" y="22" text-anchor="${anchor}">${t('world.you', { u })}</text>`;
   $('#world-verdict').innerHTML = t('world.verdict', { u, n: below, t: withData.length });
@@ -946,14 +1031,14 @@ function showCountry(iso) {
   document.querySelectorAll('#world-svg circle').forEach((r) => r.classList.toggle('sel', r.dataset.iso === iso));
   const reg = D.regions[c.region];
   const rows = [[t('c.region'), esc(reg ? nameOf(reg) : '')]];
-  const gv = c.gni ? (en() ? Math.round(c.gni).toLocaleString('en-US') : Math.round(c.gni)) : null;
+  const gv = c.gni ? fmtInt(c.gni) : null;
   rows.push([t('c.gni'), gv ? t('c.gniV', { v: gv, y: c.gniYear }) : t('c.nodata')]);
   if (c.pop) rows.push([t('c.pop'), fmtCount(c.pop)]);
   let extra = '';
   const inc = state.result?.income;
   if (inc > 0 && c.gni) {
     const usd = inc / C.ppp;
-    extra = `<p>${t('c.vs', { u: en() ? Math.round(usd).toLocaleString('en-US') : Math.round(usd), x: fmtTimes(usd / c.gni, 'times') })}</p>`;
+    extra = `<p>${t('c.vs', { u: fmtInt(usd), x: fmtTimes(usd / c.gni, 'times') })}</p>`;
   }
   $('#world-detail').innerHTML = `<p class="hud-title mono"><span>${c.iso3}</span>${fmtLatLon(c.lat, c.lon)}</p><h3>${esc(nameOf(c))}</h3><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>${extra}`;
 }
@@ -975,7 +1060,7 @@ function startTelemetry() {
   setInterval(tick, 1000);
 }
 function renderTelemetry() {
-  $('#growth').textContent = t('tel.perSec', { n: state.perSec });
+  if (state.perSec) $('#growth').textContent = t('tel.perSec', { n: state.perSec });
   $('#adults-wo').textContent = fmtCount(D.world.adults);
   if (C) {
     $('#adults-c-label').textContent = t('tel.adultsCn', { c: nameOf(countryByIso(C.iso3)) });
@@ -985,13 +1070,18 @@ function renderTelemetry() {
 
 // ---------- 语言 ----------
 // 切语言时把所有动态内容按新语言重画一遍
+function fillProvSelect() {
+  const keep = $('#prov').value;
+  $('#prov').innerHTML = `<option value="">${t('form.provNone')}</option>${D.provinces.filter((p) => p.incomeMean).map((p) => `<option value="${p.code}">${esc(nameOf(p))}</option>`).join('')}`;
+  $('#prov').value = keep;
+}
 function renderAll() {
   applyStatic();
   document.title = en() ? 'Earth Online Leaderboard' : '地球Online全服排名';
+  $('#globe').setAttribute('aria-label', t('globe.aria'));
   renderBasis();
   fillCountrySelect($('#country'), true, false);
-  $('#prov').innerHTML = `<option value="">${t('form.provNone')}</option>${D.provinces.filter((p) => p.incomeMean).map((p) => `<option value="${p.code}">${esc(nameOf(p))}</option>`).join('')}`;
-  if (state.form?.prov) $('#prov').value = state.form.prov;
+  fillProvSelect();
   renderTelemetry();
   renderWorldRich();
   if (C) renderCountryRich();
@@ -1009,51 +1099,54 @@ async function init() {
   let l = new URLSearchParams(location.search).get('lang');
   if (!l) try { l = localStorage.getItem('eo-lang'); } catch (e) { /* 隐私模式 */ }
   setLang(l || (/^zh/i.test(navigator.language) ? 'zh' : 'en'));
-  const [data, globe] = await Promise.all([fetch('data.json').then((r) => r.json()), fetch('globe.json').then((r) => r.json())]);
-  D = data;
-  loadGlobe(globe);
-  applyStatic();
-  renderBasis();
+  try {
+    const [data, globe] = await Promise.all([fetchJson('data.json'), fetchJson('globe.json')]);
+    D = data;
+    loadGlobe(globe);
+  } catch (e) {
+    applyStatic();
+    $('#form-msg').textContent = t('err.load');
+    return;
+  }
+  // 下拉框先填好，存档才能恢复到上面
   fillCountrySelect($('#country'), true, false);
   $('#country').value = guessCountry();
-  $('#prov').innerHTML = `<option value="">${t('form.provNone')}</option>${D.provinces.filter((p) => p.incomeMean).map((p) => `<option value="${p.code}">${esc(nameOf(p))}</option>`).join('')}`;
+  fillProvSelect();
   const f = restore();
-  state.form = f;
-  await loadCountry($('#country').value);
+  restoreLedger();
+  try {
+    await loadCountry($('#country').value);
+  } catch (e) {
+    $('#form-msg').textContent = t('err.load');
+  }
   startTelemetry();
   setupGlobe();
   renderAll();
   selectProv((provByCode(f?.prov) ?? provByCode('440000')).code);
 
   for (const id of ['income', 'wealth']) $(`#${id}`).addEventListener('input', () => showParsed(id));
-  restoreLedger();
   for (const id of ['mi', 'me', 'retire', 'pension']) $(`#${id}`).addEventListener('input', () => { saveLedger(); renderLedger(); });
   $('#ledger-form').addEventListener('submit', (e) => e.preventDefault());
-  $('#country').addEventListener('change', async () => {
-    await loadCountry($('#country').value);
-    showParsed('income'); showParsed('wealth');
-    markMine();
-    renderWorld();
-  });
-  $('#prov').addEventListener('change', markMine);
+  $('#country').addEventListener('change', () => switchCountry($('#country').value));
+  $('#prov').addEventListener('change', () => { markMine(); recompute(); });
+  // 改完离开输入框（change 事件）才重算，打字过程中不跳
+  for (const id of ['sex', 'birth', 'income', 'wealth']) $(`#${id}`).addEventListener('change', recompute);
   $('#save-img').addEventListener('click', saveImage);
   $('#country-pick').addEventListener('change', (e) => e.target.value && showCountry(e.target.value));
-  const svg = $('#world-svg');
-  const pick = (e) => { const r = e.target.closest('circle'); if (r) showCountry(r.dataset.iso); };
-  svg.addEventListener('click', pick);
-  svg.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(e); } });
+  // 分布带上的点只给鼠标点；键盘用户用下面的下拉框，免得要按 200 次 Tab 才能走过去
+  $('#world-svg').addEventListener('click', (e) => { const r = e.target.closest('circle'); if (r) showCountry(r.dataset.iso); });
   $('#china-tiles').addEventListener('click', (e) => { const tl = e.target.closest('.tile'); if (tl) selectProv(tl.dataset.code); });
   $('#lang').addEventListener('click', () => {
     setLang(en() ? 'zh' : 'en');
     try { localStorage.setItem('eo-lang', getLang()); } catch (e) { /* 隐私模式 */ }
-    state.form = readForm();
-    if (state.result) state.result.titleKey = titleKey(state.result.inc, state.result.wea, state.result.age);
+    // 链接里的 ?lang= 优先级最高，不去掉的话刷新又会变回去
+    const u = new URL(location.href);
+    if (u.searchParams.has('lang')) { u.searchParams.delete('lang'); history.replaceState(null, '', u); }
     renderAll();
   });
-  // 提交后先让人看到地球转过去锁定，档案在下面，靠表单下的链接过去
+  // 提交后先让人看到地球转过去锁定，档案在下面，靠表单下的链接过去；没算出结果就别滚
   $('#form').addEventListener('submit', async (e) => {
-    await compute(e);
-    if (!state.result) return;
+    if (!(await compute(e))) return;
     $('#to-results').hidden = false;
     const gw = $('.globe-wrap').getBoundingClientRect();
     if (gw.top < 0 || gw.bottom > innerHeight) $('.globe-wrap').scrollIntoView({ block: 'center' });

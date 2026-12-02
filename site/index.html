@@ -52,7 +52,7 @@
         <p class="globe-status mono" id="globe-status" data-i18n="globe.scan">SCANNING</p>
       </div>
 
-      <form id="form" class="save hud" autocomplete="off">
+      <form id="form" class="save hud" autocomplete="off" novalidate>
         <p class="hud-title mono"><span>READ SAVE</span><em data-i18n="form.title">读取存档</em></p>
         <label class="f"><span data-i18n="form.country">国服</span>
           <select id="country"></select>
@@ -69,10 +69,10 @@
           </label>
         </div>
         <label class="f"><span><span data-i18n="form.income">税前年收入</span> <b class="cur" data-cur></b> <em id="income-parsed"></em></span>
-          <input id="income" type="text" inputmode="decimal" data-i18n-ph="form.incomePh">
+          <input id="income" type="text" data-i18n-ph="form.incomePh">
         </label>
         <label class="f"><span><span data-i18n="form.wealth">净资产</span> <b class="cur" data-cur></b> <em id="wealth-parsed"></em></span>
-          <input id="wealth" type="text" inputmode="decimal" data-i18n-ph="form.wealthPh">
+          <input id="wealth" type="text" data-i18n-ph="form.wealthPh">
         </label>
         <p class="hint" data-i18n="form.hint"></p>
         <p class="basis" id="basis"></p>
@@ -102,13 +102,13 @@
         <form class="hud ledger-in" id="ledger-form" autocomplete="off">
           <p class="hud-title mono"><span>INPUT</span><em data-i18n="led.inTitle">每月收支</em></p>
           <label class="f"><span><span data-i18n="led.mi">每月收入</span> <b class="cur" data-cur></b> <em id="mi-parsed"></em></span>
-            <input id="mi" type="text" inputmode="decimal" data-i18n-ph="led.miPh"></label>
+            <input id="mi" type="text" data-i18n-ph="led.miPh"></label>
           <label class="f"><span><span data-i18n="led.me">每月开销</span> <b class="cur" data-cur></b> <em id="me-parsed"></em></span>
-            <input id="me" type="text" inputmode="decimal" data-i18n-ph="led.mePh"></label>
+            <input id="me" type="text" data-i18n-ph="led.mePh"></label>
           <div class="f2">
             <label class="f"><span data-i18n="led.retire">干到几岁</span><input id="retire" type="number" inputmode="numeric" min="18" max="100"></label>
             <label class="f"><span><span data-i18n="led.pension">退休后月收入</span> <em id="pen-parsed"></em></span>
-              <input id="pension" type="text" inputmode="decimal" data-i18n-ph="led.penPh"></label>
+              <input id="pension" type="text" data-i18n-ph="led.penPh"></label>
           </div>
           <p class="hint" data-i18n="led.hint"></p>
         </form>
@@ -139,7 +139,7 @@
     <header class="sec-head"><p class="eyebrow mono">WORLD SERVER</p><h2 data-i18n="world.h2">世界服</h2><p data-i18n="world.p"></p></header>
     <p class="world-verdict" id="world-verdict"></p>
     <div class="swarm hud">
-      <div class="scroll-x"><svg id="world-svg" role="img" aria-label="GNI per person by country"></svg></div>
+      <div class="scroll-x"><svg id="world-svg" role="group" aria-label="GNI per person by country"></svg></div>
     </div>
     <div class="world-pick">
       <label class="mono" for="country-pick" data-i18n="world.pick">选一个国家或地区</label>
@@ -174,7 +174,7 @@
           <h3>富豪榜</h3>
           <ul>
             <li>来自胡润全球富豪榜 2026（2026 年 3 月发布）和胡润百富榜 2026（2026 年 10 月发布）。完整榜单请看<a href="https://www.hurun.net/" target="_blank" rel="noopener">胡润官网</a>。</li>
-            <li>中国大陆的国服用百富榜，只取住在大陆的人；原榜第一张一鸣住在新加坡，所以这里的第一名不同。其他国家和地区用全球榜，按居住地归国，各列前 5。</li>
+            <li>中国大陆的国服用百富榜，只取住在大陆的人；原榜第一张一鸣住在新加坡，所以这里的第一名不同。港澳台和各省同样用百富榜，其他国家和地区用全球榜，都按居住地归类、各列前 5，第 5 名并列的一起列出。</li>
             <li>区服列的是住在这个省的前 5 名，按胡润人物资料里的居住地归省。<span>人物资料是现在的，不一定是发榜时的居住地；家族上榜的，任何一位成员住在哪里就算哪里。</span></li>
           </ul>
           <h3>地球和地图</h3>
@@ -202,21 +202,22 @@
             <li>For the global comparison your amount is converted to US dollars with WID's 2025 factors, either at purchasing power parity or at market exchange rates.</li>
             <li>Most distributions are modelled. <span>WID scores data quality from 0 to 5. Wealth scores 0 in every country, meaning it is inferred from income inequality and other countries; most income series score 1, meaning they extrapolate from the latest survey.</span></li>
             <li>China's regional (province) ranks are estimates. <span>WID has no provincial data, so the national distribution is shifted by each province's 2025 mean disposable income relative to the national mean (China NBS).</span></li>
-            <li>"#N" multiplies the share ahead of you by the adult population (WID, aged 20+, 2025).</li>
+            <li>"#N" multiplies the share ahead of you by the adult population. <span>Global and national ranks use WID's 2025 population aged 20 and over; Chinese provinces use the end-2025 resident population times the share aged 18 and over in the 2020 census.</span></li>
             <li>Rarity: top 1% Legendary, top 10% Epic, top 30% Rare, top 60% Uncommon, otherwise Common.</li>
           </ul>
         </div>
         <div>
           <h3>Survival and playtime left</h3>
           <ul>
-            <li>"Still online" chains the UN <a href="https://population.un.org/wpp/" target="_blank" rel="noopener">World Population Prospects 2024</a> single-year life tables along each birth cohort to get the share alive in 2026. <span>Migration is ignored; years after 2023 use UN projections.</span></li>
+            <li>"Still online" chains the UN <a href="https://population.un.org/wpp/" target="_blank" rel="noopener">World Population Prospects 2024</a> single-year life tables along each birth cohort to get the share alive in 2026. <span>Migration is ignored; years after 2023 use UN projections; figures for China exclude Hong Kong, Macao and Taiwan.</span></li>
             <li>"Playtime left" is life expectancy at your age from the WPP 2024 life table for 2026.</li>
             <li>The players-online counter interpolates WPP 2024 mid-year populations for 2026 and 2027. <span>The amber flashes on the globe are decoration, placed at random weighted by population.</span></li>
           </ul>
           <h3>Rich lists</h3>
           <ul>
             <li>From the Hurun Global Rich List 2026 and the Hurun China Rich List 2026. See <a href="https://www.hurun.net/en-US/" target="_blank" rel="noopener">hurun.net</a> for the full lists.</li>
-            <li>Mainland China uses the China list, residents of the mainland only. Other countries use the global list grouped by residence, top 5 each. Families count where any member lives.</li>
+            <li>Mainland China uses the China list, residents of the mainland only. <span>The China list also includes Chinese entrepreneurs living abroad: its No. 1, Zhang Yiming, lives in Singapore, so the No. 1 here is different.</span></li>
+            <li>Hong Kong, Macao, Taiwan and Chinese provinces use the China list, top 5 each; other countries use the global list grouped by residence, top 5 each. <span>Ties at No. 5 are all listed. Families count where any member lives.</span></li>
           </ul>
           <h3>Globe and maps</h3>
           <ul>
